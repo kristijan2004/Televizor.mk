@@ -1,16 +1,5 @@
 [
   {
-    "brand": "JVC",
-    "model": "LT32VH3905",
-    "name": "TV JVC  LT32VH3905 32\" LED HDMIx3/USBx2/DVB-T/T2/C Tuner",
-    "slug": "tv-jvc--lt32vh3905-32-led-hdmix3usbx2dvbtt2c-tuner-7402",
-    "price": 8990,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-jvc-lt32vh3905-32-led-hdmix3usbx2dvbtt2c-tuner-7402.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:13.903Z"
-  },
-  {
     "brand": "Aiwa",
     "model": "43N21",
     "name": "TV Aiwa 43\" 43N21 DLED 4K Smart Tizen OS HDMIx3/USB/Opt./WiFi/DVB-CS2/DTS",
@@ -19,7 +8,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-aiwa-43-43n21-dled-4k-smart-tizen-os-hdmix3usboptwifidvbcs2dts-8493.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:15.156Z"
+    "scrapedAt": "2026-12-01T20:49:34.104Z"
   },
   {
     "brand": "Aiwa",
@@ -30,7 +19,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-aiwa-50-50n21-dled-4k-smart-tizen-os-hdmix3usboptwifidvbcs2dts-8494.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:16.387Z"
+    "scrapedAt": "2026-12-01T20:49:35.365Z"
   },
   {
     "brand": "Aiwa",
@@ -41,7 +30,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-aiwa-50-50n27-qled-4k-smart-tizen-os-hdmix3usboptwifidvbcs2dts-8495.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:17.620Z"
+    "scrapedAt": "2026-12-01T20:49:36.624Z"
   },
   {
     "brand": "Aiwa",
@@ -52,7 +41,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-aiwa-55-55n27-qled-4k-smart-tizen-os-hdmix3usboptwifidvbcs2dts-8496.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:18.851Z"
+    "scrapedAt": "2026-12-01T20:49:37.885Z"
   },
   {
     "brand": "JVC",
@@ -63,18 +52,18 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-jvc-lt43vf4400-43-full-hd-led-tv-5709.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:20.082Z"
+    "scrapedAt": "2026-12-01T20:49:39.156Z"
   },
   {
-    "brand": "SAMSUNG",
-    "model": "UE-43DU7172UXXH CRYSTAL",
-    "name": "TV SAMSUNG UE-43DU7172UXXH CRYSTAL 4K Smart Led TV",
-    "slug": "tv-samsung-ue43du7172uxxh-crystal-4k-smart-led-tv-5834",
-    "price": 18980,
+    "brand": "JVC",
+    "model": "LT32VH3905",
+    "name": "TV JVC  LT32VH3905 32\" LED HDMIx3/USBx2/DVB-T/T2/C Tuner",
+    "slug": "tv-jvc--lt32vh3905-32-led-hdmix3usbx2dvbtt2c-tuner-7402",
+    "price": 8990,
     "inStock": true,
-    "image": "/images/tvs/anhoch/tv-samsung-ue43du7172uxxh-crystal-4k-smart-led-tv-5834.jpg",
+    "image": "/images/tvs/anhoch/tv-jvc-lt32vh3905-32-led-hdmix3usbx2dvbtt2c-tuner-7402.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:21.310Z"
+    "scrapedAt": "2026-12-01T20:49:40.405Z"
   },
   {
     "brand": "JVC",
@@ -85,304 +74,18 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-jvc-50-lt50vaq3300-4k-android-qled-tv-7199.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:22.539Z"
-  },
-  {
-    "brand": "XIAOMI",
-    "model": "A Pro",
-    "name": "TV XIAOMI  A Pro 32\" Qled HD Google",
-    "slug": "tv-xiaomi--a-pro-32-qled-hd-google-9200",
-    "price": 9980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-xiaomi-a-pro-32-qled-hd-google-9200.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:23.767Z"
-  },
-  {
-    "brand": "Philips",
-    "model": "43PUS7000/12",
-    "name": "TV Philips 43\" 43PUS7000/12 4K Ultra HD Smart Tv",
-    "slug": "tv-philips-43-43pus700012-4k-ultra-hd-smart-tv-8222",
-    "price": 14980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-philips-43-43pus700012-4k-ultra-hd-smart-tv-8222.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:24.993Z"
-  },
-  {
-    "brand": "THOMSON",
-    "model": "55UG4S14",
-    "name": "TV THOMSON 55UG4S14 55\" UHD Google TV Frameless",
-    "slug": "tv-thomson-55ug4s14-55-uhd-google-tv-frameless-7947",
-    "price": 19980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-thomson-55ug4s14-55-uhd-google-tv-frameless-7947.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:26.220Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "KD-55X75WLPAEP",
-    "name": "TV Sony KD-55X75WLPAEP 55\" 4K Ultra HD GOOGLE TV/HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
-    "slug": "tv-sony-kd55x75wlpaep-55-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9532",
-    "price": 34980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-kd55x75wlpaep-55-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9532.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:27.448Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "KD-50X75W",
-    "name": "TV Sony KD-50X75W 50\" 4K Ultra HD Smart LED Android HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
-    "slug": "tv-sony-kd50x75w-50-4k-ultra-hd-smart-led-android-hdmix4usbx2lanwifidvbct2s2-9837",
-    "price": 31980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-kd50x75w-50-4k-ultra-hd-smart-led-android-hdmix4usbx2lanwifidvbct2s2-9837.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:28.670Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "K55S35B",
-    "name": "TV Sony 55\" K55S35B 4K Smart Led TV",
-    "slug": "tv-sony-55-k55s35b-4k-smart-led-tv-7313",
-    "price": 39980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-55-k55s35b-4k-smart-led-tv-7313.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:29.898Z"
-  },
-  {
-    "brand": "JVC",
-    "model": "LT-40VF4101",
-    "name": "TV JVC LT-40VF4101 40\" FULL HD LED",
-    "slug": "tv-jvc-lt40vf4101-40-full-hd-led-2425",
-    "price": 10980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-jvc-lt40vf4101-40-full-hd-led-2425.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:31.124Z"
-  },
-  {
-    "brand": "Samsung",
-    "model": "UE-43CU7092UXXH Crystal",
-    "name": "TV Samsung UE-43CU7092UXXH Crystal 4K Smart Led",
-    "slug": "tv-samsung-ue43cu7092uxxh-crystal-4k-smart-led-5833",
-    "price": 18980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-samsung-ue43cu7092uxxh-crystal-4k-smart-led-5833.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:32.348Z"
-  },
-  {
-    "brand": "VIVAX",
-    "model": "Imago 40LE110WO",
-    "name": "TV VIVAX Imago 40LE110WO 40\" LED Smart TV",
-    "slug": "tv-vivax-imago-40le110wo-40-led-smart-tv-7909",
-    "price": 9980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-vivax-imago-40le110wo-40-led-smart-tv-7909.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:33.576Z"
+    "scrapedAt": "2026-12-01T20:49:41.651Z"
   },
   {
     "brand": "SAMSUNG",
-    "model": "UE43U8072FUXXH CRYSTAL",
-    "name": "TV SAMSUNG 43\" UE43U8072FUXXH CRYSTAL 4K Smart Led TV",
-    "slug": "tv-samsung-43-ue43u8072fuxxh-crystal-4k-smart-led-tv-8224",
+    "model": "UE-43DU7172UXXH CRYSTAL",
+    "name": "TV SAMSUNG UE-43DU7172UXXH CRYSTAL 4K Smart Led TV",
+    "slug": "tv-samsung-ue43du7172uxxh-crystal-4k-smart-led-tv-5834",
     "price": 18980,
     "inStock": true,
-    "image": "/images/tvs/anhoch/tv-samsung-43-ue43u8072fuxxh-crystal-4k-smart-led-tv-8224.jpg",
+    "image": "/images/tvs/anhoch/tv-samsung-ue43du7172uxxh-crystal-4k-smart-led-tv-5834.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:34.807Z"
-  },
-  {
-    "brand": "Aiwa",
-    "model": "65N27",
-    "name": "TV Aiwa 65\" 65N27 QLED 4K Smart Tizen OS HDMIx3/USB/Opt./WiFi/DVB-CS2/DTS",
-    "slug": "tv-aiwa-65-65n27-qled-4k-smart-tizen-os-hdmix3usboptwifidvbcs2dts-8497",
-    "price": 24980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-aiwa-65-65n27-qled-4k-smart-tizen-os-hdmix3usboptwifidvbcs2dts-8497.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:36.034Z"
-  },
-  {
-    "brand": "Philips",
-    "model": "40PFS6000/12 FULL HD",
-    "name": "TV Philips 40\" 40PFS6000/12 FULL HD SMART TV",
-    "slug": "tv-philips-40-40pfs600012-full-hd-smart-tv-8499",
-    "price": 12980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-philips-40-40pfs600012-full-hd-smart-tv-8499.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:37.260Z"
-  },
-  {
-    "brand": "NEO",
-    "model": "55UHD15F25",
-    "name": "TV 55\" NEO 55UHD15F25  55\" UHD 4K SMART TV ANDROID 15",
-    "slug": "tv-55-neo-55uhd15f25--55-uhd-4k-smart-tv-android-15-8502",
-    "price": 14980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-55-neo-55uhd15f25-55-uhd-4k-smart-tv-android-15-8502.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:38.485Z"
-  },
-  {
-    "brand": "JVC",
-    "model": "LT-55VAQ3300",
-    "name": "TV JVC LT-55VAQ3300 4K ANDROID QLED",
-    "slug": "tv-jvc-lt55vaq3300-4k-android-qled-5769",
-    "price": 21980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-jvc-lt55vaq3300-4k-android-qled-5769.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:39.712Z"
-  },
-  {
-    "brand": "Samsung",
-    "model": "UE43CU8072 Crystal",
-    "name": "TV Samsung UE43CU8072 Crystal 4K Smart Led",
-    "slug": "tv-samsung-ue43cu8072-crystal-4k-smart-led-1693",
-    "price": 20980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-samsung-ue43cu8072-crystal-4k-smart-led-1693.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:40.943Z"
-  },
-  {
-    "brand": "Xiaomi",
-    "model": "A43U",
-    "name": "TV Xiaomi A43U 43\" 4K Qled Google",
-    "slug": "tv-xiaomi-a43u-43-4k-qled-google-9201",
-    "price": 15480,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-xiaomi-a43u-43-4k-qled-google-9201.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:42.165Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "K75S35B",
-    "name": "TV Sony 75\" K75S35B 4K Smart Led TV",
-    "slug": "tv-sony-75-k75s35b-4k-smart-led-tv-7928",
-    "price": 66980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-75-k75s35b-4k-smart-led-tv-7928.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:43.391Z"
-  },
-  {
-    "brand": "Philips",
-    "model": "55PUS8209 55`",
-    "name": "TV Philips 55PUS8209 55` 4K Smart Ultra HD Ambilight QLED TV",
-    "slug": "tv-philips-55pus8209-55-4k-smart-ultra-hd-ambilight-qled-tv-7169",
-    "price": 28980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-philips-55pus8209-55-4k-smart-ultra-hd-ambilight-qled-tv-7169.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:44.619Z"
-  },
-  {
-    "brand": "Favorit",
-    "model": "65U20B-G1 Ultra HD",
-    "name": "TV Favorit 65\" 65U20B-G1 Ultra HD Led Smart TV Android",
-    "slug": "tv-favorit-65-65u20bg1-ultra-hd-led-smart-tv-android-8221",
-    "price": 23980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-favorit-65-65u20bg1-ultra-hd-led-smart-tv-android-8221.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:45.848Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "Bravia 6 A65",
-    "name": "TV Sony 55\" Bravia 6 A65 Oled Google",
-    "slug": "tv-sony-55-bravia-6-a65-oled-google-0270",
-    "price": 74990,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-55-bravia-6-a65-oled-google-0270.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:47.073Z"
-  },
-  {
-    "brand": "Philips",
-    "model": "50PUS8010/12",
-    "name": "TV Philips 50\" 50PUS8010/12 UHD LED SMART TV AMBILIGHT",
-    "slug": "tv-philips-50-50pus801012-uhd-led-smart-tv-ambilight-8223",
-    "price": 19480,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-philips-50-50pus801012-uhd-led-smart-tv-ambilight-8223.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:48.294Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "Bravia 6 A65",
-    "name": "TV Sony 65\" Bravia 6 A65 Oled Google",
-    "slug": "tv-sony-65-bravia-6-a65-oled-google-0271",
-    "price": 88990,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-65-bravia-6-a65-oled-google-0271.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:49.521Z"
-  },
-  {
-    "brand": "Philips",
-    "model": "43PUS8009",
-    "name": "TV Philips 43\" 43PUS8009 4K ULTRA HD AMBILIGHT LED SMART",
-    "slug": "tv-philips-43-43pus8009-4k-ultra-hd-ambilight-led-smart-7717",
-    "price": 18980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-philips-43-43pus8009-4k-ultra-hd-ambilight-led-smart-7717.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:51.527Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "K65S35B",
-    "name": "TV Sony 65\" K65S35B 4K Smart Led TV",
-    "slug": "tv-sony-65-k65s35b-4k-smart-led-tv-7314",
-    "price": 49980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-65-k65s35b-4k-smart-led-tv-7314.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:52.753Z"
-  },
-  {
-    "brand": "JVC",
-    "model": "LT50VA3300",
-    "name": "TV JVC 50\" LT50VA3300 4K Android",
-    "slug": "tv-jvc-50-lt50va3300-4k-android-2139",
-    "price": 16980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-jvc-50-lt50va3300-4k-android-2139.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:53.982Z"
-  },
-  {
-    "brand": "NEO",
-    "model": "55-VUS 924",
-    "name": "TV NEO 55-VUS 924 55\" 4K Smart LED",
-    "slug": "tv-neo-55vus-924-55-4k-smart-led-2142",
-    "price": 18980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-neo-55vus-924-55-4k-smart-led-2142.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:55.206Z"
-  },
-  {
-    "brand": "NEO",
-    "model": "40FHD14F25",
-    "name": "TV NEO 40FHD14F25 40\" FHD Smart Android 14",
-    "slug": "tv-neo-40fhd14f25-40-fhd-smart-android-14-8423",
-    "price": 9480,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-neo-40fhd14f25-40-fhd-smart-android-14-8423.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:56.432Z"
+    "scrapedAt": "2026-12-01T20:49:42.898Z"
   },
   {
     "brand": "XIAOMI",
@@ -393,7 +96,271 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-xiaomi-tv-a-55-4k-qled-google-9202.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:57.656Z"
+    "scrapedAt": "2026-12-01T20:49:44.147Z"
+  },
+  {
+    "brand": "XIAOMI",
+    "model": "A Pro",
+    "name": "TV XIAOMI  A Pro 32\" Qled HD Google",
+    "slug": "tv-xiaomi--a-pro-32-qled-hd-google-9200",
+    "price": 9980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-xiaomi-a-pro-32-qled-hd-google-9200.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:45.399Z"
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "A43U",
+    "name": "TV Xiaomi A43U 43\" 4K Qled Google",
+    "slug": "tv-xiaomi-a43u-43-4k-qled-google-9201",
+    "price": 15480,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-xiaomi-a43u-43-4k-qled-google-9201.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:46.648Z"
+  },
+  {
+    "brand": "THOMSON",
+    "model": "55UG4S14",
+    "name": "TV THOMSON 55UG4S14 55\" UHD Google TV Frameless",
+    "slug": "tv-thomson-55ug4s14-55-uhd-google-tv-frameless-7947",
+    "price": 19980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-thomson-55ug4s14-55-uhd-google-tv-frameless-7947.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:47.896Z"
+  },
+  {
+    "brand": "Philips",
+    "model": "43PUS7000/12",
+    "name": "TV Philips 43\" 43PUS7000/12 4K Ultra HD Smart Tv",
+    "slug": "tv-philips-43-43pus700012-4k-ultra-hd-smart-tv-8222",
+    "price": 14980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-philips-43-43pus700012-4k-ultra-hd-smart-tv-8222.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:49.144Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "KD-55X75WLPAEP",
+    "name": "TV Sony KD-55X75WLPAEP 55\" 4K Ultra HD GOOGLE TV/HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
+    "slug": "tv-sony-kd55x75wlpaep-55-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9532",
+    "price": 34980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-kd55x75wlpaep-55-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9532.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:50.393Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "KD-50X75W",
+    "name": "TV Sony KD-50X75W 50\" 4K Ultra HD Smart LED Android HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
+    "slug": "tv-sony-kd50x75w-50-4k-ultra-hd-smart-led-android-hdmix4usbx2lanwifidvbct2s2-9837",
+    "price": 31980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-kd50x75w-50-4k-ultra-hd-smart-led-android-hdmix4usbx2lanwifidvbct2s2-9837.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:51.640Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "K55S35B",
+    "name": "TV Sony 55\" K55S35B 4K Smart Led TV",
+    "slug": "tv-sony-55-k55s35b-4k-smart-led-tv-7313",
+    "price": 39980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-55-k55s35b-4k-smart-led-tv-7313.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:52.892Z"
+  },
+  {
+    "brand": "JVC",
+    "model": "LT-40VF4101",
+    "name": "TV JVC LT-40VF4101 40\" FULL HD LED",
+    "slug": "tv-jvc-lt40vf4101-40-full-hd-led-2425",
+    "price": 10980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-jvc-lt40vf4101-40-full-hd-led-2425.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:54.137Z"
+  },
+  {
+    "brand": "Samsung",
+    "model": "UE-43CU7092UXXH Crystal",
+    "name": "TV Samsung UE-43CU7092UXXH Crystal 4K Smart Led",
+    "slug": "tv-samsung-ue43cu7092uxxh-crystal-4k-smart-led-5833",
+    "price": 18980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-samsung-ue43cu7092uxxh-crystal-4k-smart-led-5833.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:55.397Z"
+  },
+  {
+    "brand": "SAMSUNG",
+    "model": "UE43U8072FUXXH CRYSTAL",
+    "name": "TV SAMSUNG 43\" UE43U8072FUXXH CRYSTAL 4K Smart Led TV",
+    "slug": "tv-samsung-43-ue43u8072fuxxh-crystal-4k-smart-led-tv-8224",
+    "price": 18980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-samsung-43-ue43u8072fuxxh-crystal-4k-smart-led-tv-8224.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:56.644Z"
+  },
+  {
+    "brand": "JVC",
+    "model": "LT-55VAQ3300",
+    "name": "TV JVC LT-55VAQ3300 4K ANDROID QLED",
+    "slug": "tv-jvc-lt55vaq3300-4k-android-qled-5769",
+    "price": 21980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-jvc-lt55vaq3300-4k-android-qled-5769.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:57.907Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "K65S35B",
+    "name": "TV Sony 65\" K65S35B 4K Smart Led TV",
+    "slug": "tv-sony-65-k65s35b-4k-smart-led-tv-7314",
+    "price": 49980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-65-k65s35b-4k-smart-led-tv-7314.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:49:59.151Z"
+  },
+  {
+    "brand": "Samsung",
+    "model": "UE43CU8072 Crystal",
+    "name": "TV Samsung UE43CU8072 Crystal 4K Smart Led",
+    "slug": "tv-samsung-ue43cu8072-crystal-4k-smart-led-1693",
+    "price": 20980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-samsung-ue43cu8072-crystal-4k-smart-led-1693.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:00.414Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "K75S35B",
+    "name": "TV Sony 75\" K75S35B 4K Smart Led TV",
+    "slug": "tv-sony-75-k75s35b-4k-smart-led-tv-7928",
+    "price": 66980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-75-k75s35b-4k-smart-led-tv-7928.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:01.676Z"
+  },
+  {
+    "brand": "Philips",
+    "model": "55PUS8209 55`",
+    "name": "TV Philips 55PUS8209 55` 4K Smart Ultra HD Ambilight QLED TV",
+    "slug": "tv-philips-55pus8209-55-4k-smart-ultra-hd-ambilight-qled-tv-7169",
+    "price": 28980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-philips-55pus8209-55-4k-smart-ultra-hd-ambilight-qled-tv-7169.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:02.934Z"
+  },
+  {
+    "brand": "Favorit",
+    "model": "65U20B-G1 Ultra HD",
+    "name": "TV Favorit 65\" 65U20B-G1 Ultra HD Led Smart TV Android",
+    "slug": "tv-favorit-65-65u20bg1-ultra-hd-led-smart-tv-android-8221",
+    "price": 23980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-favorit-65-65u20bg1-ultra-hd-led-smart-tv-android-8221.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:04.182Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "Bravia 6 A65",
+    "name": "TV Sony 55\" Bravia 6 A65 Oled Google",
+    "slug": "tv-sony-55-bravia-6-a65-oled-google-0270",
+    "price": 74990,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-55-bravia-6-a65-oled-google-0270.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:05.428Z"
+  },
+  {
+    "brand": "Philips",
+    "model": "50PUS8010/12",
+    "name": "TV Philips 50\" 50PUS8010/12 UHD LED SMART TV AMBILIGHT",
+    "slug": "tv-philips-50-50pus801012-uhd-led-smart-tv-ambilight-8223",
+    "price": 19480,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-philips-50-50pus801012-uhd-led-smart-tv-ambilight-8223.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:06.675Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "Bravia 6 A65",
+    "name": "TV Sony 65\" Bravia 6 A65 Oled Google",
+    "slug": "tv-sony-65-bravia-6-a65-oled-google-0271",
+    "price": 88990,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-65-bravia-6-a65-oled-google-0271.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:07.921Z"
+  },
+  {
+    "brand": "Philips",
+    "model": "43PUS8009",
+    "name": "TV Philips 43\" 43PUS8009 4K ULTRA HD AMBILIGHT LED SMART",
+    "slug": "tv-philips-43-43pus8009-4k-ultra-hd-ambilight-led-smart-7717",
+    "price": 18980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-philips-43-43pus8009-4k-ultra-hd-ambilight-led-smart-7717.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:09.174Z"
+  },
+  {
+    "brand": "Aiwa",
+    "model": "65N27",
+    "name": "TV Aiwa 65\" 65N27 QLED 4K Smart Tizen OS HDMIx3/USB/Opt./WiFi/DVB-CS2/DTS",
+    "slug": "tv-aiwa-65-65n27-qled-4k-smart-tizen-os-hdmix3usboptwifidvbcs2dts-8497",
+    "price": 24980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-aiwa-65-65n27-qled-4k-smart-tizen-os-hdmix3usboptwifidvbcs2dts-8497.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:10.421Z"
+  },
+  {
+    "brand": "NEO",
+    "model": "55UHD15F25",
+    "name": "TV 55\" NEO 55UHD15F25  55\" UHD 4K SMART TV ANDROID 15",
+    "slug": "tv-55-neo-55uhd15f25--55-uhd-4k-smart-tv-android-15-8502",
+    "price": 14980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-55-neo-55uhd15f25-55-uhd-4k-smart-tv-android-15-8502.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:12.471Z"
+  },
+  {
+    "brand": "VIVAX",
+    "model": "Imago 40LE110WO",
+    "name": "TV VIVAX Imago 40LE110WO 40\" LED Smart TV",
+    "slug": "tv-vivax-imago-40le110wo-40-led-smart-tv-7909",
+    "price": 9980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-vivax-imago-40le110wo-40-led-smart-tv-7909.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:13.717Z"
+  },
+  {
+    "brand": "NEO",
+    "model": "40FHD14F25",
+    "name": "TV NEO 40FHD14F25 40\" FHD Smart Android 14",
+    "slug": "tv-neo-40fhd14f25-40-fhd-smart-android-14-8423",
+    "price": 9480,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-neo-40fhd14f25-40-fhd-smart-android-14-8423.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:14.966Z"
   },
   {
     "brand": "Philips",
@@ -404,7 +371,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-philips-50pus700012-50-ultra-hd-smart-8228.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:08:58.879Z"
+    "scrapedAt": "2026-12-01T20:50:16.214Z"
   },
   {
     "brand": "JVC",
@@ -415,7 +382,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-jvc-lt32vh5000-32-smart-led-hdmix3usbx2dvbtt2c-tuner-9446.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:00.444Z"
+    "scrapedAt": "2026-12-01T20:50:17.460Z"
   },
   {
     "brand": "PHILIPS",
@@ -426,7 +393,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-philips-32-32phs550012-8230.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:01.672Z"
+    "scrapedAt": "2026-12-01T20:50:18.710Z"
   },
   {
     "brand": "Sony",
@@ -437,7 +404,18 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-sony-kd65x80laep-65-4k-ultra-hd-google-tvhdrled-2567.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:02.900Z"
+    "scrapedAt": "2026-12-01T20:50:19.957Z"
+  },
+  {
+    "brand": "Philips",
+    "model": "40PFS6000/12 FULL HD",
+    "name": "TV Philips 40\" 40PFS6000/12 FULL HD SMART TV",
+    "slug": "tv-philips-40-40pfs600012-full-hd-smart-tv-8499",
+    "price": 12980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-philips-40-40pfs600012-full-hd-smart-tv-8499.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:21.202Z"
   },
   {
     "brand": "Samsung",
@@ -448,205 +426,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-samsung-samsung-ue43cu7172-43-crystal-4k-smart-led-tv-1784.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:04.126Z"
-  },
-  {
-    "brand": "JVC",
-    "model": "LT-70VAQ7200",
-    "name": "TV JVC LT-70VAQ7200 70\" 4K Android QLED",
-    "slug": "tv-jvc-lt70vaq7200-70-4k-android-qled-5768",
-    "price": 39980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-jvc-lt70vaq7200-70-4k-android-qled-5768.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:05.350Z"
-  },
-  {
-    "brand": "Samsung",
-    "model": "UE50CU8072 Crystal",
-    "name": "TV Samsung UE50CU8072 Crystal 4K Smart Led",
-    "slug": "tv-samsung-ue50cu8072-crystal-4k-smart-led-1598",
-    "price": 24980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-samsung-ue50cu8072-crystal-4k-smart-led-1598.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:06.574Z"
-  },
-  {
-    "brand": "PHILIPS",
-    "model": "50PUS7409/12",
-    "name": "TV PHILIPS 50PUS7409/12 4K  GOOGLE TV",
-    "slug": "tv-philips-50pus740912-4k--google-tv-5774",
-    "price": 21980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-philips-50pus740912-4k-google-tv-5774.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:07.807Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "XR-55A75KAEP",
-    "name": "TV Sony XR-55A75KAEP 55\" 4K Ultra HD OLED GOOGLE /HDMIx4/USBx3/LAN/WiFi/DVB-C-T2-S2",
-    "slug": "tv-sony-xr55a75kaep-55-4k-ultra-hd-oled-google-hdmix4usbx3lanwifidvbct2s2-7123",
-    "price": 66980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-xr55a75kaep-55-4k-ultra-hd-oled-google-hdmix4usbx3lanwifidvbct2s2-7123.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:09.033Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "KD-65X80KAEP",
-    "name": "TV Sony KD-65X80KAEP 65'' 4K Ultra HD LED Smart GOOGLE /HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
-    "slug": "tv-sony-kd65x80kaep-65-4k-ultra-hd-led-smart-google-hdmix4usbx2lanwifidvbct2s2-7124",
-    "price": 60980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-kd65x80kaep-65-4k-ultra-hd-led-smart-google-hdmix4usbx2lanwifidvbct2s2-7124.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:10.258Z"
-  },
-  {
-    "brand": "JVC",
-    "model": "LT50VAQ7200 Android",
-    "name": "TV JVC 50\" LT50VAQ7200 Android QLED",
-    "slug": "tv-jvc-50-lt50vaq7200-android-qled-1696",
-    "price": 21980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-jvc-50-lt50vaq7200-android-qled-1696.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:11.485Z"
-  },
-  {
-    "brand": "XIAOMI",
-    "model": "S Mini LED 55",
-    "name": "TV XIAOMI S Mini LED 55\" 4K Qled Google",
-    "slug": "tv-xiaomi-s-mini-led-55-4k-qled-google-9203",
-    "price": 30980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-xiaomi-s-mini-led-55-4k-qled-google-9203.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:12.714Z"
-  },
-  {
-    "brand": "XIAOMI",
-    "model": "S Mini LED 75",
-    "name": "TV XIAOMI S Mini LED 75\" 4K Qled Google",
-    "slug": "tv-xiaomi-s-mini-led-75-4k-qled-google-9205",
-    "price": 49980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-xiaomi-s-mini-led-75-4k-qled-google-9205.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:13.939Z"
-  },
-  {
-    "brand": "JVC",
-    "model": "LT43VA8000",
-    "name": "TV JVC LT43VA8000 43\" 4K Android LED Wifi/HDMIx4/USBx2/DVB-T/T2/C Tuner",
-    "slug": "tv-jvc-lt43va8000-43-4k-android-led-wifihdmix4usbx2dvbtt2c-tuner-9406",
-    "price": 20980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-jvc-lt43va8000-43-4k-android-led-wifihdmix4usbx2dvbtt2c-tuner-9406.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:15.164Z"
-  },
-  {
-    "brand": "Samsung",
-    "model": "UE50DU8072UXXH Crystal",
-    "name": "TV Samsung UE50DU8072UXXH Crystal 4K Smart LED TV",
-    "slug": "tv-samsung-ue50du8072uxxh-crystal-4k-smart-led-tv-6920",
-    "price": 23980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-samsung-ue50du8072uxxh-crystal-4k-smart-led-tv-6920.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:16.393Z"
-  },
-  {
-    "brand": "Vivax",
-    "model": "Imago",
-    "name": "TV Vivax Imago LED TV40LE115T2S2",
-    "slug": "tv-vivax-imago-led-tv40le115t2s2-6922",
-    "price": 8480,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-vivax-imago-led-tv40le115t2s2-6922.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:17.617Z"
-  },
-  {
-    "brand": "THOMSON",
-    "model": "43UG5C14",
-    "name": "TV THOMSON 43UG5C14 43\" UHD Google TV Frameless",
-    "slug": "tv-thomson-43ug5c14-43-uhd-google-tv-frameless-7946",
-    "price": 14980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-thomson-43ug5c14-43-uhd-google-tv-frameless-7946.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:18.845Z"
-  },
-  {
-    "brand": "Vivax",
-    "model": "58UHD10K",
-    "name": "TV Vivax 58\" 58UHD10K 4K LED",
-    "slug": "tv-vivax-58-58uhd10k-4k-led-5650",
-    "price": 21980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-vivax-58-58uhd10k-4k-led-5650.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:20.072Z"
-  },
-  {
-    "brand": "Philips",
-    "model": "32PHS6605",
-    "name": "TV Philips 32PHS6605 32\" HD LED Smart HDMIx3/USBx2/DVB-T/T2/T2-HD/C/S/S2",
-    "slug": "tv-philips-32phs6605-32-hd-led-smart-hdmix3usbx2dvbtt2t2hdcss2-8409",
-    "price": 10390,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-philips-32phs6605-32-hd-led-smart-hdmix3usbx2dvbtt2t2hdcss2-8409.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:21.296Z"
-  },
-  {
-    "brand": "PHILIPS",
-    "model": "55PUS8450/12 55`",
-    "name": "TV 55\" PHILIPS 55PUS8450/12 55` 4K Ambilight Smart Ultra HD QLED TV",
-    "slug": "tv-55-philips-55pus845012-55-4k-ambilight-smart-ultra-hd-qled-tv-9000",
-    "price": 21980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-55-philips-55pus845012-55-4k-ambilight-smart-ultra-hd-qled-tv-9000.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:22.517Z"
-  },
-  {
-    "brand": "Philips",
-    "model": "65PUS8010/12",
-    "name": "TV Philips 65\" 65PUS8010/12 65\" UHD LED SMART TV AMBILIGHT",
-    "slug": "tv-philips-65-65pus801012-65-uhd-led-smart-tv-ambilight-8500",
-    "price": 32980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-philips-65-65pus801012-65-uhd-led-smart-tv-ambilight-8500.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:23.745Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "KD-43X75WLPAEP",
-    "name": "TV Sony KD-43X75WLPAEP 43\" 4K Ultra HD GOOGLE TV/HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
-    "slug": "tv-sony-kd43x75wlpaep-43-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-0552",
-    "price": 26980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-kd43x75wlpaep-43-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-0552.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:24.970Z"
-  },
-  {
-    "brand": "Sony",
-    "model": "KD-65X75WLPAEP",
-    "name": "TV Sony KD-65X75WLPAEP 65\" 4K Ultra HD GOOGLE TV/HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
-    "slug": "tv-sony-kd65x75wlpaep-65-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9533",
-    "price": 42980,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-sony-kd65x75wlpaep-65-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9533.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:26.196Z"
+    "scrapedAt": "2026-12-01T20:50:22.445Z"
   },
   {
     "brand": "Sony",
@@ -657,7 +437,205 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-sony-kdl32we615-32-hd-led-hdrhdmix2usbx2landvbt-6492.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:27.422Z"
+    "scrapedAt": "2026-12-01T20:50:23.697Z"
+  },
+  {
+    "brand": "JVC",
+    "model": "LT-70VAQ7200",
+    "name": "TV JVC LT-70VAQ7200 70\" 4K Android QLED",
+    "slug": "tv-jvc-lt70vaq7200-70-4k-android-qled-5768",
+    "price": 39980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-jvc-lt70vaq7200-70-4k-android-qled-5768.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:24.965Z"
+  },
+  {
+    "brand": "Samsung",
+    "model": "UE50CU8072 Crystal",
+    "name": "TV Samsung UE50CU8072 Crystal 4K Smart Led",
+    "slug": "tv-samsung-ue50cu8072-crystal-4k-smart-led-1598",
+    "price": 24980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-samsung-ue50cu8072-crystal-4k-smart-led-1598.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:26.227Z"
+  },
+  {
+    "brand": "PHILIPS",
+    "model": "50PUS7409/12",
+    "name": "TV PHILIPS 50PUS7409/12 4K  GOOGLE TV",
+    "slug": "tv-philips-50pus740912-4k--google-tv-5774",
+    "price": 21980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-philips-50pus740912-4k-google-tv-5774.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:27.487Z"
+  },
+  {
+    "brand": "NEO",
+    "model": "55-VUS 924",
+    "name": "TV NEO 55-VUS 924 55\" 4K Smart LED",
+    "slug": "tv-neo-55vus-924-55-4k-smart-led-2142",
+    "price": 18980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-neo-55vus-924-55-4k-smart-led-2142.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:28.734Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "XR-55A75KAEP",
+    "name": "TV Sony XR-55A75KAEP 55\" 4K Ultra HD OLED GOOGLE /HDMIx4/USBx3/LAN/WiFi/DVB-C-T2-S2",
+    "slug": "tv-sony-xr55a75kaep-55-4k-ultra-hd-oled-google-hdmix4usbx3lanwifidvbct2s2-7123",
+    "price": 66980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-xr55a75kaep-55-4k-ultra-hd-oled-google-hdmix4usbx3lanwifidvbct2s2-7123.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:29.983Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "KD-65X80KAEP",
+    "name": "TV Sony KD-65X80KAEP 65'' 4K Ultra HD LED Smart GOOGLE /HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
+    "slug": "tv-sony-kd65x80kaep-65-4k-ultra-hd-led-smart-google-hdmix4usbx2lanwifidvbct2s2-7124",
+    "price": 60980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-kd65x80kaep-65-4k-ultra-hd-led-smart-google-hdmix4usbx2lanwifidvbct2s2-7124.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:31.229Z"
+  },
+  {
+    "brand": "JVC",
+    "model": "LT50VAQ7200 Android",
+    "name": "TV JVC 50\" LT50VAQ7200 Android QLED",
+    "slug": "tv-jvc-50-lt50vaq7200-android-qled-1696",
+    "price": 21980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-jvc-50-lt50vaq7200-android-qled-1696.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:32.481Z"
+  },
+  {
+    "brand": "XIAOMI",
+    "model": "S Mini LED 55",
+    "name": "TV XIAOMI S Mini LED 55\" 4K Qled Google",
+    "slug": "tv-xiaomi-s-mini-led-55-4k-qled-google-9203",
+    "price": 30980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-xiaomi-s-mini-led-55-4k-qled-google-9203.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:33.728Z"
+  },
+  {
+    "brand": "XIAOMI",
+    "model": "S Mini LED 75",
+    "name": "TV XIAOMI S Mini LED 75\" 4K Qled Google",
+    "slug": "tv-xiaomi-s-mini-led-75-4k-qled-google-9205",
+    "price": 49980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-xiaomi-s-mini-led-75-4k-qled-google-9205.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:34.977Z"
+  },
+  {
+    "brand": "JVC",
+    "model": "LT43VA8000",
+    "name": "TV JVC LT43VA8000 43\" 4K Android LED Wifi/HDMIx4/USBx2/DVB-T/T2/C Tuner",
+    "slug": "tv-jvc-lt43va8000-43-4k-android-led-wifihdmix4usbx2dvbtt2c-tuner-9406",
+    "price": 20980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-jvc-lt43va8000-43-4k-android-led-wifihdmix4usbx2dvbtt2c-tuner-9406.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:36.235Z"
+  },
+  {
+    "brand": "Samsung",
+    "model": "UE50DU8072UXXH Crystal",
+    "name": "TV Samsung UE50DU8072UXXH Crystal 4K Smart LED TV",
+    "slug": "tv-samsung-ue50du8072uxxh-crystal-4k-smart-led-tv-6920",
+    "price": 23980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-samsung-ue50du8072uxxh-crystal-4k-smart-led-tv-6920.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:37.497Z"
+  },
+  {
+    "brand": "Vivax",
+    "model": "Imago",
+    "name": "TV Vivax Imago LED TV40LE115T2S2",
+    "slug": "tv-vivax-imago-led-tv40le115t2s2-6922",
+    "price": 8480,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-vivax-imago-led-tv40le115t2s2-6922.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:38.743Z"
+  },
+  {
+    "brand": "THOMSON",
+    "model": "43UG5C14",
+    "name": "TV THOMSON 43UG5C14 43\" UHD Google TV Frameless",
+    "slug": "tv-thomson-43ug5c14-43-uhd-google-tv-frameless-7946",
+    "price": 14980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-thomson-43ug5c14-43-uhd-google-tv-frameless-7946.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:39.998Z"
+  },
+  {
+    "brand": "Vivax",
+    "model": "58UHD10K",
+    "name": "TV Vivax 58\" 58UHD10K 4K LED",
+    "slug": "tv-vivax-58-58uhd10k-4k-led-5650",
+    "price": 21980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-vivax-58-58uhd10k-4k-led-5650.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:41.244Z"
+  },
+  {
+    "brand": "Philips",
+    "model": "32PHS6605",
+    "name": "TV Philips 32PHS6605 32\" HD LED Smart HDMIx3/USBx2/DVB-T/T2/T2-HD/C/S/S2",
+    "slug": "tv-philips-32phs6605-32-hd-led-smart-hdmix3usbx2dvbtt2t2hdcss2-8409",
+    "price": 10390,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-philips-32phs6605-32-hd-led-smart-hdmix3usbx2dvbtt2t2hdcss2-8409.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:42.493Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "KD-43X75WLPAEP",
+    "name": "TV Sony KD-43X75WLPAEP 43\" 4K Ultra HD GOOGLE TV/HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
+    "slug": "tv-sony-kd43x75wlpaep-43-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-0552",
+    "price": 26980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-kd43x75wlpaep-43-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-0552.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:43.741Z"
+  },
+  {
+    "brand": "Sony",
+    "model": "KD-65X75WLPAEP",
+    "name": "TV Sony KD-65X75WLPAEP 65\" 4K Ultra HD GOOGLE TV/HDMIx4/USBx2/LAN/WiFi/DVB-C-T2-S2",
+    "slug": "tv-sony-kd65x75wlpaep-65-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9533",
+    "price": 42980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-sony-kd65x75wlpaep-65-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9533.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:44.989Z"
+  },
+  {
+    "brand": "NEO",
+    "model": "43FHD14F25",
+    "name": "TV NEO 43\" 43FHD14F25  FHD SMART TV ANDROID 14",
+    "slug": "tv-neo-43-43fhd14f25--fhd-smart-tv-android-14-8275",
+    "price": 10480,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-neo-43-43fhd14f25-fhd-smart-tv-android-14-8275.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:46.238Z"
   },
   {
     "brand": "Sony",
@@ -668,7 +646,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-sony-kd55x80j-55-4k-ultra-hd-smart-led-androidhdmix4usbx3lanwifidvbct2s2-1895.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:29.647Z"
+    "scrapedAt": "2026-12-01T20:50:47.489Z"
   },
   {
     "brand": "Philips",
@@ -679,18 +657,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-philips-55-55pus7609-4k-ultra-hd-led-smart-7298.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:30.869Z"
-  },
-  {
-    "brand": "Samsung",
-    "model": "UE50CU7172 Crystal",
-    "name": "TV Samsung 50\" UE50CU7172 Crystal 4K Smart LED HDMIx3/DVB-T2/DVB-C/DVB-S2",
-    "slug": "tv-samsung-50-ue50cu7172-crystal-4k-smart-led-hdmix3dvbt2dvbcdvbs2-2362",
-    "price": 25480,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-samsung-50-ue50cu7172-crystal-4k-smart-led-hdmix3dvbt2dvbcdvbs2-2362.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:32.098Z"
+    "scrapedAt": "2026-12-01T20:50:48.738Z"
   },
   {
     "brand": "PHILIPS",
@@ -701,7 +668,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-philips-55pus8009-55-4k-ambilight-smart-ultra-hd-led-tv-3436.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:33.328Z"
+    "scrapedAt": "2026-12-01T20:50:50.954Z"
   },
   {
     "brand": "PHILIPS",
@@ -712,7 +679,18 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-philips-55pus740912-4k-google-tv-5775.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:34.553Z"
+    "scrapedAt": "2026-12-01T20:50:52.203Z"
+  },
+  {
+    "brand": "JVC",
+    "model": "LT50VA3300",
+    "name": "TV JVC 50\" LT50VA3300 4K Android",
+    "slug": "tv-jvc-50-lt50va3300-4k-android-2139",
+    "price": 16980,
+    "inStock": true,
+    "image": "/images/tvs/anhoch/tv-jvc-50-lt50va3300-4k-android-2139.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:50:53.469Z"
   },
   {
     "brand": "NEO",
@@ -723,18 +701,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-neo-32-vf924s-hd-smart-led-2140.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:35.781Z"
-  },
-  {
-    "brand": "JVC",
-    "model": "LT-32VH4300",
-    "name": "TV JVC LT-32VH4300 32\" HD Ready LED",
-    "slug": "tv-jvc-lt32vh4300-32-hd-ready-led-2424",
-    "price": 6480,
-    "inStock": true,
-    "image": "/images/tvs/anhoch/tv-jvc-lt32vh4300-32-hd-ready-led-2424.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:37.005Z"
+    "scrapedAt": "2026-12-01T20:50:54.716Z"
   },
   {
     "brand": "SAMSUNG",
@@ -745,7 +712,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-samsung-ue50cu7092-50-crystal-4k-smart-led-tv-2426.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:38.231Z"
+    "scrapedAt": "2026-12-01T20:50:55.961Z"
   },
   {
     "brand": "Samsung",
@@ -756,7 +723,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-samsung-ue50du7172uxxh-crystal-4k-smart-led-5835.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:39.456Z"
+    "scrapedAt": "2026-12-01T20:50:57.224Z"
   },
   {
     "brand": "Philips",
@@ -767,7 +734,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-philips-32phs5505-32-hd-led-hdmix2usbx1dvbtcss2-black-9615.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:40.680Z"
+    "scrapedAt": "2026-12-01T20:50:58.469Z"
   },
   {
     "brand": "Philips",
@@ -778,7 +745,7 @@
     "inStock": true,
     "image": "/images/tvs/anhoch/tv-philips-43-43pus840012-4k-ultra-hd-qled-ambilight-9176.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:41.906Z"
+    "scrapedAt": "2026-12-01T20:50:59.718Z"
   },
   {
     "brand": "Vivax",
@@ -789,7 +756,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-vivax-imago-32le21k-32-led-smart-7908.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:43.132Z"
+    "scrapedAt": "2026-12-01T20:51:00.964Z"
   },
   {
     "brand": "XIAOMI",
@@ -800,7 +767,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-xiaomi-s-mini-led-65-4k-qled-google-9204.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:44.356Z"
+    "scrapedAt": "2026-12-01T20:51:02.223Z"
   },
   {
     "brand": "Samsung",
@@ -811,7 +778,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-ue55cu7092uxxh-crystal-4k-smart-led-7168.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:45.581Z"
+    "scrapedAt": "2026-12-01T20:51:03.486Z"
   },
   {
     "brand": "THOMSON",
@@ -822,7 +789,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-thomson-40qg4s14-40-qled-fhd-google-tv-frameless-7948.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:46.802Z"
+    "scrapedAt": "2026-12-01T20:51:04.732Z"
   },
   {
     "brand": "THOMSON",
@@ -833,7 +800,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-thomson-65ug5c14-65-uhd-google-tv-frameless-7949.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:48.025Z"
+    "scrapedAt": "2026-12-01T20:51:05.996Z"
   },
   {
     "brand": "JVC",
@@ -844,7 +811,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-jvc-lt50vaq8100-50-4k-android-qled-wifihdmix3usbx2dvbtt2c-tuner-9951.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:49.252Z"
+    "scrapedAt": "2026-12-01T20:51:07.244Z"
   },
   {
     "brand": "JVC",
@@ -855,7 +822,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-jvc-lt40vaf3300-40-full-hd-android-led-tv-7200.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:50.478Z"
+    "scrapedAt": "2026-12-01T20:51:08.489Z"
   },
   {
     "brand": "SAMSUNG",
@@ -866,7 +833,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-50-ue50u8072fuxxh-crystal-4k-smart-led-tv-8225.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:51.703Z"
+    "scrapedAt": "2026-12-01T20:51:09.737Z"
   },
   {
     "brand": "Favorit",
@@ -877,7 +844,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-favorit-32-32u20b20d-hd-led-smart-android-7714.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:52.931Z"
+    "scrapedAt": "2026-12-01T20:51:10.979Z"
   },
   {
     "brand": "Favorit",
@@ -888,7 +855,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-favorit-43-43u20b20d-full-hd-led-smart-tv-android-7715.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:54.156Z"
+    "scrapedAt": "2026-12-01T20:51:12.229Z"
   },
   {
     "brand": "PHILIPS",
@@ -899,7 +866,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-philips-43-43pus801012-4k-smart-ultra-hd-led-ambilight-8227.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:55.380Z"
+    "scrapedAt": "2026-12-01T20:51:13.475Z"
   },
   {
     "brand": "Favorit",
@@ -910,7 +877,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-favorit-50-d50f135rf-full-hd-led-smart-android-7716.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:56.607Z"
+    "scrapedAt": "2026-12-01T20:51:14.722Z"
   },
   {
     "brand": "Philips",
@@ -921,7 +888,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-philips-55pus801012-55-ultra-hd-smart-8229.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:57.834Z"
+    "scrapedAt": "2026-12-01T20:51:15.969Z"
   },
   {
     "brand": "Philips",
@@ -932,7 +899,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-philips-40-40pfs6009-full-hd-smart-tv-7718.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:09:59.058Z"
+    "scrapedAt": "2026-12-01T20:51:17.217Z"
   },
   {
     "brand": "Samsung",
@@ -943,7 +910,18 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-50-ue50au8072ux-crystal-4k-led-smart-hdmi-x3usbx2dvb-s2t2-9203.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:00.284Z"
+    "scrapedAt": "2026-12-01T20:51:18.463Z"
+  },
+  {
+    "brand": "Philips",
+    "model": "65PUS8010/12",
+    "name": "TV Philips 65\" 65PUS8010/12 65\" UHD LED SMART TV AMBILIGHT",
+    "slug": "tv-philips-65-65pus801012-65-uhd-led-smart-tv-ambilight-8500",
+    "price": 32980,
+    "inStock": false,
+    "image": "/images/tvs/anhoch/tv-philips-65-65pus801012-65-uhd-led-smart-tv-ambilight-8500.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:51:19.707Z"
   },
   {
     "brand": "VIVAX",
@@ -954,7 +932,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-vivax-led-tv32le115t2s2-32-hd-ready-2302.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:01.506Z"
+    "scrapedAt": "2026-12-01T20:51:20.957Z"
   },
   {
     "brand": "Sony",
@@ -965,18 +943,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-sony-kd75x75wlpaep-75-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9534.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:02.732Z"
-  },
-  {
-    "brand": "NEO",
-    "model": "43FHD14F25",
-    "name": "TV NEO 43\" 43FHD14F25  FHD SMART TV ANDROID 14",
-    "slug": "tv-neo-43-43fhd14f25--fhd-smart-tv-android-14-8275",
-    "price": 10480,
-    "inStock": false,
-    "image": "/images/tvs/anhoch/tv-neo-43-43fhd14f25-fhd-smart-tv-android-14-8275.jpg",
-    "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:03.955Z"
+    "scrapedAt": "2026-12-01T20:51:22.201Z"
   },
   {
     "brand": "Samsung",
@@ -987,7 +954,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-65qe65q80aatxxh-qled-4k-smart-hdmix3usbx2optwifidvbcs2dts-0542.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:05.182Z"
+    "scrapedAt": "2026-12-01T20:51:23.450Z"
   },
   {
     "brand": "Philips",
@@ -998,7 +965,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-philips-32phs680812-32-hd-smart-led-1835.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:07.193Z"
+    "scrapedAt": "2026-12-01T20:51:24.701Z"
   },
   {
     "brand": "Favorit",
@@ -1009,7 +976,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-favorit-32-32df2p4t2s214hd-led-7294.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:08.417Z"
+    "scrapedAt": "2026-12-01T20:51:25.945Z"
   },
   {
     "brand": "JVC",
@@ -1020,7 +987,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/jvc-lt65va3300-4k-ultra-hd-led-tv-6271.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:09.638Z"
+    "scrapedAt": "2026-12-01T20:51:27.193Z"
   },
   {
     "brand": "Samsung",
@@ -1031,7 +998,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-55-ue55du8072uxxh-crystal-4k-smart-led-7299.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:10.862Z"
+    "scrapedAt": "2026-12-01T20:51:29.198Z"
   },
   {
     "brand": "Philips",
@@ -1042,7 +1009,18 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-philips-65-65pus7609-4k-ultra-hd-led-smart-7300.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:12.082Z"
+    "scrapedAt": "2026-12-01T20:51:30.446Z"
+  },
+  {
+    "brand": "Samsung",
+    "model": "UE50CU7172 Crystal",
+    "name": "TV Samsung 50\" UE50CU7172 Crystal 4K Smart LED HDMIx3/DVB-T2/DVB-C/DVB-S2",
+    "slug": "tv-samsung-50-ue50cu7172-crystal-4k-smart-led-hdmix3dvbt2dvbcdvbs2-2362",
+    "price": 25480,
+    "inStock": false,
+    "image": "/images/tvs/anhoch/tv-samsung-50-ue50cu7172-crystal-4k-smart-led-hdmix3dvbt2dvbcdvbs2-2362.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:51:31.706Z"
   },
   {
     "brand": "Samsung",
@@ -1053,7 +1031,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-ue65du8072uxxh-crystal-4k-smart-led-5772.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:13.308Z"
+    "scrapedAt": "2026-12-01T20:51:32.959Z"
   },
   {
     "brand": "Samsung",
@@ -1064,7 +1042,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-qe55q60aauxxh-55-qled-4k-smart-hdmix3usbx2optwifidvbcs2dts-9549.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:14.531Z"
+    "scrapedAt": "2026-12-01T20:51:34.202Z"
   },
   {
     "brand": "PHILIPS",
@@ -1075,7 +1053,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-philips-55pus700912-4k-ultra-hd-smart-tv-5773.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:15.754Z"
+    "scrapedAt": "2026-12-01T20:51:35.447Z"
   },
   {
     "brand": "Samsung",
@@ -1086,7 +1064,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-ue55cu8072-crystal-4k-smart-led-1599.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:16.981Z"
+    "scrapedAt": "2026-12-01T20:51:36.706Z"
   },
   {
     "brand": "PHILIPS",
@@ -1097,7 +1075,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-philips-55pus807912-4k-ambilight-smart-tv-5776.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:18.204Z"
+    "scrapedAt": "2026-12-01T20:51:37.954Z"
   },
   {
     "brand": "HISENSE",
@@ -1108,7 +1086,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-hisense-32a4k-32-hd-ready-smart-led-5779.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:19.426Z"
+    "scrapedAt": "2026-12-01T20:51:39.200Z"
   },
   {
     "brand": "JVC",
@@ -1119,7 +1097,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-jvc-lt32vah3300-32-hd-smart-7842.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:20.649Z"
+    "scrapedAt": "2026-12-01T20:51:40.449Z"
   },
   {
     "brand": "JVC",
@@ -1130,7 +1108,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-jvc-32-32vh5300-32-smart-led-2136.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:21.872Z"
+    "scrapedAt": "2026-12-01T20:51:41.697Z"
   },
   {
     "brand": "JVC",
@@ -1141,7 +1119,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-jvc-55-lt55vaq3200-4k-android-qled-1887.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:23.099Z"
+    "scrapedAt": "2026-12-01T20:51:42.947Z"
   },
   {
     "brand": "JVC",
@@ -1152,7 +1130,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-jvc-55-lt55va3300-4k-android-1888.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:24.327Z"
+    "scrapedAt": "2026-12-01T20:51:44.196Z"
   },
   {
     "brand": "Samsung",
@@ -1163,7 +1141,18 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-55-qe55q7f2auxxh-qled-tv-smart-tv-tizen-os-8625.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:25.553Z"
+    "scrapedAt": "2026-12-01T20:51:45.445Z"
+  },
+  {
+    "brand": "JVC",
+    "model": "LT-32VH4300",
+    "name": "TV JVC LT-32VH4300 32\" HD Ready LED",
+    "slug": "tv-jvc-lt32vh4300-32-hd-ready-led-2424",
+    "price": 6480,
+    "inStock": false,
+    "image": "/images/tvs/anhoch/tv-jvc-lt32vh4300-32-hd-ready-led-2424.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:51:46.692Z"
   },
   {
     "brand": "Sony",
@@ -1174,7 +1163,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-sony-xr55x90laep-55-4k-ultra-hd-full-array-led-google-hdmix4usbx2lanwifi-2474.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:26.780Z"
+    "scrapedAt": "2026-12-01T20:51:47.939Z"
   },
   {
     "brand": "Samsung",
@@ -1185,7 +1174,7 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-43-ue43au7172-crystal-4k-led-smart-hdmi-x3usbx1dvb-s2t2-9109.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:28.004Z"
+    "scrapedAt": "2026-12-01T20:51:49.187Z"
   },
   {
     "brand": "Samsung",
@@ -1196,7 +1185,18 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-samsung-50-qe50q7f2aauxxh-qled-4k-smart-led-tv-9175.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:29.229Z"
+    "scrapedAt": "2026-12-01T20:51:50.434Z"
+  },
+  {
+    "brand": "PHILIPS",
+    "model": "55PUS8450/12 55`",
+    "name": "TV 55\" PHILIPS 55PUS8450/12 55` 4K Ambilight Smart Ultra HD QLED TV",
+    "slug": "tv-55-philips-55pus845012-55-4k-ambilight-smart-ultra-hd-qled-tv-9000",
+    "price": 21980,
+    "inStock": false,
+    "image": "/images/tvs/anhoch/tv-55-philips-55pus845012-55-4k-ambilight-smart-ultra-hd-qled-tv-9000.jpg",
+    "store": "Anhoch",
+    "scrapedAt": "2026-12-01T20:51:51.683Z"
   },
   {
     "brand": "NEO",
@@ -1207,6 +1207,6 @@
     "inStock": false,
     "image": "/images/tvs/anhoch/tv-neo-32-32hd14f25-hd-tv-smart-android-14-8501.jpg",
     "store": "Anhoch",
-    "scrapedAt": "2026-11-04T10:10:30.454Z"
+    "scrapedAt": "2026-12-01T20:51:52.931Z"
   }
 ]

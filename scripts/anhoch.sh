@@ -27,8 +27,10 @@ if [ ! -f "$SCRATCH" ]; then
   exit 1
 fi
 
-COUNT=$(node -e "console.log(require('$SCRATCH').length)")
-OLD=$(node -e "try{console.log(require('$LIVE').length)}catch(e){console.log(0)}")
+# Релативни патеки (веќе сме во $ROOT): Node на Windows не ги разбира
+# Git Bash патеките од типот /d/... и паѓа со MODULE_NOT_FOUND.
+COUNT=$(node -e "console.log(require('./src/data/anhochTvs.json').length)")
+OLD=$(node -e "try{console.log(require('./src/Data/anhochTvs.json').length)}catch(e){console.log(0)}")
 
 echo
 echo "  прочитани : $COUNT производи"
@@ -49,11 +51,22 @@ if [ "${1:-}" != "--upload" ]; then
   esac
 fi
 
-cp "$SCRATCH" "$LIVE"
+# На Windows src/data и src/Data се иста папка (без разлика на големи
+# букви) — тогаш нема што да се копира, а cp би паднал.
+if [ ! "$SCRATCH" -ef "$LIVE" ]; then
+  cp "$SCRATCH" "$LIVE"
+fi
 echo "→ Зачувано во src/Data/anhochTvs.json"
 
-rsync -az -e "ssh -o BatchMode=yes -o ConnectTimeout=15" \
-  "$LIVE" "$SERVER:/opt/display-mk/src/Data/anhochTvs.json"
+# rsync го нема во Git Bash на Windows — тогаш scp (доаѓа со OpenSSH).
+# Без ова скриптата паѓаше тука тивко: локално зачувано, на серверот ништо.
+REMOTE="$SERVER:/opt/display-mk/src/Data/anhochTvs.json"
+SSH_OPTS=(-o BatchMode=yes -o ConnectTimeout=15)
+if command -v rsync >/dev/null 2>&1; then
+  rsync -az -e "ssh ${SSH_OPTS[*]}" "$LIVE" "$REMOTE"
+else
+  scp -q "${SSH_OPTS[@]}" "$LIVE" "$REMOTE"
+fi
 echo "→ Качено на серверот — ноќното скрапирање ќе го користи ова"
 echo
 echo "Готово. Anhoch е свеж; другите три се читаат сами во 03:30."
