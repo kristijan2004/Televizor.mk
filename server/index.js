@@ -341,17 +341,102 @@ const ARTICLE_SECTIONS = [
   инјектирањето би ја покажале/индексирале статија што вистински посетител ја
   гледа како „не постои".
 */
-const readArticles = (section) => {
+const readArticleFile = (section) => {
   try {
-    const data = JSON.parse(
-      fs.readFileSync(path.join(DATA_DIR, section.file), "utf8")
-    );
-    return (data.articles || []).filter((a) => isPublished(a));
+    return JSON.parse(fs.readFileSync(path.join(DATA_DIR, section.file), "utf8"));
   } catch {
     // Нема статии — останатото сепак работи.
-    return [];
+    return { articles: [], categories: [] };
   }
 };
+
+const readArticles = (section) =>
+  (readArticleFile(section).articles || []).filter((a) => isPublished(a));
+
+/*
+  Статиите преку HTTP — за Android апликацијата.
+
+  Веб-страницата ги чита статиите директно од bundle-от, па досега немаше
+  потреба од рута. Апликацијата нема bundle и ѝ треба JSON.
+*/
+const findSection = (name) =>
+  ARTICLE_SECTIONS.find((s) => s.name === String(name || "").toLowerCase());
+
+const articleTime = (a) => {
+  const stamp = a.publishAt || a.date || "";
+  const local = stamp.includes(":") ? stamp.replace(" ", "T") : `${stamp}T00:00`;
+  const time = new Date(local).getTime();
+  return Number.isNaN(time) ? 0 : time;
+};
+
+/*
+  Листата го нема телото намерно: `blocks` и `body` се целиот текст на
+  статијата, па четиринаесет статии во едно барање се неколку мегабајти преку
+  мобилен интернет — за екран што прикажува само наслови. Телото се зема
+  одделно, по статија. `imageCandidates` е помошна листа од градењето;
+  клиентот ја добива веќе избраната патека во `image`.
+*/
+const LIST_OMIT = new Set(["blocks", "body", "publishAt", "imageCandidates"]);
+
+const stripFields = (article, omit) =>
+  Object.fromEntries(Object.entries(article).filter(([k]) => !omit.has(k)));
+
+app.get(
+  "/api/articles",
+  {
+    // Исто како /api/tvs: единствената патека низ која се вади целата листа.
+    config: { rateLimit: { max: 60, timeWindow: "1 minute", keyGenerator: clientIp } },
+  },
+  async (request, reply) => {
+    const section = findSection(request.query?.section);
+
+    if (!section) {
+      return reply.code(400).send({ error: "section мора да е novosti или edu" });
+    }
+
+    const file = readArticleFile(section);
+    const published = (file.articles || [])
+      .filter((a) => isPublished(a))
+      .sort((a, b) => articleTime(b) - articleTime(a));
+
+    // Категорија без ниту една објавена статија зад себе не се враќа —
+    // исто како на клиентот (src/Data/news.js).
+    const used = new Set(published.map((a) => a.category));
+    const categories = (file.categories || []).filter((c) => used.has(c));
+
+    const total = published.length;
+    const limit = Math.max(Number(request.query?.limit) || total, 1);
+    const page = Math.max(Number(request.query?.page) || 1, 1);
+    const offset = (page - 1) * limit;
+
+    reply.header("Cache-Control", "public, max-age=300");
+
+    return {
+      section: section.name,
+      categories,
+      total,
+      items: published.slice(offset, offset + limit).map((a) => stripFields(a, LIST_OMIT)),
+    };
+  }
+);
+
+app.get("/api/articles/:section/:slug", async (request, reply) => {
+  const section = findSection(request.params.section);
+
+  if (!section) {
+    return reply.code(400).send({ error: "section мора да е novosti или edu" });
+  }
+
+  // `readArticles` веќе го применува isPublished, па закажана статија овде
+  // е 404 — важно, бидејќи рутата го враќа самиот текст, не само адресата.
+  const article = readArticles(section).find((a) => a.slug === request.params.slug);
+
+  if (!article) return reply.code(404).send({ error: "Статијата не е пронајдена" });
+
+  reply.header("Cache-Control", "public, max-age=300");
+
+  return stripFields(article, new Set(["imageCandidates"]));
+});
 
 app.get("/sitemap.xml", async (request, reply) => {
   // Нема вистински lastmod за статичните страници (не се следи кога се
