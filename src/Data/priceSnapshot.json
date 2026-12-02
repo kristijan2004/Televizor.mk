@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-11-04T02:31:52.286Z",
+  "takenAt": "2026-12-02T02:31:49.562Z",
   "source": "staging/src/Data/masterTvs.json",
   "listings": {
     "aiwa-43n21|Anhoch": {
@@ -61,16 +61,6 @@
       "price": 6999,
       "regularPrice": 10999,
       "inStock": true
-    },
-    "bautech-32bhr45|DDStore": {
-      "id": "bautech-32bhr45",
-      "store": "DDStore",
-      "brand": "BAUTECH",
-      "model": "32BHR45",
-      "size": 32,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
     },
     "bautech-32bhr55|Setec": {
       "id": "bautech-32bhr55",
@@ -160,7 +150,7 @@
       "size": 32,
       "price": 6480,
       "regularPrice": null,
-      "inStock": true
+      "inStock": false
     },
     "favorit-32u20b-20d|Anhoch": {
       "id": "favorit-32u20b-20d",
@@ -238,7 +228,7 @@
       "brand": "FUEGO",
       "model": "40MC720VDTV",
       "size": 40,
-      "price": 9499,
+      "price": 9999,
       "regularPrice": 10999,
       "inStock": true
     },
@@ -258,7 +248,7 @@
       "brand": "FUEGO",
       "model": "43MC720VDTV",
       "size": 43,
-      "price": 10999,
+      "price": 10499,
       "regularPrice": 11999,
       "inStock": true
     },
@@ -268,7 +258,7 @@
       "brand": "FUEGO",
       "model": "50ELU720GTV",
       "size": 50,
-      "price": 13999,
+      "price": 14999,
       "regularPrice": 16999,
       "inStock": true
     },
@@ -278,7 +268,7 @@
       "brand": "FUEGO",
       "model": "55CH844GTV",
       "size": 55,
-      "price": 21499,
+      "price": 22999,
       "regularPrice": 24999,
       "inStock": true
     },
@@ -318,7 +308,7 @@
       "brand": "FUEGO",
       "model": "65ELU720GTV",
       "size": 65,
-      "price": 22999,
+      "price": 21999,
       "regularPrice": 27999,
       "inStock": true
     },
@@ -328,7 +318,7 @@
       "brand": "FUEGO",
       "model": "85ELU720GTV",
       "size": 85,
-      "price": 51999,
+      "price": 49999,
       "regularPrice": 59999,
       "inStock": true
     },
@@ -341,16 +331,6 @@
       "price": 13995,
       "regularPrice": 19999,
       "inStock": true
-    },
-    "haier-h43k85fux|DDStore": {
-      "id": "haier-h43k85fux",
-      "store": "DDStore",
-      "brand": "HAIER",
-      "model": "H43K85FUX",
-      "size": 43,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
     },
     "haier-h43k85gux|Setec": {
       "id": "haier-h43k85gux",
@@ -382,16 +362,6 @@
       "regularPrice": 22999,
       "inStock": true
     },
-    "haier-h43s80gux|DDStore": {
-      "id": "haier-h43s80gux",
-      "store": "DDStore",
-      "brand": "HAIER",
-      "model": "H43S80GUX",
-      "size": 43,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
-    },
     "haier-h50k85fux|Setec": {
       "id": "haier-h50k85fux",
       "store": "Setec",
@@ -412,16 +382,6 @@
       "regularPrice": 24999,
       "inStock": true
     },
-    "haier-h55k85fux|DDStore": {
-      "id": "haier-h55k85fux",
-      "store": "DDStore",
-      "brand": "HAIER",
-      "model": "H55K85FUX",
-      "size": 55,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
-    },
     "haier-h55q80fux|Setec": {
       "id": "haier-h55q80fux",
       "store": "Setec",
@@ -431,16 +391,6 @@
       "price": 24999,
       "regularPrice": 31999,
       "inStock": true
-    },
-    "haier-h55q80fux|DDStore": {
-      "id": "haier-h55q80fux",
-      "store": "DDStore",
-      "brand": "HAIER",
-      "model": "H55Q80FUX",
-      "size": 55,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
     },
     "haier-h55s80gux|Setec": {
       "id": "haier-h55s80gux",
@@ -471,16 +421,6 @@
       "price": 29999,
       "regularPrice": 39999,
       "inStock": true
-    },
-    "haier-h65q80fux|DDStore": {
-      "id": "haier-h65q80fux",
-      "store": "DDStore",
-      "brand": "HAIER",
-      "model": "H65Q80FUX",
-      "size": 65,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
     },
     "haier-h65s80gux|Setec": {
       "id": "haier-h65s80gux",
@@ -530,7 +470,7 @@
       "size": 32,
       "price": 7995,
       "regularPrice": 10999,
-      "inStock": true
+      "inStock": false
     },
     "hisense-32a4s|Setec": {
       "id": "hisense-32a4s",
@@ -538,7 +478,7 @@
       "brand": "HISENSE",
       "model": "32A4S",
       "size": 32,
-      "price": 9999,
+      "price": 10499,
       "regularPrice": 10999,
       "inStock": true
     },
@@ -558,7 +498,7 @@
       "brand": "HISENSE",
       "model": "40A4S",
       "size": 40,
-      "price": 12499,
+      "price": 11999,
       "regularPrice": 12999,
       "inStock": true
     },
@@ -648,7 +588,7 @@
       "brand": "HISENSE",
       "model": "50E7S",
       "size": 50,
-      "price": 22999,
+      "price": 23499,
       "regularPrice": 23999,
       "inStock": true
     },
@@ -658,7 +598,7 @@
       "brand": "HISENSE",
       "model": "50E7S",
       "size": 50,
-      "price": 23499,
+      "price": 21999,
       "regularPrice": 24999,
       "inStock": true
     },
@@ -678,7 +618,7 @@
       "brand": "HISENSE",
       "model": "55A6S",
       "size": 55,
-      "price": 23999,
+      "price": 22999,
       "regularPrice": 24999,
       "inStock": true
     },
@@ -710,7 +650,7 @@
       "size": 55,
       "price": 19995,
       "regularPrice": 28999,
-      "inStock": true
+      "inStock": false
     },
     "hisense-55e7q-pro|Setec": {
       "id": "hisense-55e7q-pro",
@@ -738,18 +678,8 @@
       "brand": "HISENSE",
       "model": "55E7S",
       "size": 55,
-      "price": 26499,
+      "price": 26999,
       "regularPrice": 27999,
-      "inStock": true
-    },
-    "hisense-55e7s|DDStore": {
-      "id": "hisense-55e7s",
-      "store": "DDStore",
-      "brand": "HISENSE",
-      "model": "55E7S",
-      "size": 55,
-      "price": 27889,
-      "regularPrice": null,
       "inStock": true
     },
     "hisense-55e7s-pro|Setec": {
@@ -768,7 +698,7 @@
       "brand": "HISENSE",
       "model": "55E7S PRO",
       "size": 55,
-      "price": 32999,
+      "price": 29999,
       "regularPrice": 39999,
       "inStock": true
     },
@@ -888,7 +818,7 @@
       "brand": "HISENSE",
       "model": "65E7S",
       "size": 65,
-      "price": 29999,
+      "price": 31999,
       "regularPrice": 36999,
       "inStock": true
     },
@@ -950,16 +880,6 @@
       "size": 65,
       "price": 39999,
       "regularPrice": 49999,
-      "inStock": true
-    },
-    "hisense-65u7se|Neptun": {
-      "id": "hisense-65u7se",
-      "store": "Neptun",
-      "brand": "HISENSE",
-      "model": "65U7SE",
-      "size": 65,
-      "price": 39999,
-      "regularPrice": 52999,
       "inStock": true
     },
     "hisense-65u7se-pro|Setec": {
@@ -1080,7 +1000,7 @@
       "size": 75,
       "price": 64999,
       "regularPrice": 74990,
-      "inStock": true
+      "inStock": false
     },
     "hisense-75ur8s|Setec": {
       "id": "hisense-75ur8s",
@@ -1090,16 +1010,6 @@
       "size": 75,
       "price": 99999,
       "regularPrice": 109999,
-      "inStock": true
-    },
-    "hisense-75ur9s|Setec": {
-      "id": "hisense-75ur9s",
-      "store": "Setec",
-      "brand": "HISENSE",
-      "model": "75UR9S",
-      "size": 75,
-      "price": 129999,
-      "regularPrice": 139999,
       "inStock": true
     },
     "hisense-85a6q|Setec": {
@@ -1120,7 +1030,7 @@
       "size": 85,
       "price": 59995,
       "regularPrice": 72999,
-      "inStock": true
+      "inStock": false
     },
     "hisense-85e7s|Setec": {
       "id": "hisense-85e7s",
@@ -1152,6 +1062,16 @@
       "regularPrice": 92990,
       "inStock": false
     },
+    "hisense-98e7s|Setec": {
+      "id": "hisense-98e7s",
+      "store": "Setec",
+      "brand": "HISENSE",
+      "model": "98E7S",
+      "size": 98,
+      "price": 99999,
+      "regularPrice": 109999,
+      "inStock": false
+    },
     "jvc-32vh5300|Anhoch": {
       "id": "jvc-32vh5300",
       "store": "Anhoch",
@@ -1180,7 +1100,7 @@
       "size": 32,
       "price": 6480,
       "regularPrice": null,
-      "inStock": true
+      "inStock": false
     },
     "jvc-lt-40vaf3300|Anhoch": {
       "id": "jvc-lt-40vaf3300",
@@ -1332,16 +1252,6 @@
       "regularPrice": null,
       "inStock": false
     },
-    "lg-100qned86a6|Neptun": {
-      "id": "lg-100qned86a6",
-      "store": "Neptun",
-      "brand": "LG",
-      "model": "100QNED86A6",
-      "size": 100,
-      "price": 169995,
-      "regularPrice": 239999,
-      "inStock": true
-    },
     "lg-100qned87b3|Neptun": {
       "id": "lg-100qned87b3",
       "store": "Neptun",
@@ -1382,6 +1292,16 @@
       "regularPrice": 22999,
       "inStock": true
     },
+    "lg-43-qned72-b3b-4k-ultra-hd|Neptun": {
+      "id": "lg-43-qned72-b3b-4k-ultra-hd",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "43 QNED72 B3B",
+      "size": 43,
+      "price": 25999,
+      "regularPrice": 25999,
+      "inStock": true
+    },
     "lg-43-qned81-b3c|Neptun": {
       "id": "lg-43-qned81-b3c",
       "store": "Neptun",
@@ -1398,7 +1318,7 @@
       "brand": "LG",
       "model": "43QNED70B3C",
       "size": 43,
-      "price": 21999,
+      "price": 19999,
       "regularPrice": 27999,
       "inStock": true
     },
@@ -1432,11 +1352,21 @@
       "regularPrice": 24999,
       "inStock": true
     },
-    "lg-50-qned87-b3a|Neptun": {
-      "id": "lg-50-qned87-b3a",
+    "lg-50-qned72-b3b-4k-uhd|Neptun": {
+      "id": "lg-50-qned72-b3b-4k-uhd",
       "store": "Neptun",
       "brand": "LG",
-      "model": "50 QNED87 B3A",
+      "model": "50 QNED72 B3B",
+      "size": 50,
+      "price": 29999,
+      "regularPrice": 29999,
+      "inStock": true
+    },
+    "lg-50-qned87-b3a-120hz|Neptun": {
+      "id": "lg-50-qned87-b3a-120hz",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "50 QNED87 B3A 120Hz",
       "size": 50,
       "price": 37999,
       "regularPrice": 48999,
@@ -1448,7 +1378,7 @@
       "brand": "LG",
       "model": "50QNED70B3C",
       "size": 50,
-      "price": 24999,
+      "price": 22999,
       "regularPrice": 29999,
       "inStock": true
     },
@@ -1468,7 +1398,7 @@
       "brand": "LG",
       "model": "55 B6 ELC",
       "size": 55,
-      "price": 76999,
+      "price": 59999,
       "regularPrice": 76999,
       "inStock": true
     },
@@ -1498,8 +1428,18 @@
       "brand": "LG",
       "model": "55 MRGB 87B3B",
       "size": 55,
-      "price": 50999,
+      "price": 46999,
       "regularPrice": 78999,
+      "inStock": true
+    },
+    "lg-55-nano-81a3a|Neptun": {
+      "id": "lg-55-nano-81a3a",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "55 NANO 81A3A",
+      "size": 55,
+      "price": 23999,
+      "regularPrice": 31999,
       "inStock": true
     },
     "lg-55-nu800-b3la|Neptun": {
@@ -1520,6 +1460,16 @@
       "size": 55,
       "price": 36999,
       "regularPrice": 36999,
+      "inStock": true
+    },
+    "lg-55-qned72-b3b|Neptun": {
+      "id": "lg-55-qned72-b3b",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "55 QNED72 B3B",
+      "size": 55,
+      "price": 31999,
+      "regularPrice": 31999,
       "inStock": true
     },
     "lg-55-qned7e-b3c|Neptun": {
@@ -1548,7 +1498,7 @@
       "brand": "LG",
       "model": "55C61LA",
       "size": 55,
-      "price": 76999,
+      "price": 74999,
       "regularPrice": 102999,
       "inStock": true
     },
@@ -1602,16 +1552,6 @@
       "regularPrice": 44999,
       "inStock": true
     },
-    "lg-55qned8mb6c|Neptun": {
-      "id": "lg-55qned8mb6c",
-      "store": "Neptun",
-      "brand": "LG",
-      "model": "55QNED8MB6C",
-      "size": 55,
-      "price": 29999,
-      "regularPrice": 41999,
-      "inStock": true
-    },
     "lg-55ua75003la|Neptun": {
       "id": "lg-55ua75003la",
       "store": "Neptun",
@@ -1622,6 +1562,16 @@
       "regularPrice": 31499,
       "inStock": true
     },
+    "lg-65-8mb6c-120hz|Neptun": {
+      "id": "lg-65-8mb6c-120hz",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "65 8MB6C 120Hz",
+      "size": 65,
+      "price": 36999,
+      "regularPrice": 56999,
+      "inStock": true
+    },
     "lg-65-b6-elc|Neptun": {
       "id": "lg-65-b6-elc",
       "store": "Neptun",
@@ -1630,6 +1580,16 @@
       "size": 65,
       "price": 69999,
       "regularPrice": 99999,
+      "inStock": true
+    },
+    "lg-65-g51-lw|Neptun": {
+      "id": "lg-65-g51-lw",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "65 G51 LW",
+      "size": 65,
+      "price": 101995,
+      "regularPrice": 147999,
       "inStock": true
     },
     "lg-65-g61-lw|Neptun": {
@@ -1652,6 +1612,16 @@
       "regularPrice": 164999,
       "inStock": true
     },
+    "lg-65-mrgb-87b3b-4k-ultra-hd-144hz|Neptun": {
+      "id": "lg-65-mrgb-87b3b-4k-ultra-hd-144hz",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "65 MRGB 87B3B",
+      "size": 65,
+      "price": 62999,
+      "regularPrice": 79999,
+      "inStock": true
+    },
     "lg-65-nu800-b3la|Neptun": {
       "id": "lg-65-nu800-b3la",
       "store": "Neptun",
@@ -1672,14 +1642,14 @@
       "regularPrice": 42999,
       "inStock": true
     },
-    "lg-65-qned-87b3a|Neptun": {
-      "id": "lg-65-qned-87b3a",
+    "lg-65-qned71-b3b|Neptun": {
+      "id": "lg-65-qned71-b3b",
       "store": "Neptun",
       "brand": "LG",
-      "model": "65 QNED 87B3A",
+      "model": "65 QNED71 B3B",
       "size": 65,
-      "price": 56999,
-      "regularPrice": 69999,
+      "price": 45999,
+      "regularPrice": 45999,
       "inStock": true
     },
     "lg-65-qned72-b3b|Neptun": {
@@ -1692,14 +1662,34 @@
       "regularPrice": 49999,
       "inStock": true
     },
-    "lg-65-qned8m-b6c-4k-ultra-hd-120hz|Neptun": {
-      "id": "lg-65-qned8m-b6c-4k-ultra-hd-120hz",
+    "lg-65-qned81-b3a|Neptun": {
+      "id": "lg-65-qned81-b3a",
       "store": "Neptun",
       "brand": "LG",
-      "model": "65 QNED8M B6C",
+      "model": "65 QNED81 B3A",
       "size": 65,
-      "price": 36999,
-      "regularPrice": 56999,
+      "price": 49999,
+      "regularPrice": 49999,
+      "inStock": true
+    },
+    "lg-65-qned87-b3a-120hz|Neptun": {
+      "id": "lg-65-qned87-b3a-120hz",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "65 QNED87 B3A 120Hz",
+      "size": 65,
+      "price": 56999,
+      "regularPrice": 69999,
+      "inStock": true
+    },
+    "lg-65-ut-80003-la|Neptun": {
+      "id": "lg-65-ut-80003-la",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "65 UT 80003 LA",
+      "size": 65,
+      "price": 27995,
+      "regularPrice": 44999,
       "inStock": true
     },
     "lg-65b62la|Neptun": {
@@ -1762,6 +1752,26 @@
       "regularPrice": 52999,
       "inStock": true
     },
+    "lg-65qned92a6a|Neptun": {
+      "id": "lg-65qned92a6a",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "65QNED92A6A",
+      "size": 65,
+      "price": 39995,
+      "regularPrice": 71999,
+      "inStock": true
+    },
+    "lg-75-8mb6a-120hz|Neptun": {
+      "id": "lg-75-8mb6a-120hz",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "75 8MB6A 120Hz",
+      "size": 75,
+      "price": 52999,
+      "regularPrice": 74999,
+      "inStock": true
+    },
     "lg-75-mrgb-87b3b|Neptun": {
       "id": "lg-75-mrgb-87b3b",
       "store": "Neptun",
@@ -1778,8 +1788,18 @@
       "brand": "LG",
       "model": "75 NU800 B3LA",
       "size": 75,
-      "price": 36999,
+      "price": 35999,
       "regularPrice": 46999,
+      "inStock": true
+    },
+    "lg-75-nu850-b3la|Neptun": {
+      "id": "lg-75-nu850-b3la",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "75 NU850 B3LA",
+      "size": 75,
+      "price": 52999,
+      "regularPrice": 52999,
       "inStock": true
     },
     "lg-75-qned70-b3a|Neptun": {
@@ -1810,16 +1830,6 @@
       "size": 75,
       "price": 69999,
       "regularPrice": 81999,
-      "inStock": true
-    },
-    "lg-75qned8mb6a|Neptun": {
-      "id": "lg-75qned8mb6a",
-      "store": "Neptun",
-      "brand": "LG",
-      "model": "75QNED8MB6A",
-      "size": 75,
-      "price": 52999,
-      "regularPrice": 74999,
       "inStock": true
     },
     "lg-77-b6-elc|Neptun": {
@@ -1862,6 +1872,16 @@
       "regularPrice": 184999,
       "inStock": true
     },
+    "lg-83-g61-lw|Neptun": {
+      "id": "lg-83-g61-lw",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "83 G61 LW",
+      "size": 83,
+      "price": 249999,
+      "regularPrice": 309999,
+      "inStock": true
+    },
     "lg-83c61la|Neptun": {
       "id": "lg-83c61la",
       "store": "Neptun",
@@ -1902,6 +1922,16 @@
       "regularPrice": 89999,
       "inStock": true
     },
+    "lg-85-qned81-b3a-4k-ultra-hd|Neptun": {
+      "id": "lg-85-qned81-b3a-4k-ultra-hd",
+      "store": "Neptun",
+      "brand": "LG",
+      "model": "85 QNED81 B3A",
+      "size": 85,
+      "price": 99999,
+      "regularPrice": 99999,
+      "inStock": true
+    },
     "lg-86-mrgb-87b3b|Neptun": {
       "id": "lg-86-mrgb-87b3b",
       "store": "Neptun",
@@ -1912,11 +1942,11 @@
       "regularPrice": 174999,
       "inStock": true
     },
-    "lg-86-qned87-b3a-4k-ultra-hd|Neptun": {
-      "id": "lg-86-qned87-b3a-4k-ultra-hd",
+    "lg-86-qned87-b3a-120hz|Neptun": {
+      "id": "lg-86-qned87-b3a-120hz",
       "store": "Neptun",
       "brand": "LG",
-      "model": "86 QNED87 B3A",
+      "model": "86 QNED87 B3A 120Hz",
       "size": 86,
       "price": 109999,
       "regularPrice": 159999,
@@ -1928,8 +1958,18 @@
       "brand": "LG",
       "model": "98 NU900 B6LB",
       "size": 98,
-      "price": 96999,
+      "price": 89999,
       "regularPrice": 119999,
+      "inStock": true
+    },
+    "metz-55muf7000z|DDStore": {
+      "id": "metz-55muf7000z",
+      "store": "DDStore",
+      "brand": "METZ",
+      "model": "55MUF7000Z",
+      "size": 55,
+      "price": 21500,
+      "regularPrice": null,
       "inStock": true
     },
     "neo-32hd14f25|Anhoch": {
@@ -1990,6 +2030,16 @@
       "size": 32,
       "price": 7480,
       "regularPrice": null,
+      "inStock": true
+    },
+    "philips-100pqs9001|Setec": {
+      "id": "philips-100pqs9001",
+      "store": "Setec",
+      "brand": "PHILIPS",
+      "model": "100PQS9001",
+      "size": 100,
+      "price": 104999,
+      "regularPrice": 119999,
       "inStock": true
     },
     "philips-32phs5500|Anhoch": {
@@ -2092,16 +2142,6 @@
       "regularPrice": 17999,
       "inStock": true
     },
-    "philips-43pfs6808-12|DDStore": {
-      "id": "philips-43pfs6808-12",
-      "store": "DDStore",
-      "brand": "PHILIPS",
-      "model": "43PFS6808/12",
-      "size": 43,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
-    },
     "philips-43pus7000|Anhoch": {
       "id": "philips-43pus7000",
       "store": "Anhoch",
@@ -2120,7 +2160,7 @@
       "size": 43,
       "price": 14995,
       "regularPrice": 17999,
-      "inStock": true
+      "inStock": false
     },
     "philips-43pus7009|Setec": {
       "id": "philips-43pus7009",
@@ -2202,6 +2242,16 @@
       "regularPrice": 22999,
       "inStock": true
     },
+    "philips-50pqs8501|Setec": {
+      "id": "philips-50pqs8501",
+      "store": "Setec",
+      "brand": "PHILIPS",
+      "model": "50PQS8501",
+      "size": 50,
+      "price": 25999,
+      "regularPrice": 29999,
+      "inStock": true
+    },
     "philips-50pus7000|Anhoch": {
       "id": "philips-50pus7000",
       "store": "Anhoch",
@@ -2222,15 +2272,15 @@
       "regularPrice": 20999,
       "inStock": true
     },
-    "philips-50pus7000|DDStore": {
-      "id": "philips-50pus7000",
-      "store": "DDStore",
+    "philips-50pus7001|Setec": {
+      "id": "philips-50pus7001",
+      "store": "Setec",
       "brand": "PHILIPS",
-      "model": "50PUS7000",
+      "model": "50PUS7001",
       "size": 50,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
+      "price": 22999,
+      "regularPrice": 25999,
+      "inStock": true
     },
     "philips-50pus7409|Anhoch": {
       "id": "philips-50pus7409",
@@ -2271,16 +2321,6 @@
       "price": 17999,
       "regularPrice": 20999,
       "inStock": true
-    },
-    "philips-50pus7810|DDStore": {
-      "id": "philips-50pus7810",
-      "store": "DDStore",
-      "brand": "PHILIPS",
-      "model": "50PUS7810",
-      "size": 50,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
     },
     "philips-50pus8010|Anhoch": {
       "id": "philips-50pus8010",
@@ -2342,6 +2382,16 @@
       "regularPrice": 64999,
       "inStock": true
     },
+    "philips-55oled801|Setec": {
+      "id": "philips-55oled801",
+      "store": "Setec",
+      "brand": "PHILIPS",
+      "model": "55OLED801",
+      "size": 55,
+      "price": 64999,
+      "regularPrice": 74999,
+      "inStock": true
+    },
     "philips-55pml8709|Setec": {
       "id": "philips-55pml8709",
       "store": "Setec",
@@ -2352,6 +2402,16 @@
       "regularPrice": 42999,
       "inStock": true
     },
+    "philips-55pqs8501|Setec": {
+      "id": "philips-55pqs8501",
+      "store": "Setec",
+      "brand": "PHILIPS",
+      "model": "55PQS8501",
+      "size": 55,
+      "price": 29999,
+      "regularPrice": 34999,
+      "inStock": true
+    },
     "philips-55pus7000|Setec": {
       "id": "philips-55pus7000",
       "store": "Setec",
@@ -2360,6 +2420,16 @@
       "size": 55,
       "price": 19999,
       "regularPrice": 29999,
+      "inStock": true
+    },
+    "philips-55pus7001|Setec": {
+      "id": "philips-55pus7001",
+      "store": "Setec",
+      "brand": "PHILIPS",
+      "model": "55PUS7001",
+      "size": 55,
+      "price": 22999,
+      "regularPrice": 26999,
       "inStock": true
     },
     "philips-55pus7009-12|Anhoch": {
@@ -2410,7 +2480,7 @@
       "size": 55,
       "price": 24980,
       "regularPrice": null,
-      "inStock": false
+      "inStock": true
     },
     "philips-55pus8010|Anhoch": {
       "id": "philips-55pus8010",
@@ -2480,7 +2550,7 @@
       "size": 55,
       "price": 21980,
       "regularPrice": null,
-      "inStock": true
+      "inStock": false
     },
     "philips-55pus8450|Setec": {
       "id": "philips-55pus8450",
@@ -2600,7 +2670,7 @@
       "size": 65,
       "price": 32980,
       "regularPrice": null,
-      "inStock": true
+      "inStock": false
     },
     "philips-65pus8010|Setec": {
       "id": "philips-65pus8010",
@@ -2662,16 +2732,6 @@
       "regularPrice": 52999,
       "inStock": true
     },
-    "philips-75mled950-12|DDStore": {
-      "id": "philips-75mled950-12",
-      "store": "DDStore",
-      "brand": "PHILIPS",
-      "model": "75MLED950/12",
-      "size": 75,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
-    },
     "philips-75pml8709|Setec": {
       "id": "philips-75pml8709",
       "store": "Setec",
@@ -2722,6 +2782,26 @@
       "regularPrice": 49999,
       "inStock": true
     },
+    "philips-77oled811|Setec": {
+      "id": "philips-77oled811",
+      "store": "Setec",
+      "brand": "PHILIPS",
+      "model": "77OLED811",
+      "size": 77,
+      "price": 129999,
+      "regularPrice": 149999,
+      "inStock": true
+    },
+    "philips-85pqs9001|Setec": {
+      "id": "philips-85pqs9001",
+      "store": "Setec",
+      "brand": "PHILIPS",
+      "model": "85PQS9001",
+      "size": 85,
+      "price": 79999,
+      "regularPrice": 89999,
+      "inStock": true
+    },
     "philips-85pus8510|Setec": {
       "id": "philips-85pus8510",
       "store": "Setec",
@@ -2742,6 +2822,16 @@
       "regularPrice": 79999,
       "inStock": true
     },
+    "samsung-frame-qe-55-ls03h-auxxh|Neptun": {
+      "id": "samsung-frame-qe-55-ls03h-auxxh",
+      "store": "Neptun",
+      "brand": "SAMSUNG",
+      "model": "FRAME QE 55 LS03H AUXXH",
+      "size": 55,
+      "price": 54999,
+      "regularPrice": 84999,
+      "inStock": true
+    },
     "samsung-hg55q60aaeuxeh|Setec": {
       "id": "samsung-hg55q60aaeuxeh",
       "store": "Setec",
@@ -2758,7 +2848,7 @@
       "brand": "SAMSUNG",
       "model": "MRE55R85HAUXXH",
       "size": 55,
-      "price": 69999,
+      "price": 64999,
       "regularPrice": 96999,
       "inStock": true
     },
@@ -2768,7 +2858,7 @@
       "brand": "SAMSUNG",
       "model": "MRE55R85HAUXXH",
       "size": 55,
-      "price": 69999,
+      "price": 64999,
       "regularPrice": 96999,
       "inStock": true
     },
@@ -2778,7 +2868,7 @@
       "brand": "SAMSUNG",
       "model": "MRE65R85HAUXXH",
       "size": 65,
-      "price": 89999,
+      "price": 79999,
       "regularPrice": 114999,
       "inStock": true
     },
@@ -2788,18 +2878,8 @@
       "brand": "SAMSUNG",
       "model": "MRE65R85HAUXXH",
       "size": 65,
-      "price": 89999,
+      "price": 79999,
       "regularPrice": 114999,
-      "inStock": true
-    },
-    "samsung-mre65r95hatxxh|Setec": {
-      "id": "samsung-mre65r95hatxxh",
-      "store": "Setec",
-      "brand": "SAMSUNG",
-      "model": "MRE65R95HATXXH",
-      "size": 65,
-      "price": 149999,
-      "regularPrice": 194999,
       "inStock": true
     },
     "samsung-mre65r95hatxxh|Neptun": {
@@ -2808,7 +2888,7 @@
       "brand": "SAMSUNG",
       "model": "MRE65R95HATXXH",
       "size": 65,
-      "price": 149999,
+      "price": 139999,
       "regularPrice": 194999,
       "inStock": true
     },
@@ -2818,7 +2898,7 @@
       "brand": "SAMSUNG",
       "model": "MRE75R85HAUXXH",
       "size": 75,
-      "price": 139999,
+      "price": 104999,
       "regularPrice": 169999,
       "inStock": true
     },
@@ -2922,13 +3002,23 @@
       "regularPrice": 80999,
       "inStock": true
     },
+    "samsung-qe55ls03hauxxh|Setec": {
+      "id": "samsung-qe55ls03hauxxh",
+      "store": "Setec",
+      "brand": "SAMSUNG",
+      "model": "QE55LS03HAUXXH",
+      "size": 55,
+      "price": 54999,
+      "regularPrice": 69999,
+      "inStock": false
+    },
     "samsung-qe55ls03hwuxxh|Setec": {
       "id": "samsung-qe55ls03hwuxxh",
       "store": "Setec",
       "brand": "SAMSUNG",
       "model": "QE55LS03HWUXXH",
       "size": 55,
-      "price": 87999,
+      "price": 69999,
       "regularPrice": 92999,
       "inStock": true
     },
@@ -2982,16 +3072,6 @@
       "regularPrice": 48999,
       "inStock": true
     },
-    "samsung-qe55q8faauxxh|Neptun": {
-      "id": "samsung-qe55q8faauxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "QE55Q8FAAUXXH",
-      "size": 55,
-      "price": 27995,
-      "regularPrice": 48999,
-      "inStock": true
-    },
     "samsung-qe55qn70fauxxh|Setec": {
       "id": "samsung-qe55qn70fauxxh",
       "store": "Setec",
@@ -3000,7 +3080,7 @@
       "size": 55,
       "price": 28995,
       "regularPrice": 65999,
-      "inStock": true
+      "inStock": false
     },
     "samsung-qe55qn70hauxxh|Setec": {
       "id": "samsung-qe55qn70hauxxh",
@@ -3008,7 +3088,7 @@
       "brand": "SAMSUNG",
       "model": "QE55QN70HAUXXH",
       "size": 55,
-      "price": 42999,
+      "price": 36999,
       "regularPrice": 46999,
       "inStock": true
     },
@@ -3040,7 +3120,7 @@
       "size": 55,
       "price": 35995,
       "regularPrice": 71999,
-      "inStock": true
+      "inStock": false
     },
     "samsung-qe55qn80hauxxh|Neptun": {
       "id": "samsung-qe55qn80hauxxh",
@@ -3048,28 +3128,8 @@
       "brand": "SAMSUNG",
       "model": "QE55QN80HAUXXH",
       "size": 55,
-      "price": 49999,
+      "price": 47999,
       "regularPrice": 65999,
-      "inStock": true
-    },
-    "samsung-qe55qn85fauxxh|Neptun": {
-      "id": "samsung-qe55qn85fauxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "QE55QN85FAUXXH",
-      "size": 55,
-      "price": 47995,
-      "regularPrice": 80999,
-      "inStock": true
-    },
-    "samsung-qe55qn90fatxxh|Neptun": {
-      "id": "samsung-qe55qn90fatxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "QE55QN90FATXXH",
-      "size": 55,
-      "price": 57995,
-      "regularPrice": 102999,
       "inStock": true
     },
     "samsung-qe55s85fauxxh|Setec": {
@@ -3088,7 +3148,7 @@
       "brand": "SAMSUNG",
       "model": "QE55S85HEUXXH",
       "size": 55,
-      "price": 79999,
+      "price": 62999,
       "regularPrice": 92999,
       "inStock": true
     },
@@ -3108,7 +3168,7 @@
       "brand": "SAMSUNG",
       "model": "QE55S90HAEXXH",
       "size": 55,
-      "price": 79999,
+      "price": 74999,
       "regularPrice": 107999,
       "inStock": true
     },
@@ -3118,7 +3178,7 @@
       "brand": "SAMSUNG",
       "model": "QE55S90HAEXXH",
       "size": 55,
-      "price": 79999,
+      "price": 74999,
       "regularPrice": 107999,
       "inStock": true
     },
@@ -3132,23 +3192,13 @@
       "regularPrice": 119999,
       "inStock": false
     },
-    "samsung-qe55s95fatxxh|Neptun": {
-      "id": "samsung-qe55s95fatxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "QE55S95FATXXH",
-      "size": 55,
-      "price": 79995,
-      "regularPrice": 142999,
-      "inStock": true
-    },
     "samsung-qe55s95hatxxh|Setec": {
       "id": "samsung-qe55s95hatxxh",
       "store": "Setec",
       "brand": "SAMSUNG",
       "model": "QE55S95HATXXH",
       "size": 55,
-      "price": 109999,
+      "price": 99999,
       "regularPrice": 129999,
       "inStock": false
     },
@@ -3158,19 +3208,9 @@
       "brand": "SAMSUNG",
       "model": "QE65LS03FAUXXH",
       "size": 65,
-      "price": 59995,
+      "price": 54995,
       "regularPrice": 105999,
-      "inStock": true
-    },
-    "samsung-qe65ls03fauxxh|Neptun": {
-      "id": "samsung-qe65ls03fauxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "QE65LS03FAUXXH",
-      "size": 65,
-      "price": 64999,
-      "regularPrice": 105999,
-      "inStock": true
+      "inStock": false
     },
     "samsung-qe65ls03fwuxxh|Setec": {
       "id": "samsung-qe65ls03fwuxxh",
@@ -3180,7 +3220,7 @@
       "size": 65,
       "price": 67995,
       "regularPrice": 109999,
-      "inStock": true
+      "inStock": false
     },
     "samsung-qe65ls03hauxxh|Setec": {
       "id": "samsung-qe65ls03hauxxh",
@@ -3188,19 +3228,9 @@
       "brand": "SAMSUNG",
       "model": "QE65LS03HAUXXH",
       "size": 65,
-      "price": 79999,
+      "price": 69999,
       "regularPrice": 107999,
       "inStock": false
-    },
-    "samsung-qe65ls03hauxxh|Neptun": {
-      "id": "samsung-qe65ls03hauxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "QE65LS03HAUXXH",
-      "size": 65,
-      "price": 79999,
-      "regularPrice": 107999,
-      "inStock": true
     },
     "samsung-qe65ls03hwuxxh|Setec": {
       "id": "samsung-qe65ls03hwuxxh",
@@ -3208,7 +3238,7 @@
       "brand": "SAMSUNG",
       "model": "QE65LS03HWUXXH",
       "size": 65,
-      "price": 114999,
+      "price": 94999,
       "regularPrice": 120999,
       "inStock": true
     },
@@ -3218,7 +3248,17 @@
       "brand": "SAMSUNG",
       "model": "QE65Q7F2AUXXH",
       "size": 65,
-      "price": 30999,
+      "price": 29995,
+      "regularPrice": 59999,
+      "inStock": true
+    },
+    "samsung-qe65q7f2auxxh|Neptun": {
+      "id": "samsung-qe65q7f2auxxh",
+      "store": "Neptun",
+      "brand": "SAMSUNG",
+      "model": "QE65Q7F2AUXXH",
+      "size": 65,
+      "price": 27995,
       "regularPrice": 59999,
       "inStock": true
     },
@@ -3228,7 +3268,7 @@
       "brand": "SAMSUNG",
       "model": "QE65Q7FAAUXXH",
       "size": 65,
-      "price": 33995,
+      "price": 29995,
       "regularPrice": 59999,
       "inStock": true
     },
@@ -3258,7 +3298,7 @@
       "brand": "SAMSUNG",
       "model": "QE65QN70HAUXXH",
       "size": 65,
-      "price": 49999,
+      "price": 44999,
       "regularPrice": 59999,
       "inStock": true
     },
@@ -3268,7 +3308,7 @@
       "brand": "SAMSUNG",
       "model": "QE65QN70HAUXXH",
       "size": 65,
-      "price": 50999,
+      "price": 49999,
       "regularPrice": 62999,
       "inStock": true
     },
@@ -3278,7 +3318,7 @@
       "brand": "SAMSUNG",
       "model": "QE65QN72HAUXXH",
       "size": 65,
-      "price": 49999,
+      "price": 44999,
       "regularPrice": 59999,
       "inStock": true
     },
@@ -3298,7 +3338,7 @@
       "brand": "SAMSUNG",
       "model": "QE65QN80HAUXXH",
       "size": 65,
-      "price": 66999,
+      "price": 63999,
       "regularPrice": 84999,
       "inStock": true
     },
@@ -3308,18 +3348,8 @@
       "brand": "SAMSUNG",
       "model": "QE65QN80HAUXXH",
       "size": 65,
-      "price": 67999,
+      "price": 64999,
       "regularPrice": 84999,
-      "inStock": true
-    },
-    "samsung-qe65qn900-atxxh|Neptun": {
-      "id": "samsung-qe65qn900-atxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "QE65QN900 ATXXH",
-      "size": 65,
-      "price": 99995,
-      "regularPrice": 289999,
       "inStock": true
     },
     "samsung-qe65s85faexxh|Setec": {
@@ -3328,7 +3358,7 @@
       "brand": "SAMSUNG",
       "model": "QE65S85FAEXXH",
       "size": 65,
-      "price": 69995,
+      "price": 59995,
       "regularPrice": 123999,
       "inStock": true
     },
@@ -3338,7 +3368,7 @@
       "brand": "SAMSUNG",
       "model": "QE65S85HEUXXH",
       "size": 65,
-      "price": 84999,
+      "price": 69999,
       "regularPrice": 119999,
       "inStock": true
     },
@@ -3348,9 +3378,9 @@
       "brand": "SAMSUNG",
       "model": "QE65S90FAEXXH",
       "size": 65,
-      "price": 79995,
+      "price": 69995,
       "regularPrice": 129999,
-      "inStock": true
+      "inStock": false
     },
     "samsung-qe65s90haexxh|Setec": {
       "id": "samsung-qe65s90haexxh",
@@ -3358,7 +3388,7 @@
       "brand": "SAMSUNG",
       "model": "QE65S90HAEXXH",
       "size": 65,
-      "price": 94999,
+      "price": 89999,
       "regularPrice": 129999,
       "inStock": true
     },
@@ -3368,7 +3398,7 @@
       "brand": "SAMSUNG",
       "model": "QE65S90HAEXXH",
       "size": 65,
-      "price": 94999,
+      "price": 89999,
       "regularPrice": 129999,
       "inStock": true
     },
@@ -3378,7 +3408,7 @@
       "brand": "SAMSUNG",
       "model": "QE65S95FATXXH",
       "size": 65,
-      "price": 109995,
+      "price": 94995,
       "regularPrice": 199999,
       "inStock": true
     },
@@ -3388,19 +3418,9 @@
       "brand": "SAMSUNG",
       "model": "QE65S95HFTXXH",
       "size": 65,
-      "price": 149999,
+      "price": 119999,
       "regularPrice": 184999,
       "inStock": true
-    },
-    "samsung-qe65s99hatxxh|Setec": {
-      "id": "samsung-qe65s99hatxxh",
-      "store": "Setec",
-      "brand": "SAMSUNG",
-      "model": "QE65S99HATXXH",
-      "size": 65,
-      "price": 184999,
-      "regularPrice": 199999,
-      "inStock": false
     },
     "samsung-qe75q7faauxxh|Setec": {
       "id": "samsung-qe75q7faauxxh",
@@ -3410,7 +3430,7 @@
       "size": 75,
       "price": 49995,
       "regularPrice": 90999,
-      "inStock": true
+      "inStock": false
     },
     "samsung-qe75qn70hauxxh|Setec": {
       "id": "samsung-qe75qn70hauxxh",
@@ -3448,9 +3468,9 @@
       "brand": "SAMSUNG",
       "model": "QE77S85FAEXXH",
       "size": 77,
-      "price": 109995,
+      "price": 99995,
       "regularPrice": 198999,
-      "inStock": true
+      "inStock": false
     },
     "samsung-qe77s90hatxxh|Setec": {
       "id": "samsung-qe77s90hatxxh",
@@ -3458,7 +3478,7 @@
       "brand": "SAMSUNG",
       "model": "QE77S90HATXXH",
       "size": 77,
-      "price": 133999,
+      "price": 122999,
       "regularPrice": 192999,
       "inStock": true
     },
@@ -3468,17 +3488,17 @@
       "brand": "SAMSUNG",
       "model": "QE77S90HATXXH",
       "size": 77,
-      "price": 133999,
+      "price": 122999,
       "regularPrice": 192999,
       "inStock": true
     },
-    "samsung-qe77s95hftxxh|Setec": {
+    "samsung-qe77s95hftxxh|Neptun": {
       "id": "samsung-qe77s95hftxxh",
-      "store": "Setec",
+      "store": "Neptun",
       "brand": "SAMSUNG",
       "model": "QE77S95HFTXXH",
       "size": 77,
-      "price": 199999,
+      "price": 179999,
       "regularPrice": 254999,
       "inStock": true
     },
@@ -3490,7 +3510,7 @@
       "size": 85,
       "price": 66995,
       "regularPrice": 109999,
-      "inStock": true
+      "inStock": false
     },
     "samsung-ue-43cu7092uxxh|Anhoch": {
       "id": "samsung-ue-43cu7092uxxh",
@@ -3588,7 +3608,7 @@
       "brand": "SAMSUNG",
       "model": "UE43M70HAUXXH",
       "size": 43,
-      "price": 27999,
+      "price": 21999,
       "regularPrice": 29999,
       "inStock": true
     },
@@ -3618,7 +3638,7 @@
       "brand": "SAMSUNG",
       "model": "UE43U8072HUXXH",
       "size": 43,
-      "price": 19999,
+      "price": 18999,
       "regularPrice": 24999,
       "inStock": true
     },
@@ -3628,8 +3648,18 @@
       "brand": "SAMSUNG",
       "model": "UE43U8092FUXXH",
       "size": 43,
-      "price": 17999,
+      "price": 16999,
       "regularPrice": 24999,
+      "inStock": true
+    },
+    "samsung-ue43u8092huxxh|Setec": {
+      "id": "samsung-ue43u8092huxxh",
+      "store": "Setec",
+      "brand": "SAMSUNG",
+      "model": "UE43U8092HUXXH",
+      "size": 43,
+      "price": 18999,
+      "regularPrice": 22999,
       "inStock": true
     },
     "samsung-ue50au8072ux|Anhoch": {
@@ -3660,7 +3690,7 @@
       "size": 50,
       "price": 25480,
       "regularPrice": null,
-      "inStock": true
+      "inStock": false
     },
     "samsung-ue50cu8072|Anhoch": {
       "id": "samsung-ue50cu8072",
@@ -3688,7 +3718,7 @@
       "brand": "SAMSUNG",
       "model": "UE50M70HAUXXH",
       "size": 50,
-      "price": 24999,
+      "price": 22999,
       "regularPrice": 30999,
       "inStock": true
     },
@@ -3708,7 +3738,7 @@
       "brand": "SAMSUNG",
       "model": "UE50U8072HUXXH",
       "size": 50,
-      "price": 20499,
+      "price": 20999,
       "regularPrice": 27999,
       "inStock": true
     },
@@ -3720,6 +3750,16 @@
       "size": 50,
       "price": 18999,
       "regularPrice": 29999,
+      "inStock": true
+    },
+    "samsung-ue50u8092huxxh|Setec": {
+      "id": "samsung-ue50u8092huxxh",
+      "store": "Setec",
+      "brand": "SAMSUNG",
+      "model": "UE50U8092HUXXH",
+      "size": 50,
+      "price": 19999,
+      "regularPrice": 25999,
       "inStock": true
     },
     "samsung-ue55cu8072|Anhoch": {
@@ -3748,7 +3788,7 @@
       "brand": "SAMSUNG",
       "model": "UE55M70HAUXXH",
       "size": 55,
-      "price": 27999,
+      "price": 25999,
       "regularPrice": 33999,
       "inStock": true
     },
@@ -3758,7 +3798,7 @@
       "brand": "SAMSUNG",
       "model": "UE55M70HAUXXH",
       "size": 55,
-      "price": 27999,
+      "price": 31999,
       "regularPrice": 33999,
       "inStock": true
     },
@@ -3778,7 +3818,7 @@
       "brand": "SAMSUNG",
       "model": "UE55M72HAUXXH",
       "size": 55,
-      "price": 33999,
+      "price": 24999,
       "regularPrice": 33999,
       "inStock": true
     },
@@ -3788,7 +3828,7 @@
       "brand": "SAMSUNG",
       "model": "UE55M80HAUXXH",
       "size": 55,
-      "price": 28999,
+      "price": 26999,
       "regularPrice": 37999,
       "inStock": true
     },
@@ -3798,7 +3838,7 @@
       "brand": "SAMSUNG",
       "model": "UE55M80HAUXXH",
       "size": 55,
-      "price": 28999,
+      "price": 26999,
       "regularPrice": 37999,
       "inStock": true
     },
@@ -3822,6 +3862,16 @@
       "regularPrice": 32999,
       "inStock": true
     },
+    "samsung-ue55u8092huxxh|Setec": {
+      "id": "samsung-ue55u8092huxxh",
+      "store": "Setec",
+      "brand": "SAMSUNG",
+      "model": "UE55U8092HUXXH",
+      "size": 55,
+      "price": 22999,
+      "regularPrice": 29999,
+      "inStock": true
+    },
     "samsung-ue65du7192uxxh|Setec": {
       "id": "samsung-ue65du7192uxxh",
       "store": "Setec",
@@ -3838,7 +3888,7 @@
       "brand": "SAMSUNG",
       "model": "UE65M70HAUXXH",
       "size": 65,
-      "price": 35999,
+      "price": 32999,
       "regularPrice": 45999,
       "inStock": true
     },
@@ -3848,7 +3898,7 @@
       "brand": "SAMSUNG",
       "model": "UE65M70HAUXXH",
       "size": 65,
-      "price": 35999,
+      "price": 41799,
       "regularPrice": 45999,
       "inStock": true
     },
@@ -3859,16 +3909,6 @@
       "model": "UE65M72HAUXXH",
       "size": 65,
       "price": 35999,
-      "regularPrice": 45999,
-      "inStock": true
-    },
-    "samsung-samsung-ue65m72hauxxh|Neptun": {
-      "id": "samsung-samsung-ue65m72hauxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "UE65M72HAUXXH",
-      "size": 65,
-      "price": 45999,
       "regularPrice": 45999,
       "inStock": true
     },
@@ -3898,7 +3938,7 @@
       "brand": "SAMSUNG",
       "model": "UE65U8072HUXXH",
       "size": 65,
-      "price": 33999,
+      "price": 31999,
       "regularPrice": 43999,
       "inStock": true
     },
@@ -3910,6 +3950,16 @@
       "size": 65,
       "price": 29999,
       "regularPrice": 44999,
+      "inStock": true
+    },
+    "samsung-ue65u8092huxxh|Setec": {
+      "id": "samsung-ue65u8092huxxh",
+      "store": "Setec",
+      "brand": "SAMSUNG",
+      "model": "UE65U8092HUXXH",
+      "size": 65,
+      "price": 31999,
+      "regularPrice": 39999,
       "inStock": true
     },
     "samsung-ue75du7172uxxh|Setec": {
@@ -3938,7 +3988,27 @@
       "brand": "SAMSUNG",
       "model": "UE75M70HAUXXH",
       "size": 75,
+      "price": 59999,
+      "regularPrice": 64999,
+      "inStock": true
+    },
+    "samsung-ue-75-m72h-auxxh-ultra-hd-4k|Setec": {
+      "id": "samsung-ue-75-m72h-auxxh-ultra-hd-4k",
+      "store": "Setec",
+      "brand": "SAMSUNG",
+      "model": "UE75M72HAUXXH",
+      "size": 75,
       "price": 48999,
+      "regularPrice": 64999,
+      "inStock": true
+    },
+    "samsung-ue-75-m72h-auxxh-ultra-hd-4k|Neptun": {
+      "id": "samsung-ue-75-m72h-auxxh-ultra-hd-4k",
+      "store": "Neptun",
+      "brand": "SAMSUNG",
+      "model": "UE75M72HAUXXH",
+      "size": 75,
+      "price": 59849,
       "regularPrice": 64999,
       "inStock": true
     },
@@ -3948,7 +4018,7 @@
       "brand": "SAMSUNG",
       "model": "UE75M80HAUXXH",
       "size": 75,
-      "price": 56999,
+      "price": 49999,
       "regularPrice": 74999,
       "inStock": true
     },
@@ -3958,7 +4028,7 @@
       "brand": "SAMSUNG",
       "model": "UE75M80HAUXXH",
       "size": 75,
-      "price": 56999,
+      "price": 49999,
       "regularPrice": 74999,
       "inStock": true
     },
@@ -3968,7 +4038,7 @@
       "brand": "SAMSUNG",
       "model": "UE75U8072HUXXH",
       "size": 75,
-      "price": 46999,
+      "price": 39999,
       "regularPrice": 58999,
       "inStock": true
     },
@@ -3982,13 +4052,23 @@
       "regularPrice": 66999,
       "inStock": true
     },
+    "samsung-ue75u8092huxxh|Setec": {
+      "id": "samsung-ue75u8092huxxh",
+      "store": "Setec",
+      "brand": "SAMSUNG",
+      "model": "UE75U8092HUXXH",
+      "size": 75,
+      "price": 44999,
+      "regularPrice": 55999,
+      "inStock": true
+    },
     "samsung-ue85m70hauxxh|Setec": {
       "id": "samsung-ue85m70hauxxh",
       "store": "Setec",
       "brand": "SAMSUNG",
       "model": "UE85M70HAUXXH",
       "size": 85,
-      "price": 73999,
+      "price": 72999,
       "regularPrice": 94999,
       "inStock": true
     },
@@ -3998,7 +4078,7 @@
       "brand": "SAMSUNG",
       "model": "UE85M70HAUXXH",
       "size": 85,
-      "price": 73999,
+      "price": 79999,
       "regularPrice": 94999,
       "inStock": true
     },
@@ -4008,7 +4088,7 @@
       "brand": "SAMSUNG",
       "model": "UE85M80HAUXXH",
       "size": 85,
-      "price": 89999,
+      "price": 79999,
       "regularPrice": 104999,
       "inStock": true
     },
@@ -4018,7 +4098,7 @@
       "brand": "SAMSUNG",
       "model": "UE85M80HAUXXH",
       "size": 85,
-      "price": 89999,
+      "price": 79999,
       "regularPrice": 104999,
       "inStock": true
     },
@@ -4028,17 +4108,7 @@
       "brand": "SAMSUNG",
       "model": "UE85U8072FUXXH",
       "size": 85,
-      "price": 64995,
-      "regularPrice": 109999,
-      "inStock": true
-    },
-    "samsung-ue85u8072fuxxh|Neptun": {
-      "id": "samsung-ue85u8072fuxxh",
-      "store": "Neptun",
-      "brand": "SAMSUNG",
-      "model": "UE85U8072FUXXH",
-      "size": 85,
-      "price": 64995,
+      "price": 59995,
       "regularPrice": 109999,
       "inStock": true
     },
@@ -4048,7 +4118,7 @@
       "brand": "SAMSUNG",
       "model": "UE85U8072HUXXH",
       "size": 85,
-      "price": 72999,
+      "price": 68999,
       "regularPrice": 84999,
       "inStock": true
     },
@@ -4058,8 +4128,18 @@
       "brand": "SAMSUNG",
       "model": "UE85U8092FUXXH",
       "size": 85,
-      "price": 69999,
+      "price": 64995,
       "regularPrice": 109999,
+      "inStock": true
+    },
+    "samsung-ue85u8092huxxh|Setec": {
+      "id": "samsung-ue85u8092huxxh",
+      "store": "Setec",
+      "brand": "SAMSUNG",
+      "model": "UE85U8092HUXXH",
+      "size": 85,
+      "price": 64999,
+      "regularPrice": 79999,
       "inStock": true
     },
     "samsung-ue98du9072uxxh|Setec": {
@@ -4068,7 +4148,7 @@
       "brand": "SAMSUNG",
       "model": "UE98DU9072UXXH",
       "size": 98,
-      "price": 124999,
+      "price": 104999,
       "regularPrice": 199999,
       "inStock": true
     },
@@ -4078,7 +4158,7 @@
       "brand": "SAMSUNG",
       "model": "UE98U9072HUXXH",
       "size": 98,
-      "price": 126999,
+      "price": 109999,
       "regularPrice": 149999,
       "inStock": true
     },
@@ -4088,7 +4168,7 @@
       "brand": "SAMSUNG",
       "model": "UE98U9072HUXXH",
       "size": 98,
-      "price": 126999,
+      "price": 109999,
       "regularPrice": 149999,
       "inStock": true
     },
@@ -4100,7 +4180,7 @@
       "size": 55,
       "price": 74990,
       "regularPrice": null,
-      "inStock": false
+      "inStock": true
     },
     "sony-k55a65pb-cei|Setec": {
       "id": "sony-k55a65pb-cei",
@@ -4180,7 +4260,7 @@
       "size": 65,
       "price": 88990,
       "regularPrice": null,
-      "inStock": false
+      "inStock": true
     },
     "sony-k65a65pb-cei|Setec": {
       "id": "sony-k65a65pb-cei",
@@ -4272,25 +4352,15 @@
       "regularPrice": 89999,
       "inStock": true
     },
-    "sony-k77xr80paep|Setec": {
-      "id": "sony-k77xr80paep",
+    "sony-k77a65pb-cei|Setec": {
+      "id": "sony-k77a65pb-cei",
       "store": "Setec",
       "brand": "SONY",
-      "model": "K77XR80PAEP",
+      "model": "K77A65PB.CEI",
       "size": 77,
-      "price": 149995,
-      "regularPrice": 229999,
+      "price": 127999,
+      "regularPrice": 144999,
       "inStock": true
-    },
-    "sony-k77xr8ab-cei|Setec": {
-      "id": "sony-k77xr8ab-cei",
-      "store": "Setec",
-      "brand": "SONY",
-      "model": "K77XR8AB.CEI",
-      "size": 77,
-      "price": 159990,
-      "regularPrice": 179990,
-      "inStock": false
     },
     "sony-kd-43x75wlpaep|Anhoch": {
       "id": "sony-kd-43x75wlpaep",
@@ -4422,16 +4492,6 @@
       "regularPrice": 9999,
       "inStock": true
     },
-    "st-st-32dh4300|DDStore": {
-      "id": "st-st-32dh4300",
-      "store": "DDStore",
-      "brand": "ST",
-      "model": "ST-32DH4300",
-      "size": 32,
-      "price": 5999,
-      "regularPrice": null,
-      "inStock": true
-    },
     "st-st-32dh5900|Setec": {
       "id": "st-st-32dh5900",
       "store": "Setec",
@@ -4492,16 +4552,6 @@
       "regularPrice": 25999,
       "inStock": true
     },
-    "st-st-50dx7800|DDStore": {
-      "id": "st-st-50dx7800",
-      "store": "DDStore",
-      "brand": "ST",
-      "model": "ST-50DX7800",
-      "size": 50,
-      "price": 14499,
-      "regularPrice": null,
-      "inStock": true
-    },
     "st-st-55dx7900|Setec": {
       "id": "st-st-55dx7900",
       "store": "Setec",
@@ -4542,16 +4592,6 @@
       "regularPrice": 39999,
       "inStock": true
     },
-    "st-st-75dx7900|DDStore": {
-      "id": "st-st-75dx7900",
-      "store": "DDStore",
-      "brand": "ST",
-      "model": "ST-75DX7900",
-      "size": 75,
-      "price": 10,
-      "regularPrice": null,
-      "inStock": false
-    },
     "tcl-32s41k|Setec": {
       "id": "tcl-32s41k",
       "store": "Setec",
@@ -4580,7 +4620,7 @@
       "size": 40,
       "price": 12999,
       "regularPrice": 15999,
-      "inStock": true
+      "inStock": false
     },
     "tcl-40s5l|Setec": {
       "id": "tcl-40s5l",
@@ -4620,6 +4660,16 @@
       "size": 43,
       "price": 12499,
       "regularPrice": 16999,
+      "inStock": false
+    },
+    "tcl-43s59k|Neptun": {
+      "id": "tcl-43s59k",
+      "store": "Neptun",
+      "brand": "TCL",
+      "model": "43S59K",
+      "size": 43,
+      "price": 12499,
+      "regularPrice": 16999,
       "inStock": true
     },
     "tcl-43s5l|Setec": {
@@ -4638,8 +4688,8 @@
       "brand": "TCL",
       "model": "43S5L",
       "size": 43,
-      "price": 15999,
-      "regularPrice": 16999,
+      "price": 17999,
+      "regularPrice": 19999,
       "inStock": true
     },
     "tcl-43t69c|Setec": {
@@ -4660,7 +4710,7 @@
       "size": 50,
       "price": 20999,
       "regularPrice": 22999,
-      "inStock": false
+      "inStock": true
     },
     "tcl-50t69c|Setec": {
       "id": "tcl-50t69c",
@@ -4700,7 +4750,7 @@
       "size": 55,
       "price": 34999,
       "regularPrice": 36999,
-      "inStock": false
+      "inStock": true
     },
     "tcl-55c69k|Neptun": {
       "id": "tcl-55c69k",
@@ -4708,17 +4758,7 @@
       "brand": "TCL",
       "model": "55C69K",
       "size": 55,
-      "price": 29999,
-      "regularPrice": 34999,
-      "inStock": true
-    },
-    "tcl-55c6k|Neptun": {
-      "id": "tcl-55c6k",
-      "store": "Neptun",
-      "brand": "TCL",
-      "model": "55C6K",
-      "size": 55,
-      "price": 25995,
+      "price": 31999,
       "regularPrice": 34999,
       "inStock": true
     },
@@ -4740,7 +4780,7 @@
       "size": 55,
       "price": 50999,
       "regularPrice": 54999,
-      "inStock": false
+      "inStock": true
     },
     "tcl-55p61k|Setec": {
       "id": "tcl-55p61k",
@@ -4758,7 +4798,7 @@
       "brand": "TCL",
       "model": "55P69K",
       "size": 55,
-      "price": 21999,
+      "price": 19999,
       "regularPrice": 28999,
       "inStock": true
     },
@@ -4770,7 +4810,7 @@
       "size": 55,
       "price": 25999,
       "regularPrice": 28999,
-      "inStock": false
+      "inStock": true
     },
     "tcl-55p71k|Setec": {
       "id": "tcl-55p71k",
@@ -4788,7 +4828,7 @@
       "brand": "TCL",
       "model": "55P79K",
       "size": 55,
-      "price": 23999,
+      "price": 19995,
       "regularPrice": 30999,
       "inStock": true
     },
@@ -4798,7 +4838,7 @@
       "brand": "TCL",
       "model": "55P81K",
       "size": 55,
-      "price": 28999,
+      "price": 26999,
       "regularPrice": 31999,
       "inStock": true
     },
@@ -4808,7 +4848,7 @@
       "brand": "TCL",
       "model": "55P89K",
       "size": 55,
-      "price": 28999,
+      "price": 25999,
       "regularPrice": 34999,
       "inStock": true
     },
@@ -4820,7 +4860,7 @@
       "size": 55,
       "price": 32999,
       "regularPrice": 36999,
-      "inStock": false
+      "inStock": true
     },
     "tcl-55t69c|Setec": {
       "id": "tcl-55t69c",
@@ -4838,8 +4878,8 @@
       "brand": "TCL",
       "model": "55T69C",
       "size": 55,
-      "price": 23999,
-      "regularPrice": 25999,
+      "price": 25999,
+      "regularPrice": 29999,
       "inStock": true
     },
     "tcl-55v6c|Setec": {
@@ -4850,26 +4890,16 @@
       "size": 55,
       "price": 17995,
       "regularPrice": 24999,
-      "inStock": true
+      "inStock": false
     },
-    "tcl-65-c7l-144hz-b-o|Neptun": {
-      "id": "tcl-65-c7l-144hz-b-o",
+    "tcl-65-c6k-pro|Neptun": {
+      "id": "tcl-65-c6k-pro",
       "store": "Neptun",
       "brand": "TCL",
-      "model": "65 C7L 144Hz B&O",
+      "model": "65 C6K Pro",
       "size": 65,
-      "price": 56999,
-      "regularPrice": 62999,
-      "inStock": true
-    },
-    "tcl-65a300|Neptun": {
-      "id": "tcl-65a300",
-      "store": "Neptun",
-      "brand": "TCL",
-      "model": "65A300",
-      "size": 65,
-      "price": 49995,
-      "regularPrice": 79999,
+      "price": 39999,
+      "regularPrice": 46999,
       "inStock": true
     },
     "tcl-65c61k|Setec": {
@@ -4898,7 +4928,7 @@
       "brand": "TCL",
       "model": "65C79K",
       "size": 65,
-      "price": 56999,
+      "price": 49995,
       "regularPrice": 62999,
       "inStock": true
     },
@@ -4920,7 +4950,7 @@
       "size": 65,
       "price": 82999,
       "regularPrice": 89999,
-      "inStock": false
+      "inStock": true
     },
     "tcl-65p61k|Setec": {
       "id": "tcl-65p61k",
@@ -4942,23 +4972,13 @@
       "regularPrice": 39999,
       "inStock": true
     },
-    "tcl-65p79k|Neptun": {
-      "id": "tcl-65p79k",
-      "store": "Neptun",
-      "brand": "TCL",
-      "model": "65P79K",
-      "size": 65,
-      "price": 33999,
-      "regularPrice": 40999,
-      "inStock": true
-    },
     "tcl-65p79l|Neptun": {
       "id": "tcl-65p79l",
       "store": "Neptun",
       "brand": "TCL",
       "model": "65P79L",
       "size": 65,
-      "price": 33999,
+      "price": 28995,
       "regularPrice": 40999,
       "inStock": true
     },
@@ -4990,7 +5010,7 @@
       "size": 65,
       "price": 72999,
       "regularPrice": 79999,
-      "inStock": false
+      "inStock": true
     },
     "tcl-65t69c|Setec": {
       "id": "tcl-65t69c",
@@ -5009,7 +5029,7 @@
       "model": "65T69C",
       "size": 65,
       "price": 30999,
-      "regularPrice": 35999,
+      "regularPrice": 38999,
       "inStock": true
     },
     "tcl-75c61k|Setec": {
@@ -5022,6 +5042,16 @@
       "regularPrice": 64999,
       "inStock": true
     },
+    "tcl-75c6k|Neptun": {
+      "id": "tcl-75c6k",
+      "store": "Neptun",
+      "brand": "TCL",
+      "model": "75C6K",
+      "size": 75,
+      "price": 56999,
+      "regularPrice": 63999,
+      "inStock": true
+    },
     "tcl-75c71k|Setec": {
       "id": "tcl-75c71k",
       "store": "Setec",
@@ -5030,17 +5060,7 @@
       "size": 75,
       "price": 69999,
       "regularPrice": 79999,
-      "inStock": true
-    },
-    "tcl-75c79k|Neptun": {
-      "id": "tcl-75c79k",
-      "store": "Neptun",
-      "brand": "TCL",
-      "model": "75C79K",
-      "size": 75,
-      "price": 69999,
-      "regularPrice": 82999,
-      "inStock": true
+      "inStock": false
     },
     "tcl-75c79l|Setec": {
       "id": "tcl-75c79l",
@@ -5060,7 +5080,7 @@
       "size": 75,
       "price": 103999,
       "regularPrice": 109999,
-      "inStock": false
+      "inStock": true
     },
     "tcl-75p61k|Setec": {
       "id": "tcl-75p61k",
@@ -5080,16 +5100,6 @@
       "size": 75,
       "price": 45999,
       "regularPrice": 59999,
-      "inStock": true
-    },
-    "tcl-75p79k|Neptun": {
-      "id": "tcl-75p79k",
-      "store": "Neptun",
-      "brand": "TCL",
-      "model": "75P79K",
-      "size": 75,
-      "price": 45999,
-      "regularPrice": 52999,
       "inStock": true
     },
     "tcl-75p79l|Neptun": {
@@ -5118,7 +5128,7 @@
       "brand": "TCL",
       "model": "75P89L",
       "size": 75,
-      "price": 52999,
+      "price": 48995,
       "regularPrice": 56999,
       "inStock": true
     },
@@ -5130,7 +5140,17 @@
       "size": 75,
       "price": 89999,
       "regularPrice": 96999,
-      "inStock": false
+      "inStock": true
+    },
+    "tcl-85-p8l-144hz|Neptun": {
+      "id": "tcl-85-p8l-144hz",
+      "store": "Neptun",
+      "brand": "TCL",
+      "model": "85 P8L 144Hz",
+      "size": 85,
+      "price": 69999,
+      "regularPrice": 77999,
+      "inStock": true
     },
     "tcl-85c69b|Setec": {
       "id": "tcl-85c69b",
@@ -5172,26 +5192,6 @@
       "regularPrice": 109999,
       "inStock": false
     },
-    "tcl-85c803|Neptun": {
-      "id": "tcl-85c803",
-      "store": "Neptun",
-      "brand": "TCL",
-      "model": "85C803",
-      "size": 85,
-      "price": 79995,
-      "regularPrice": 115999,
-      "inStock": true
-    },
-    "tcl-tcl-85c89l|Setec": {
-      "id": "tcl-tcl-85c89l",
-      "store": "Setec",
-      "brand": "TCL",
-      "model": "85C89L",
-      "size": 85,
-      "price": 129999,
-      "regularPrice": 139999,
-      "inStock": false
-    },
     "tcl-85p71k|Setec": {
       "id": "tcl-85p71k",
       "store": "Setec",
@@ -5218,7 +5218,7 @@
       "brand": "TCL",
       "model": "85P79K",
       "size": 85,
-      "price": 67999,
+      "price": 59995,
       "regularPrice": 72999,
       "inStock": true
     },
@@ -5240,7 +5240,17 @@
       "size": 85,
       "price": 114999,
       "regularPrice": 119999,
-      "inStock": false
+      "inStock": true
+    },
+    "tcl-98-c7l|Neptun": {
+      "id": "tcl-98-c7l",
+      "store": "Neptun",
+      "brand": "TCL",
+      "model": "98 C7L",
+      "size": 98,
+      "price": 149999,
+      "regularPrice": 151999,
+      "inStock": true
     },
     "tcl-98c69b|Setec": {
       "id": "tcl-98c69b",
@@ -5262,25 +5272,15 @@
       "regularPrice": 154999,
       "inStock": true
     },
-    "tcl-98c71k|Setec": {
-      "id": "tcl-98c71k",
-      "store": "Setec",
+    "tcl-98c6k|Neptun": {
+      "id": "tcl-98c6k",
+      "store": "Neptun",
       "brand": "TCL",
-      "model": "98C71K",
+      "model": "98C6K",
       "size": 98,
-      "price": 139999,
-      "regularPrice": 189999,
-      "inStock": false
-    },
-    "tcl-98c79l|Setec": {
-      "id": "tcl-98c79l",
-      "store": "Setec",
-      "brand": "TCL",
-      "model": "98C79L",
-      "size": 98,
-      "price": 139999,
-      "regularPrice": 149999,
-      "inStock": false
+      "price": 114999,
+      "regularPrice": 129999,
+      "inStock": true
     },
     "tcl-98p81k|Setec": {
       "id": "tcl-98p81k",
@@ -5310,7 +5310,7 @@
       "size": 43,
       "price": 12995,
       "regularPrice": 22999,
-      "inStock": false
+      "inStock": true
     },
     "telefunken-55quak9140bx|Setec": {
       "id": "telefunken-55quak9140bx",
@@ -5320,7 +5320,7 @@
       "size": 55,
       "price": 17995,
       "regularPrice": 34999,
-      "inStock": true
+      "inStock": false
     },
     "thomson-40qg4s14|Anhoch": {
       "id": "thomson-40qg4s14",
@@ -5432,26 +5432,6 @@
       "regularPrice": null,
       "inStock": true
     },
-    "xiaomi-ela5918gl|DDStore": {
-      "id": "xiaomi-ela5918gl",
-      "store": "DDStore",
-      "brand": "XIAOMI",
-      "model": "ELA5918GL",
-      "size": 55,
-      "price": 22001,
-      "regularPrice": 24526,
-      "inStock": true
-    },
-    "xiaomi-ela6488gl|DDStore": {
-      "id": "xiaomi-ela6488gl",
-      "store": "DDStore",
-      "brand": "XIAOMI",
-      "model": "ELA6488GL",
-      "size": 75,
-      "price": 47153,
-      "regularPrice": 49370,
-      "inStock": true
-    },
     "xiaomi-s-mini-led-55|Anhoch": {
       "id": "xiaomi-s-mini-led-55",
       "store": "Anhoch",
@@ -5470,7 +5450,7 @@
       "size": 65,
       "price": 39980,
       "regularPrice": null,
-      "inStock": true
+      "inStock": false
     },
     "xiaomi-s-mini-led-75|Anhoch": {
       "id": "xiaomi-s-mini-led-75",

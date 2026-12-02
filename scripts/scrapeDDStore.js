@@ -74,22 +74,65 @@ function getProductsFromHtml(raw) {
       .replace(/\s+/g, " ")
       .trim();
 
-    const priceMatch = text.match(/([\d.]+)\s*ден/);
-    const price = priceMatch
-      ? Number(priceMatch[1].replace(/\./g, ""))
-      : null;
+    /*
+     * Цената се чита од Magento атрибутот, не од текстот на производот.
+     *
+     * Зошто: текстот на <li> ги содржи и inline CSS/JS блоковите и рокот
+     * за достава „7–10 дена". Старото /([\d.]+)\s*ден/ го фаќаше „10 дена"
+     * („ден" е почеток и на „дена") и за Philips 43PFS6808 враќаше цена
+     * 10 денари. Тоа влегува во priceHistory.jsonl и го крева
+     * известувањето за поевтинување, па затоа се чита од
+     * data-price-amount, каде што бројот е навистина цената.
+     */
+    const priceOf = type => {
+      const raw = item
+        .find(`[data-price-type="${type}"][data-price-amount]`)
+        .first()
+        .attr("data-price-amount");
 
-    let regularPrice = null;
+      if (raw == null || raw === "") return null;
 
-    const regularMatch = text.match(
-      /Регуларна цена\s*([\d.]+)\s*ден/i
-    );
+      // Magento враќа „14400.0002" / „11998.9952" — цената е цел денар.
+      const value = Math.round(Number(raw));
 
-    if (regularMatch) {
-      regularPrice = Number(
-        regularMatch[1].replace(/\./g, "")
-      );
+      return Number.isFinite(value) && value > 0 ? value : null;
+    };
+
+    let price = priceOf("finalPrice");
+    let regularPrice = priceOf("oldPrice");
+
+    /*
+     * Ако атрибутот го нема, се паѓа на текстот — но „ден" мора да е цел
+     * збор („ден", „ден.", „денари"), за да не се фати „дена"/„денови".
+     */
+    const PRICE_IN_TEXT = /([\d.]+)\s*ден(?:ари)?(?![а-шА-Шa-z])/;
+
+    if (price == null) {
+      const priceMatch = text.match(PRICE_IN_TEXT);
+
+      if (priceMatch) {
+        price = Number(priceMatch[1].replace(/\./g, ""));
+      }
     }
+
+    if (regularPrice == null) {
+      const regularMatch = text.match(
+        new RegExp("Регуларна цена\\s*" + PRICE_IN_TEXT.source, "i")
+      );
+
+      if (regularMatch) {
+        regularPrice = Number(
+          regularMatch[1].replace(/\./g, "")
+        );
+      }
+    }
+
+    /*
+     * Цена под 1.000 ден. не постои за телевизор — тоа е погрешно
+     * прочитан број. Подобро без цена отколку со лажна.
+     */
+    if (price != null && price < 1000) price = null;
+    if (regularPrice != null && regularPrice < 1000) regularPrice = null;
 
     const img = item.find("img").first();
 

@@ -1,6 +1,6 @@
 [
   {
-    "name": "TV Philips 43\" 43PFS6808/12 — LED Full HD, Titan OS",
+    "name": "Телевизор Philips 43PFS6808 — 43\", LED Full HD, Titan OS",
     "price": 14400,
     "regularPrice": null,
     "inStock": null,
@@ -9,34 +9,16 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 50\" 50PUS7409/12 — LED 4K UHD, Google TV",
-    "price": 19999,
-    "regularPrice": null,
-    "inStock": null,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/a/b/ab8ef8dec4d922d03f6626e2.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-philips-50pus7409-12-4k-uhd-led-google-tv.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Bautech 32\" 32BHR45 — LED HD Ready",
+    "name": "Телевизор Bautech 32\" 32BHR45 — LED HD Ready",
     "price": 6999,
     "regularPrice": null,
-    "inStock": null,
+    "inStock": true,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1024871_95_w.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/bautech-32bhr45-32-82cm-hd-ready-led-tv.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 65\" 65PUS7000/12 — LED 4K UHD, Titan OS",
-    "price": 27999,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1025236_87_w.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-philips-65pus7000-12-4k-uhd-led-smart-tv.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Bautech 43\" 43BFH80 — LED Full HD, Android TV",
+    "name": "Телевизор Bautech 43\" 43BFH80 — LED Full HD, Android TV",
     "price": 11999,
     "regularPrice": null,
     "inStock": true,
@@ -45,16 +27,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Vivax 32\" TV-32LE117T2S2 — LED HD Ready, non-Smart",
-    "price": 5713,
-    "regularPrice": 6326,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1026236_97_w.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/vivax-imago-led-tv-32le117t2s2-reg.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Philips 50\" 50PUS8010/12 — LED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 50\" 50PUS8010-12 — LED 4K UHD, Titan OS",
     "price": 19500,
     "regularPrice": null,
     "inStock": true,
@@ -63,7 +36,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 50\" 50PUS7000/12 — LED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 50\" 50PUS7000-12 — LED 4K UHD, Titan OS",
     "price": 16999,
     "regularPrice": null,
     "inStock": null,
@@ -72,7 +45,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 43\" 43PUS8010/12 — LED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 43\" 43PUS8010-12 — LED 4K UHD, Titan OS",
     "price": 16999,
     "regularPrice": null,
     "inStock": true,
@@ -81,7 +54,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV ST 65\" ST-65DQ8000 — QLED 4K UHD, Android TV",
+    "name": "Телевизор ST 65\" ST-65DQ8000 — QLED 4K UHD, Android TV",
     "price": 23499,
     "regularPrice": null,
     "inStock": true,
@@ -90,7 +63,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV ST 50\" ST-50DX7800 — LED 4K UHD, Android TV",
+    "name": "Телевизор ST 50\" ST-50DX7800 — LED 4K UHD, Android TV",
     "price": 14499,
     "regularPrice": null,
     "inStock": true,
@@ -99,7 +72,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV ST 32\" ST-32DH4300 — LED HD Ready",
+    "name": "Телевизор ST 32\" ST-32DH4300 — LED HD Ready",
     "price": 5999,
     "regularPrice": null,
     "inStock": true,
@@ -108,16 +81,16 @@
     "store": "DDStore"
   },
   {
-    "name": "TV ST 75\" ST-75DX7900 — LED 4K UHD, Android TV",
+    "name": "Телевизор ST 75\" ST-75DX7900 — LED 4K UHD, Android TV",
     "price": 32999,
     "regularPrice": null,
-    "inStock": null,
+    "inStock": true,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1027429_73_w.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/st-75dx7900-75-189cm-android-smart-ultrahd-led-tv.html",
     "store": "DDStore"
   },
   {
-    "name": "TV ST 43\" ST-43DH8000 — LED Full HD, Android TV",
+    "name": "Телевизор ST 43\" ST-43DH8000 — LED Full HD, Android TV",
     "price": 10999,
     "regularPrice": null,
     "inStock": true,
@@ -126,7 +99,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV ST 32\" ST-32DH5900 — LED HD Ready, Android TV",
+    "name": "Телевизор ST 32\" ST-32DH5900 — LED HD Ready, Android TV",
     "price": 7499,
     "regularPrice": null,
     "inStock": true,
@@ -135,7 +108,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV ST 55\" ST-55DX7900 — LED 4K UHD, Android TV",
+    "name": "Телевизор ST 55\" ST-55DX7900 — LED 4K UHD, Android TV",
     "price": 16999,
     "regularPrice": null,
     "inStock": true,
@@ -144,7 +117,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV ST 43\" ST-43DX8000 — LED 4K UHD, Android TV",
+    "name": "Телевизор ST 43\" ST-43DX8000 — LED 4K UHD, Android TV",
     "price": 12999,
     "regularPrice": null,
     "inStock": true,
@@ -153,7 +126,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 75\" 75PUS7810/12 — QLED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 75\" 75PUS7810-12 — QLED 4K UHD, Titan OS",
     "price": 39998,
     "regularPrice": null,
     "inStock": true,
@@ -162,7 +135,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 55\" 55PUS7000/12 — LED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 55\" 55PUS7000-12 — LED 4K UHD, Titan OS",
     "price": 19999,
     "regularPrice": null,
     "inStock": true,
@@ -171,43 +144,25 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Haier 55\" H55Q80FUX — QLED 4K UHD, Google TV",
+    "name": "Телевизор Haier 55\" H55Q80FUX — QLED 4K UHD, Google TV",
     "price": 24999,
     "regularPrice": null,
-    "inStock": null,
+    "inStock": true,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1031757_58_w.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/haier-h55q80fux-55-138cm-google-smart-ultrahd-qled-tv-frameless-4k-3840x2160-high-dynamic-contrast-gaming-120hz-dvb-t2-dvb-c.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Haier 65\" H65Q80FUX — QLED 4K UHD, Google TV",
+    "name": "Телевизор Haier 65\" H65Q80FUX — QLED 4K UHD, Google TV",
     "price": 29999,
     "regularPrice": null,
-    "inStock": null,
+    "inStock": true,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1031758_41_w.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/haier-h65q80fux-65-165cm-google-smart-ultrahd-qled-tv-frameless-4k-3840x2160-high-dynamic-contrast-gaming-120hz-dvb-t2-dvb-c.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 43\" 43PUS7000/12 — LED 4K UHD, Titan OS",
-    "price": 14999,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1031921_84_w.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-philips-43pus7000-12-4k-uhd-led-smart-tv.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Philips 50\" 50PUS7810/12 — QLED 4K UHD, Titan OS",
-    "price": 17999,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1031922_71_w.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-philips-50pus7810-12-4k-uhd-qled-smart-tv.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Haier 65\" H65K85FUX — QLED 4K UHD",
+    "name": "Телевизор Haier 65\" H65K85FUX — 4K UHD",
     "price": 28999,
     "regularPrice": null,
     "inStock": true,
@@ -216,35 +171,35 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Haier 43\" H43K85FUX — LED 4K UHD, Google TV",
+    "name": "Телевизор Haier 43\" H43K85FUX — LED 4K UHD, Google TV",
     "price": 13995,
     "regularPrice": null,
-    "inStock": null,
+    "inStock": true,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1032290_10_w.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/haier-h43k85fux-43-109cm-google-smart-ultrahd-led-tv-frameless-4k-3840x2160-high-dynamic-contrast-dvb-t2-dvb-c-dolby-atmos.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Haier 55\" H55K85FUX — LED 4K UHD, Google TV",
+    "name": "Телевизор Haier 55\" H55K85FUX — LED 4K UHD, Google TV",
     "price": 18999,
     "regularPrice": null,
-    "inStock": null,
+    "inStock": true,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1032292_59_w.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/haier-h55k85fux-55-138cm-google-smart-ultrahd-led-tv-frameless-4k-3840x2160-high-dynamic-contrast-dvb-t2-dvb-c-dolby-atmos.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 85\" 85PUS8510/12 — QLED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 85\" 85PUS8510-12 — QLED 4K UHD, Titan OS",
     "price": 69999,
     "regularPrice": null,
-    "inStock": true,
+    "inStock": null,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1034770_16_w.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tv-philips-85pus8510-12-4k-uhd-qled-smart-ambilight-tv.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 75\" 75MLED950/12 — Mini LED 4K UHD, Titan OS, 144Hz",
-    "price": 10,
+    "name": "Телевизор Philips 75\" 75MLED950-12 — Mini LED 4K UHD, Titan OS, 144Hz",
+    "price": 82999,
     "regularPrice": null,
     "inStock": null,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1036558_73_w.jpg?___store=mk",
@@ -252,16 +207,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 55\" 55PUS7810/12 — QLED 4K UHD, Titan OS",
-    "price": 21999,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1036559_7_w.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-philips-55pus7810-12-4k-uhd-qled-smart-tv.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Philips 65\" 65MLED820/12 — Mini LED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 65\" 65MLED820-12 — Mini LED 4K UHD, Titan OS",
     "price": 34999,
     "regularPrice": null,
     "inStock": true,
@@ -270,7 +216,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 43\" 43PUS8400/12 — QLED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 43\" 43PUS8400-12 — QLED 4K UHD, Titan OS",
     "price": 16499,
     "regularPrice": null,
     "inStock": true,
@@ -279,16 +225,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 55\" 55PUS8400/12 — QLED 4K UHD, Titan OS",
-    "price": 21999,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1036565_54_w.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-philips-55pus8400-12-4k-uhd-qled-smart-ambilight-tv.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Philips 43\" 43PUNT7620/10 — LED 4K UHD, Google TV",
+    "name": "Телевизор Philips 43\" 43PUNT7620-10 — LED 4K UHD, Google TV",
     "price": 13999,
     "regularPrice": null,
     "inStock": true,
@@ -297,7 +234,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 55\" 55PUNT7620/10 — LED 4K UHD, Google TV",
+    "name": "Телевизор Philips 55\" 55PUNT7620-10 — LED 4K UHD, Google TV",
     "price": 18999,
     "regularPrice": null,
     "inStock": true,
@@ -306,34 +243,16 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Metz 50\" 50MQF7500Z — QLED 4K UHD, Google TV, 120Hz",
-    "price": 22990,
-    "regularPrice": null,
-    "inStock": null,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1037864-product_19463_0.png?___store=mk",
-    "url": "https://ddstore.mk/mk/ce-tv-led-smart-50-metz-tv-qled-uhd-4k-120hz-hdmi-usb-google-tv-black-50mqf7500z.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Tesla 40\" Q40E665GFS — QLED Full HD, Google TV",
-    "price": 14207,
+    "name": "Телевизор METZ 55MUF7000Z — 55″, 4K UHD, Direct LED, Google TV",
+    "price": 21500,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/5/3/53552bc6f8e378a851c7d025.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tesla-tv-q40e665gfs-googleqled.html",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/9/5/9596a03737cb5a99f96cd274.jpg?___store=mk",
+    "url": "https://ddstore.mk/mk/ce-tv-led-smart-55-metz-tv-direct-led-uhd-4k-120hz-hdmi-usb-google-tv-frameless-black-55muf7000z.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Aiwa 55\" TS-557NQ (55N27) — QLED 4K UHD, Tizen",
-    "price": 18980,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/d/5/d5da452a17df0c292f775b29.png?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-aiwa-55-55n27-qled-4k-smart-tizen-os-hdmix3-usb-opt-wifi-dvb-cs2-dts.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Philips 32\" 32PHS5500/12 — LED HD Ready",
+    "name": "Телевизор Philips 32\" 32PHS5500-12 — LED HD Ready",
     "price": 8500,
     "regularPrice": null,
     "inStock": true,
@@ -342,7 +261,16 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 40\" 40PFS6050/12 — LED Full HD, Titan OS",
+    "name": "Телевизор Philips 32\" 32PHS6050-12 — LED HD Ready, Titan OS",
+    "price": 9799,
+    "regularPrice": null,
+    "inStock": true,
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1040209_23_w.png?___store=mk",
+    "url": "https://ddstore.mk/mk/tv-philips-32phs6050-12-32-ultra-slim-hd-led-smart-tv.html",
+    "store": "DDStore"
+  },
+  {
+    "name": "Телевизор Philips 40\" 40PFS6050-12 — LED Full HD, Titan OS",
     "price": 12999,
     "regularPrice": null,
     "inStock": true,
@@ -351,7 +279,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 65\" 65PUS7810/12 — QLED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 65\" 65PUS7810-12 — QLED 4K UHD, Titan OS",
     "price": 31999,
     "regularPrice": null,
     "inStock": true,
@@ -360,7 +288,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 65\" 65PUS8400/12 — QLED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 65\" 65PUS8400-12 — QLED 4K UHD, Titan OS",
     "price": 31999,
     "regularPrice": null,
     "inStock": true,
@@ -369,16 +297,16 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Haier 43\" H43S80GUX — QLED 4K UHD, Google TV",
-    "price": 10,
+    "name": "Телевизор Haier 43\" H43S80GUX — QLED 4K UHD, Google TV",
+    "price": 18999,
     "regularPrice": null,
-    "inStock": null,
+    "inStock": true,
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1041023_16_w.png?___store=mk",
     "url": "https://ddstore.mk/mk/haier-h43s80gux-43-109cm-google-smart-ultrahd-qled-tv-frameless-4k-3840x2160-high-dynamic-contrast-gaming-120hz-dvb-t2-dvb-c.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Haier 65\" H65S80GUX — QLED 4K UHD, Google TV",
+    "name": "Телевизор Haier 65\" H65S80GUX — QLED 4K UHD, Google TV",
     "price": 29999,
     "regularPrice": null,
     "inStock": true,
@@ -387,7 +315,7 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Haier 55\" H55S80GUX — QLED 4K UHD, Google TV",
+    "name": "Телевизор Haier 55\" H55S80GUX — QLED 4K UHD, Google TV",
     "price": 22999,
     "regularPrice": null,
     "inStock": true,
@@ -396,61 +324,61 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Tesla 32\" 32E655BHS — LED HD Ready",
+    "name": "Телевизор Tesla 32\" 32E655BHS — LED HD Ready",
     "price": 9215,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/b/f/bfbce53b2964a1392d878c1f.png?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/e/a/eaf9448dd2a16edd240ca02d.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tesla-tv-32e655bhs-32.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Tesla 40\" 40E655BFS — LED Full HD",
+    "name": "Телевизор Tesla 40\" 40E655BFS — LED Full HD",
     "price": 13300,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/7/a/7adef28de3bd15731430a276.png?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/2/0/204b50e60eeef063b00c6613.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tesla-tv-40e655bfs.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Tesla 55\" 55E655BUS — LED 4K UHD, Google TV",
+    "name": "Телевизор Tesla 55\" 55E655BUS — LED 4K UHD, Google TV",
     "price": 21653,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1040948_19_w.png?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/8/4/84c33e99df5380adadbd3567_2.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tesla-tv-55e655bus-uhd-google.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Tesla 43\" Q43E665GFS — QLED Full HD, Google TV",
+    "name": "Телевизор Tesla 43\" Q43E665GFS — QLED Full HD, Google TV",
     "price": 16198,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1040949_51_w.png?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/0/7/0784e3e82794dfebc3f531ba_2.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tesla-tv-q43e665gfs-googleqled.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Hisense 55\" 55E7S — QLED 4K UHD, VIDAA, 120Hz",
-    "price": 27848,
+    "name": "Телевизор Hisense 55\" 55E7S — QLED 4K UHD, VIDAA, 120Hz",
+    "price": 27800,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1041391-TVZ02973_5.jpg?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/b/e/be5db7aa92af861256eab2f7.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/55-inch-55e7s-hi-qled-4k-uhd-smart-tv.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Xiaomi 32\" A Pro 32 2026 (ELA5950GL) — QLED HD Ready, Google TV",
-    "price": 10123,
+    "name": "Телевизор Xiaomi S Mini LED 75 2026 ELA6488GL — 75\", Mini LED 4K UHD, Google TV",
+    "price": 53189,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1041621_79_w.png?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-a-pro-32-2026-ela5950gl.html",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/9/c/9c7cebc465dea305f8ee17f6_1.png?___store=mk",
+    "url": "https://ddstore.mk/mk/tv-s-mini-led-75-2026-ela6488gl.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Haier 43\" H43K85GUX — LED 4K UHD, Google TV",
+    "name": "Телевизор Haier 43\" H43K85GUX — LED 4K UHD, Google TV",
     "price": 14999,
     "regularPrice": null,
     "inStock": true,
@@ -459,129 +387,48 @@
     "store": "DDStore"
   },
   {
-    "name": "TV Xiaomi 43\" A 43U 2026 (ELA6018GL) — QLED 4K UHD, Google TV",
-    "price": 15403,
-    "regularPrice": null,
+    "name": "Телевизор Xiaomi 43\" A 43U 2026 (ELA6018GL) — QLED 4K UHD, Google TV",
+    "price": 12935,
+    "regularPrice": 15661,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1043551-TVZ02991_v.jpg?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/8/d/8d3d3f223238dbfc6d728fdc.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tv-a-43u-2026-ela6018gl.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Xiaomi 55\" S Mini LED 55 2026 (ELA6452GL) — Mini LED 4K UHD, Google TV",
-    "price": 31341,
+    "name": "Телевизор Xiaomi A 55 2026 ELA5918GL — 55\", LED 4K UHD, Google TV",
+    "price": 24447,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1043552-TVZ02990_v.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-s-mini-led-55-inch-2026-ela6452gl.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Xiaomi 55\" A 55 2026 (ELA5918GL) — LED 4K UHD, Google TV",
-    "price": 24472,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1043751_6a821b74e787b.jpg?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/0/8/08be11c17f0ae23457ababb0.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/xiaomi-tv-a-55-2026-ela5918gl.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 65\" 65PQS8501/12 — QLED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 65\" 65PQS8501-12 — QLED 4K UHD, Titan OS",
     "price": 39998,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1043807_90_w.png?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/f/1f65181fe6d883ffb56e0beb.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tv-philips-65pqs8501-12-4k-uhd-qled-smart-ambilight-tv.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 75\" 75PUS8510/12 — QLED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 75\" 75PUS8510-12 — QLED 4K UHD, Titan OS",
     "price": 49999,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1045887_6aaf9ca691542_1.jpg?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/c/e/ceff5e6c409069a978ff5d5f.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tv-philips-75-75pus8510-12-qled-4k-uhd-titan-os.html",
     "store": "DDStore"
   },
   {
-    "name": "TV Philips 55\" 55PUS9010/12 — QLED 4K UHD, Titan OS",
+    "name": "Телевизор Philips 55\" 55PUS9010-12 — QLED 4K UHD, Titan OS",
     "price": 35999,
     "regularPrice": null,
     "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1046085_6ab935f31ea7f_1.jpg?___store=mk",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/e/c/ece60d2f9a08492cc393afaf.jpg?___store=mk",
     "url": "https://ddstore.mk/mk/tv-philips-55-55pus9010-12-qled-4k-uhd-titan-os.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Philips 65\" 65MLED920/12 — QD Mini LED 4K UHD, Titan OS",
-    "price": 49999,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1046086_6ab935bdc4616_1.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-philips-65-65mled920-12-qd-mini-led-4k-uhd-titan-os.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "TV Philips 55\" 55OLED811/12 — OLED 4K UHD, Titan OS",
-    "price": 65999,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1046087_6ab9356854f4a_1.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/tv-philips-55-55oled811-12-oled-4k-uhd-titan-os.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "Smart LED TV Zeus ZE32ST2 — 32\", HD Ready, Android 14, DVB-T2",
-    "price": 11317,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/f/c/fcbfa63cd8fc346365bb5f12.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/smart-led-tv-zeus-ze32st2-32-hd-ready-android-14-dvb-t2-2008054.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "Smart LED TV Zeus ZE43FST2 — 43\", FHD, Android 14, DVB-T2",
-    "price": 15403,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/f/c/fcbfa63cd8fc346365bb5f12_2.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/smart-led-tv-zeus-ze43fst2-43-fhd-android-14-dvb-t2-2008057.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "LED TV Zeus ZE50BFT2 — 50\", FHD, DVB-T2",
-    "price": 14813,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/2/c/2c5cb71842043800ae69cb17.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/led-tv-zeus-ze50bft2-50-fhd-dvb-t2-2008058.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "Smart LED TV Zeus ZE50UST2 — 50\", UHD, Android 14, GaiaOS 4.0, DVB-T2",
-    "price": 20265,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/6/8/6876397b9bcbad1e7684cdc9.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/smart-led-tv-zeus-ze50ust2-50-uhd-android-14-gaiaos-4-0-dvb-t2-2008059.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "Smart LED TV Zeus ZE55UST2 — 55\", UHD, Android 14, GaiaOS 4.0, DVB-T2",
-    "price": 20688,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/6/8/6876397b9bcbad1e7684cdc9_2.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/smart-led-tv-zeus-ze55ust2-55-uhd-android-14-gaiaos-4-0-dvb-t2-2008060.html",
-    "store": "DDStore"
-  },
-  {
-    "name": "Smart LED TV Zeus ZE65UST2 — 65\", UHD, Android 14, GaiaOS 4.0, DVB-T2",
-    "price": 26297,
-    "regularPrice": null,
-    "inStock": true,
-    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/6/8/6876397b9bcbad1e7684cdc9_3.jpg?___store=mk",
-    "url": "https://ddstore.mk/mk/smart-led-tv-zeus-ze65ust2-65-uhd-android-14-gaiaos-4-0-dvb-t2-2008061.html",
     "store": "DDStore"
   }
 ]

@@ -279,11 +279,19 @@ function parseDDStore(tv) {
   const name = String(tv.name).trim();
 
   /*
+   * DDStore го преименува каталогот од „TV ..." во „Телевизор ..."
+   * (почна околу 25.10.2026, завршено до 26.11.2026). Затоа секој образец
+   * што се држи за почетокот на насловот прима и двете: без тоа 47 од 48
+   * производи не се препознаваат, се фрлаат тивко, и DDStore останува
+   * залепен на само 1 телевизор — што и се случи.
+   */
+
+  /*
    * Vivax
    * TV Vivax 32" TV-32LE117T2S2 ...
    */
   let match = name.match(
-    /^TV\s+Vivax\s+\d+["”']?\s+([A-Za-z0-9-]+)/i
+    /^(?:TV|Телевизор)\s+Vivax\s+\d+["”']?\s+([A-Za-z0-9-]+)/i
   );
 
   if (match) {
@@ -298,7 +306,7 @@ function parseDDStore(tv) {
    * TV Aiwa 50" 50N21 ...
    */
   match = name.match(
-    /^TV\s+Aiwa\s+\d+["”']?\s+([A-Za-z0-9-]+)/i
+    /^(?:TV|Телевизор)\s+Aiwa\s+\d+["”']?\s+([A-Za-z0-9-]+)/i
   );
 
   if (match) {
@@ -312,9 +320,10 @@ function parseDDStore(tv) {
    * Tesla
    * Tesla TV Q40E665GFS,GoogleQLED
    * Tesla TV 32E655BHS 32"
+   * Телевизор Tesla 43" Q43E665GFS — ...
    */
   match = name.match(
-    /^Tesla\s+TV\s+([A-Za-z0-9-]+)/i
+    /^(?:Tesla\s+TV|Телевизор\s+Tesla\s+\d{2,3}["”″']?)\s+([A-Za-z0-9-]+)/i
   );
 
   if (match) {
@@ -330,7 +339,7 @@ function parseDDStore(tv) {
    * (ELA... is Xiaomi's product code)
    */
   match = name.match(
-    /^TV\s.*\((ELA[A-Za-z0-9-]+)\)\s*$/i
+    /^(?:TV|Телевизор)\s.*\((ELA[A-Za-z0-9-]+)\)\s*$/i
   );
 
   if (match) {
@@ -397,17 +406,44 @@ function parseDDStore(tv) {
    * instead of matching the existing "haier-h43k85fux" (found 2026-10-28,
    * ~50 TVs wrongly queued as new in pendingTvs.json).
    */
-  match = name.match(
-    /^TV\s+([A-Za-z]+)\s+\d{2,3}["”″']?\s+(.*?)(?:\s[—–-]\s|$)/i
-  );
+  match =
+    name.match(
+      /^(?:TV|Телевизор)\s+([A-Za-z]+)\s+\d{2,3}["”″']?\s+(.*?)(?:\s[—–-]\s|$)/i
+    ) ||
+    /*
+     * Новите наслови знаат да ја стават дијагоналата по моделот:
+     * „Телевизор Philips 43PFS6808 — 43", LED Full HD"
+     * „Телевизор Xiaomi A 55 2026 ELA5918GL — 55", LED 4K UHD"
+     */
+    name.match(
+      /^(?:TV|Телевизор)\s+([A-Za-z]+)\s+(.*?)(?:\s[—–-]\s|$)/i
+    );
 
   if (match) {
     const brand = match[1].toUpperCase();
     let model = match[2].trim();
 
-    // Xiaomi spells the real model code in parentheses: "A 55 2026 (ELA5918GL)"
+    /*
+     * Xiaomi го пишува вистинскиот код или во загради („A 55 2026
+     * (ELA5918GL)"), или веќе голо („S Mini LED 75 2026 ELA6488GL").
+     * И во двата случаја кодот е моделот — сè друго е рекламно име.
+     */
+    const ela = model.match(/\b(ELA[A-Za-z0-9-]+)\b/i);
+    if (ela) model = ela[1];
+
     const coded = model.match(/\(([A-Za-z0-9-]+)\)\s*$/);
     if (coded) model = coded[1];
+
+    /*
+     * Philips го пишува регионалниот суфикс со коса црта („50PUS8010/12"),
+     * а новите наслови на DDStore со тире („50PUS8010-12"). За постоечките
+     * модели тоа е сеедно (normalizeText брише и двете), но нов модел би
+     * влегол во каталогот со тире, различно од сите други Philips. Затоа
+     * се враќа на официјалниот запис.
+     */
+    if (brand === "PHILIPS") {
+      model = model.replace(/-(\d{2})$/, "/$1");
+    }
 
     if (model) {
       return { brand, model };
@@ -599,6 +635,20 @@ function findCanonicalMatch(brand, model) {
   let best = null;
   let bestLength = 0;
 
+  /*
+   * Кандидати што се исти како моделот плус регионален суфикс: моделот е
+   * „43pfs6808", кандидатот „43pfs680812" (= 43PFS6808/12). Обратниот
+   * случај (трговецот со суфикс, каталогот без) веќе го фаќа includes()
+   * подолу, бидејќи normalizeText ја брише и „/" и „-".
+   *
+   * DDStore ја тргна „/12" од дел од насловите кога го преименуваше
+   * каталогот, па без ова истиот Philips влегува втор пат како нов модел.
+   * Се прима само ако точно еден кандидат одговара: „32PHS6050/12" и
+   * „32PHS6050/10" се различни телевизори и голото „32PHS6050" не кажува
+   * кој од двата е.
+   */
+  const suffixMatches = [];
+
   for (const candidate of canonical) {
     if (normalizeBrand(candidate.brand) !== brandNorm) {
       continue;
@@ -632,6 +682,18 @@ function findCanonicalMatch(brand, model) {
       best = candidate;
       bestLength = candidateModel.length;
     }
+
+    if (
+      text.length >= 6 &&
+      candidateModel.startsWith(text) &&
+      /^\d{2}$/.test(candidateModel.slice(text.length))
+    ) {
+      suffixMatches.push(candidate);
+    }
+  }
+
+  if (!best && suffixMatches.length === 1) {
+    return suffixMatches[0];
   }
 
   return best;

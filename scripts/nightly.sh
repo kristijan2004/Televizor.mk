@@ -415,6 +415,86 @@ echo "--- нови телевизори ---"
 node scripts/checkNewTvs.js --stores Setec,Neptun,DDStore 2>&1 | tail -6
 
 # ---------------------------------------------------------------
+# ОСИГУРУВАЧ: колку телевизори НАВИСТИНА добиле продавница.
+#
+# MIN= погоре брои само колку производи извадил скраперот. Тоа не е истото
+# како колку од нив се прикачиле на телевизор во каталогот: ако трговецот
+# ги преименува насловите, скраперот и понатаму вади полн список, проверката
+# поминува, а parseDDStore/getIdentity не препознава ништо и производите се
+# фрлаат ТИВКО.
+#
+# Токму тоа се случи со DDStore: каталогот се преименуваше од „TV ..." во
+# „Телевизор ...", па DDStore падна од 64 на 1 телевизор меѓу 25.10 и
+# 26.11.2026 — пет недели, без ниедно предупредување, затоа што вкупниот
+# број телевизори не падна (записите остануваат, само без продавница).
+#
+# Се гледа и наназад до најстарата резервна копија (7 дена), бидејќи
+# бавното истекување не се забележува од ноќ на ноќ.
+#
+# Само предупредува, не ја запира промоцијата: цените на останатите
+# трговци се посвежи од застоениот каталог.
+# ---------------------------------------------------------------
+echo
+echo "--- опфат по трговец ---"
+
+STORE_DROPS=$(node -e '
+const fs = require("fs");
+const [candFile, liveFile, ...olderFiles] = process.argv.slice(1);
+
+const read = f => {
+  try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch { return null; }
+};
+
+const counts = tvs => {
+  const out = {};
+  for (const tv of tvs) {
+    for (const store of Object.keys(tv.stores || {})) {
+      out[store] = (out[store] || 0) + 1;
+    }
+  }
+  return out;
+};
+
+const cand = counts(read(candFile) || []);
+const refs = [["вчера", liveFile]];
+
+// најстарата резервна копија што постои (сортирани по име = по датум).
+// Ако нема ниедна, globот останува неразвиен — затоа existsSync.
+const backups = olderFiles.filter(f => fs.existsSync(f)).sort();
+if (backups.length) {
+  const date = backups[0].match(/(\d{4}-\d{2}-\d{2})/);
+  refs.push([date ? "од " + date[1] : "најстара копија", backups[0]]);
+}
+
+for (const store of Object.keys(cand).sort()) {
+  console.error(`  ${store}: ${cand[store]}`);
+}
+
+for (const [label, file] of refs) {
+  const before = counts(read(file) || []);
+
+  for (const store of Object.keys(before)) {
+    const was = before[store];
+    const now = cand[store] || 0;
+    const lost = was - now;
+
+    // 20% и барем 5 телевизора — помалку е нормално движење на залиха
+    if (lost >= 5 && lost * 5 >= was) {
+      console.log(`${store}: ${was} → ${now} (${label})`);
+    }
+  }
+}
+' "$CANDIDATE" "$LIVE/masterTvs.json" "$LIVE"/masterTvs.auto-*.json)
+
+if [ -n "$STORE_DROPS" ]; then
+  echo "  ⚠ нагол пад на опфатот:"
+  echo "$STORE_DROPS" | sed 's/^/     /'
+  while IFS= read -r line; do
+    WARNINGS+=("Опфат по трговец: $line — провери дали трговецот сменил наслови/страница")
+  done <<< "$STORE_DROPS"
+fi
+
+# ---------------------------------------------------------------
 # Промоција: кандидатот станува жив.
 #
 # Прво осигурувач. Ако бројот на телевизори скокне или падне премногу,

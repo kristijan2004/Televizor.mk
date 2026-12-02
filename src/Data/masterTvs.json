@@ -233,13 +233,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/61445_BAUTECH 32BHR45-01K18N9KEH3HZEMQERRFS51N2C.jpg",
         "handle": "bautech-32bhr45"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1024871_95_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/bautech-32bhr45-32-82cm-hd-ready-led-tv.html"
       }
     }
   },
@@ -342,11 +335,11 @@
     "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/beko-50-biq-8000-300661.jpg",
     "stores": {
       "Neptun": {
@@ -387,7 +380,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/beko-50-bhu-7800-299113.jpg",
     "stores": {}
   },
@@ -420,7 +413,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun+eprel",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/beko-55-bcq-8000-298662.jpg",
     "stores": {
       "Neptun": {
@@ -461,7 +454,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/beko-55-bhu-7800-55-4k-direct-led-google-tv-299112.jpg",
     "stores": {
       "Neptun": {
@@ -541,7 +534,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun+eprel",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/beko-65-bcq-8000-299115.jpg",
     "stores": {
       "Neptun": {
@@ -582,7 +575,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/beko-65-bhu-7800-299114.jpg",
     "stores": {
       "Neptun": {
@@ -625,7 +618,7 @@
       "Anhoch": {
         "price": 6480,
         "regularPrice": null,
-        "inStock": true,
+        "inStock": false,
         "image": "/images/tvs/anhoch/tv-favorit-32-32df2p4t2s214hd-led-7294.jpg",
         "url": "tv-favorit-32-32df2p4t2s214hd-led-7294"
       }
@@ -792,26 +785,26 @@
     "resolution": "4K",
     "refreshRate": 120,
     "year": 2024,
-    "os": "Android TV",
+    "os": "Google TV",
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
     "vrr": true,
     "allm": true,
-    "pictureProcessor": "—",
+    "pictureProcessor": "ARM Cortex-A53",
     "hdrFormats": [
       "HDR10",
       "Dolby Vision"
     ],
-    "brightness": "370 cd/m²",
+    "brightness": "—",
     "audioPower": 24,
     "audioChannels": "2.1",
     "dolbyAtmos": true,
     "freeSync": true,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/fuego-100-elu-820-gtv-100-4k-qled-smart-144hz-293107.jpg",
     "stores": {
       "Neptun": {
@@ -832,23 +825,23 @@
     "resolution": "HD Ready",
     "refreshRate": 60,
     "year": 2026,
-    "os": "Smart TV",
+    "os": "Google TV",
     "hdr": false,
     "dolbyVision": false,
     "hdmi": 2,
     "usb": 2,
     "vrr": false,
     "allm": false,
-    "pictureProcessor": "Jovatek 72690",
+    "pictureProcessor": "Novatek 72690",
     "hdrFormats": [],
-    "brightness": "200 cd/m²",
+    "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/fuego-32-mc-720-vdtv-32-hd-ready-295296.jpg",
     "stores": {
       "Neptun": {
@@ -881,14 +874,14 @@
       "HDR10",
       "HLG"
     ],
-    "brightness": "180 cd/m²",
+    "brightness": "—",
     "audioPower": 0,
     "audioChannels": "2.0",
     "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/fuego-kids-32-mtc-720-gtv-32-2k-google-smart-tv-293617.jpg",
     "stores": {
       "Neptun": {
@@ -929,7 +922,7 @@
     "image": "/images/tvs/neptun/fuego-40-mc-720-vdtv-40-full-hd-295305.jpg",
     "stores": {
       "Neptun": {
-        "price": 9499,
+        "price": 9999,
         "regularPrice": 10999,
         "inStock": true,
         "image": "/images/tvs/neptun/fuego-40-mc-720-vdtv-40-full-hd-295305.jpg",
@@ -1003,7 +996,7 @@
     "image": "/images/tvs/neptun/fuego-43-mc-720-vdtv-43-full-hd-295307.jpg",
     "stores": {
       "Neptun": {
-        "price": 10999,
+        "price": 10499,
         "regularPrice": 11999,
         "inStock": true,
         "image": "/images/tvs/neptun/fuego-43-mc-720-vdtv-43-full-hd-295307.jpg",
@@ -1040,7 +1033,7 @@
     "image": "/images/tvs/neptun/4k-smart-tv-fuego-50-elu-720-gtv-50-127cm-273882.jpg",
     "stores": {
       "Neptun": {
-        "price": 13999,
+        "price": 14999,
         "regularPrice": 16999,
         "inStock": true,
         "image": "/images/tvs/neptun/4k-smart-tv-fuego-50-elu-720-gtv-50-127cm-273882.jpg",
@@ -1081,7 +1074,7 @@
     "image": "/images/tvs/neptun/fuego-55-ch844-gtv-286163.jpg",
     "stores": {
       "Neptun": {
-        "price": 21499,
+        "price": 22999,
         "regularPrice": 24999,
         "inStock": true,
         "image": "/images/tvs/neptun/fuego-55-ch844-gtv-286163.jpg",
@@ -1142,16 +1135,16 @@
     "usb": 2,
     "vrr": false,
     "allm": false,
-    "pictureProcessor": "—",
+    "pictureProcessor": "ARM Cortex-A53",
     "hdrFormats": [],
-    "brightness": "320 cd/m²",
+    "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/qled-4k-smart-tv-fuego-55-elu-820-gtv-55-139cm-279437.jpg",
     "stores": {
       "Neptun": {
@@ -1192,7 +1185,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/fuego-qled-mini-led-65-ch944-gtv-65-qled-pro-144hz-293164.jpg",
     "stores": {
       "Neptun": {
@@ -1233,7 +1226,7 @@
     "image": "/images/tvs/neptun/4k-smart-tv-fuego-65-elu-720-gtv-65-165cm-273884.jpg",
     "stores": {
       "Neptun": {
-        "price": 22999,
+        "price": 21999,
         "regularPrice": 27999,
         "inStock": true,
         "image": "/images/tvs/neptun/4k-smart-tv-fuego-65-elu-720-gtv-65-165cm-273884.jpg",
@@ -1257,20 +1250,20 @@
     "usb": 2,
     "vrr": false,
     "allm": false,
-    "pictureProcessor": "—",
+    "pictureProcessor": "ARM Cortex-A53",
     "hdrFormats": [],
-    "brightness": "370 cd/m²",
+    "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/4k-uhd-smart-fuego-85-elu-720-gtv-85-215-9cm-280911.jpg",
     "stores": {
       "Neptun": {
-        "price": 51999,
+        "price": 49999,
         "regularPrice": 59999,
         "inStock": true,
         "image": "/images/tvs/neptun/4k-uhd-smart-fuego-85-elu-720-gtv-85-215-9cm-280911.jpg",
@@ -1295,7 +1288,10 @@
     "vrr": false,
     "allm": false,
     "pictureProcessor": "—",
-    "hdrFormats": [],
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
     "brightness": "—",
     "audioPower": 0,
     "audioChannels": "2.0",
@@ -1303,7 +1299,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "setec+eprel",
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63798_Haier H43K85FUX-01K7RFB8BPP6F8P9TVEFFGB93P.jpg",
     "stores": {
       "Setec": {
@@ -1312,13 +1308,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63798_Haier H43K85FUX-01K7RFB8BPP6F8P9TVEFFGB93P.jpg",
         "handle": "haier-h43k85fux"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1032290_10_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/haier-h43k85fux-43-109cm-google-smart-ultrahd-led-tv-frameless-4k-3840x2160-high-dynamic-contrast-dvb-t2-dvb-c-dolby-atmos.html"
       }
     }
   },
@@ -1338,16 +1327,19 @@
     "usb": 2,
     "vrr": false,
     "allm": false,
-    "pictureProcessor": "—",
-    "hdrFormats": [],
+    "pictureProcessor": "ARM Advanced Multi-Core Cortex CA55",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
     "brightness": "—",
     "audioPower": 0,
     "audioChannels": "2.0",
-    "dolbyAtmos": true,
+    "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "setec+eprel",
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92374_Haier%20H43K85GUX-01KV556TJKDKA3DK7PRS29ZC6M.jpg",
     "stores": {
       "Setec": {
@@ -1430,13 +1422,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92371_Haier%20H43S80GUX-01KTXF8XTW30C4TJMH27WA0531.jpg",
         "handle": "haier-h43s80gux"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1041023_16_w.png?___store=mk",
-        "url": "https://ddstore.mk/mk/haier-h43s80gux-43-109cm-google-smart-ultrahd-qled-tv-frameless-4k-3840x2160-high-dynamic-contrast-gaming-120hz-dvb-t2-dvb-c.html"
       }
     }
   },
@@ -1511,13 +1496,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63800_Haier H55K85FUX-01K7RFGN3JSR4N4YQNFRKN6H6T.jpg",
         "handle": "haier-h55k85fux"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1032292_59_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/haier-h55k85fux-55-138cm-google-smart-ultrahd-led-tv-frameless-4k-3840x2160-high-dynamic-contrast-dvb-t2-dvb-c-dolby-atmos.html"
       }
     }
   },
@@ -1555,13 +1533,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63728_Haier H55Q80FUX-01K6YQY6GDZG11W9N4PQHFXS4C.jpg",
         "handle": "haier-h55q80fux"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1031757_58_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/haier-h55q80fux-55-138cm-google-smart-ultrahd-qled-tv-frameless-4k-3840x2160-high-dynamic-contrast-gaming-120hz-dvb-t2-dvb-c.html"
       }
     }
   },
@@ -1673,13 +1644,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63729_Haier H65Q80FUX-01K6YR16QC89X235R5GJYPSM95.jpg",
         "handle": "haier-h65q80fux"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1031758_41_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/haier-h65q80fux-65-165cm-google-smart-ultrahd-qled-tv-frameless-4k-3840x2160-high-dynamic-contrast-gaming-120hz-dvb-t2-dvb-c.html"
       }
     }
   },
@@ -1734,14 +1698,16 @@
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
-    "vrr": false,
+    "vrr": true,
     "allm": true,
     "pictureProcessor": "—",
     "hdrFormats": [
       "HDR10",
       "HDR10+",
       "HLG",
-      "Dolby Vision"
+      "Dolby Vision",
+      "HDR10+ Adaptive",
+      "Immersive 4K HDR"
     ],
     "brightness": "—",
     "audioPower": 50,
@@ -1750,7 +1716,7 @@
     "freeSync": true,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "icecat+eprel",
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79599_Hisense%20100E7Q%20PRO-01KQYVMX97VA8WT515V54EMMF1.jpg",
     "stores": {}
   },
@@ -1873,7 +1839,7 @@
       "Setec": {
         "price": 7995,
         "regularPrice": 10999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/Hisense%2032A4Q_79338-01M4XCE6H77610D4RMVJ8R3CYF.jpg",
         "handle": "hisense-32a4q"
       }
@@ -1911,7 +1877,7 @@
     "image": "/images/tvs/neptun/hisense-32-a4s-32-hd-dled-smart-297952.jpg",
     "stores": {
       "Setec": {
-        "price": 9999,
+        "price": 10499,
         "regularPrice": 10999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92378_Hisense%2032A4S-01KW9P0Z4MRR58J7TB0XET115B.jpg",
@@ -1958,7 +1924,7 @@
     "image": "/images/tvs/neptun/hisense-40-a4s-40-fhd-dled-smart-297455.jpg",
     "stores": {
       "Setec": {
-        "price": 12499,
+        "price": 11999,
         "regularPrice": 12999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92289_Hisense%2040A4S-01KQEP64ZDPGS7T4K7GNX5RKGK.jpg",
@@ -2210,7 +2176,8 @@
       "HDR10",
       "HDR10+",
       "HLG",
-      "Dolby Vision"
+      "Dolby Vision",
+      "Immersive 4K HDR"
     ],
     "brightness": "—",
     "audioPower": 40,
@@ -2219,7 +2186,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "icecat+eprel",
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79343_Hisense%2050A7Q-01KR0S8KKQWE4CASJ7X0D7FQ01.jpg",
     "stores": {
       "Setec": {
@@ -2252,7 +2219,8 @@
       "HDR10",
       "HDR10+",
       "HLG",
-      "Dolby Vision"
+      "Dolby Vision",
+      "Immersive 4K HDR"
     ],
     "brightness": "—",
     "audioPower": 20,
@@ -2261,7 +2229,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "icecat+eprel",
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79346_Hisense%2050E7Q-01KQYWMHDB7B6NXFJHZ7SSVYJK.jpg",
     "stores": {}
   },
@@ -2286,27 +2254,29 @@
       "HDR10",
       "HDR10+",
       "HLG",
-      "Dolby Vision"
+      "Dolby Vision",
+      "HDR10+ Adaptive",
+      "Immersive 4K HDR"
     ],
-    "brightness": "300 cd/m²",
+    "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "icecat+eprel",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/hisense-50-e7s-299437.jpg",
     "stores": {
       "Setec": {
-        "price": 22999,
+        "price": 23499,
         "regularPrice": 23999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92341_Hisense%2050E7S-01KS7BFWYKH3VSVS7XK6F20SX0.jpg",
         "handle": "hisense-50e7s"
       },
       "Neptun": {
-        "price": 23499,
+        "price": 21999,
         "regularPrice": 24999,
         "inStock": true,
         "image": "/images/tvs/neptun/hisense-50-e7s-50-4k-ultra-hd-299437.jpg",
@@ -2390,7 +2360,7 @@
     "image": "/images/tvs/neptun/hisense-55-a6s-55-4k-dled-smart-297953.jpg",
     "stores": {
       "Setec": {
-        "price": 23999,
+        "price": 22999,
         "regularPrice": 24999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92352_Hisense%2055A6S-01KS7DQ5JK52W1DH0BN8TGJYWX.jpg",
@@ -2483,7 +2453,7 @@
       "Setec": {
         "price": 19995,
         "regularPrice": 28999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79480_Hisense%2055E7Q-01KQYWH5AQGWSMBBKSZ4R228W1.jpg",
         "handle": "hisense-55e7q"
       }
@@ -2572,18 +2542,11 @@
         "handle": "hisense-55e7s"
       },
       "Neptun": {
-        "price": 26499,
+        "price": 26999,
         "regularPrice": 27999,
         "inStock": true,
         "image": "/images/tvs/neptun/hisense-55-e7s-55-4k-ultra-hd-299438.jpg",
         "url": "https://www.neptun.mk/84122603-HISENSE-55-E7S"
-      },
-      "DDStore": {
-        "price": 27889,
-        "regularPrice": null,
-        "inStock": true,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1041391-TVZ02973_5.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/55-inch-55e7s-hi-qled-4k-uhd-smart-tv.html"
       }
     }
   },
@@ -2628,7 +2591,7 @@
         "handle": "hisense-55e7s-pro"
       },
       "Neptun": {
-        "price": 32999,
+        "price": 29999,
         "regularPrice": 39999,
         "inStock": true,
         "image": "/images/tvs/neptun/hisense-55-e7s-pro-55-4k-qled-144hz-297954.jpg",
@@ -3056,7 +3019,7 @@
     "image": "/images/tvs/neptun/hisense-65-e7s-299440.jpg",
     "stores": {
       "Setec": {
-        "price": 29999,
+        "price": 31999,
         "regularPrice": 36999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92344_Hisense%2065E7S-01KS7BJTTYV8FMHQVP70AHBX0Z.jpg",
@@ -3277,13 +3240,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92350_Hisense%2065U7SE-01KS7DJY62WDF7M7NJ7DK5FCRF.jpg",
         "handle": "hisense-65u7se"
-      },
-      "Neptun": {
-        "price": 39999,
-        "regularPrice": 52999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/hisense-65-u7se-65-4k-uled-miniled-144hz-297972.jpg",
-        "url": "https://www.neptun.mk/84121482-HISENSE-65-U7SE"
       }
     }
   },
@@ -3713,7 +3669,7 @@
       "Setec": {
         "price": 64999,
         "regularPrice": 74990,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92398_Hisense%2075U7SE-01KYSEVZ92XH6AF5FHJZXWFEF4.jpg",
         "handle": "hisense-75u7se"
       }
@@ -3793,15 +3749,7 @@
     "specialFeatures": [],
     "specsSource": "icecat",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92402_Hisense%2075UR9S-01KYSEJW1G0K1W5QWEB8WHG37Y.jpg",
-    "stores": {
-      "Setec": {
-        "price": 129999,
-        "regularPrice": 139999,
-        "inStock": true,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/1-01M52JZ7D9SSAN7DRWJ3FPZA8T.jpg",
-        "handle": "hisense-75ur9s"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "hisense-85a6q",
@@ -3881,7 +3829,7 @@
       "Setec": {
         "price": 59995,
         "regularPrice": 72999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92292_Hisense%2085E7Q-01KQYWBPSFS29287PHB0DQY2Q8.jpg",
         "handle": "hisense-85e7q"
       }
@@ -4014,6 +3962,48 @@
     }
   },
   {
+    "id": "hisense-98e7s",
+    "brand": "HISENSE",
+    "model": "98E7S",
+    "size": 98,
+    "technology": "DLED",
+    "resolution": "4K",
+    "refreshRate": 144,
+    "year": 2026,
+    "os": "VIDAA Smart OS",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "AI 4K Upscaler",
+    "hdrFormats": [
+      "HDR10",
+      "HDR10+",
+      "HDR10+ Adaptive",
+      "Immersives 4K HDR .HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 50,
+    "audioChannels": "2.1",
+    "dolbyAtmos": true,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://c.hgecdn.net/export/469159_1200x1200.webp",
+    "stores": {
+      "Setec": {
+        "price": 99999,
+        "regularPrice": 109999,
+        "inStock": false,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92503-01M8NZRVC9CF45CGXAC86ST1B2.jpg",
+        "handle": "hisense-98e7s"
+      }
+    }
+  },
+  {
     "id": "jvc-32vh5300",
     "brand": "JVC",
     "model": "32VH5300",
@@ -4124,7 +4114,7 @@
       "Anhoch": {
         "price": 6480,
         "regularPrice": null,
-        "inStock": true,
+        "inStock": false,
         "image": "/images/tvs/anhoch/tv-jvc-lt32vh4300-32-hd-ready-led-2424.jpg",
         "url": "tv-jvc-lt32vh4300-32-hd-ready-led-2424"
       }
@@ -4765,15 +4755,7 @@
     "specialFeatures": [],
     "specsSource": "icecat+technopolis",
     "image": "/images/tvs/neptun/lg-100-qned-86a6-100-4k-qned-miniled-120-hz-292498.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 169995,
-        "regularPrice": 239999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/lg-100-qned-86a6-100-4k-qned-miniled-120-hz-292498.jpg",
-        "url": "https://www.neptun.mk/84117519-LG-100-QNED-86A6"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "lg-100qned87b3",
@@ -4811,7 +4793,7 @@
         "price": 199999,
         "regularPrice": 264999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-100-qned-87b3-100-4k-qned-miniled-120hz-299567.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-100-qned87-b3-120hz-299567.jpg",
         "url": "https://www.neptun.mk/84122701-LG-100-QNED-87B3"
       }
     }
@@ -4901,31 +4883,33 @@
     "brand": "LG",
     "model": "43 NU850 B3LA",
     "size": 43,
-    "technology": "LED",
-    "resolution": "4K",
+    "technology": "LED NanoCell",
+    "resolution": "4K UHD",
     "refreshRate": 60,
     "year": 2026,
     "os": "webOS",
     "hdr": true,
     "dolbyVision": false,
     "hdmi": 3,
-    "usb": 1,
+    "usb": 0,
     "vrr": true,
-    "allm": true,
-    "pictureProcessor": "Alpha 7 AI 4K Gen9",
+    "allm": false,
+    "pictureProcessor": "α7 AI Processor 4K Gen9",
     "hdrFormats": [
-      "HDR10",
-      "HLG"
+      "HDR10+",
+      "HDR10 Pro",
+      "HLG",
+      "HGiG"
     ],
     "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "icecat",
-    "image": "/images/tvs/neptun/lg-43-nu850-b3la-298046.jpg",
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/lg-43-nu850-b3la-43-4k-uhd-webos-298046.jpg",
     "stores": {
       "Neptun": {
         "price": 22999,
@@ -4933,6 +4917,42 @@
         "inStock": true,
         "image": "/images/tvs/neptun/lg-43-nu850-b3la-43-4k-uhd-webos-298046.jpg",
         "url": "https://www.neptun.mk/84121541-LG-43-NU850-B3LA"
+      }
+    }
+  },
+  {
+    "id": "lg-43-qned72-b3b-4k-ultra-hd",
+    "brand": "LG",
+    "model": "43 QNED72 B3B",
+    "size": 43,
+    "technology": "QNED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Smart TV",
+    "hdr": false,
+    "dolbyVision": false,
+    "hdmi": 0,
+    "usb": 0,
+    "vrr": false,
+    "allm": false,
+    "pictureProcessor": "—",
+    "hdrFormats": [],
+    "brightness": "—",
+    "audioPower": 0,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "image": "/images/tvs/neptun/lg-43-qned72-b3b-4k-ultra-hd-301350.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 25999,
+        "regularPrice": 25999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-43-qned72-b3b-301350.jpg",
+        "url": "https://www.neptun.mk/84124026-LG-43-QNED72-B3B"
       }
     }
   },
@@ -4971,7 +4991,7 @@
         "price": 28999,
         "regularPrice": 28999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-43-qned81-b3c-43-4k-uhd-301253.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-43-qned81-b3c-301253.jpg",
         "url": "https://www.neptun.mk/84123929-LG-43-QNED81-B3C"
       }
     }
@@ -5041,10 +5061,10 @@
     "image": "/images/tvs/neptun/lg-43-qned-70b3c-298663.jpg",
     "stores": {
       "Neptun": {
-        "price": 21999,
+        "price": 19999,
         "regularPrice": 27999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-43-qned-70b3c-43-298663.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-43-qned70-b3c-298663.jpg",
         "url": "https://www.neptun.mk/84122037-LG-43-QNED-70B3C"
       }
     }
@@ -5084,7 +5104,7 @@
         "price": 21999,
         "regularPrice": 27999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-43-qned-71b3b-43-4k-qned-miniled-300039.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-43-qned71-b3b-300039.jpg",
         "url": "https://www.neptun.mk/84123061-LG-43-QNED-71B3B"
       }
     }
@@ -5199,25 +5219,23 @@
     }
   },
   {
-    "id": "lg-50-qned87-b3a",
+    "id": "lg-50-qned72-b3b-4k-uhd",
     "brand": "LG",
-    "model": "50 QNED87 B3A",
+    "model": "50 QNED72 B3B",
     "size": 50,
-    "technology": "Mini LED",
+    "technology": "QNED",
     "resolution": "4K",
     "refreshRate": 60,
     "year": 2026,
-    "os": "webOS",
-    "hdr": true,
+    "os": "Smart TV",
+    "hdr": false,
     "dolbyVision": false,
-    "hdmi": 4,
-    "usb": 2,
+    "hdmi": 0,
+    "usb": 0,
     "vrr": false,
     "allm": false,
-    "pictureProcessor": "Alpha 8 4K Gen3 AI Processor",
-    "hdrFormats": [
-      "HDR10"
-    ],
+    "pictureProcessor": "—",
+    "hdrFormats": [],
     "brightness": "—",
     "audioPower": 0,
     "audioChannels": "2.0",
@@ -5225,14 +5243,54 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun+technopolis",
-    "image": "/images/tvs/neptun/lg-50-qned87-b3a-50-4k-qned-miniled-300837.jpg",
+    "image": "/images/tvs/neptun/lg-50-qned72-b3b-4k-uhd-301351.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 29999,
+        "regularPrice": 29999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-50-qned72-b3b-301351.jpg",
+        "url": "https://www.neptun.mk/84124027-LG-50-QNED72-B3B"
+      }
+    }
+  },
+  {
+    "id": "lg-50-qned87-b3a-120hz",
+    "brand": "LG",
+    "model": "50 QNED87 B3A 120Hz",
+    "size": 50,
+    "technology": "QNED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "webOS 26",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Alpha 8 AI Processor 4K Gen3",
+    "hdrFormats": [
+      "HDR10",
+      "HLG",
+      "Dolby Vision"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": true,
+    "freeSync": true,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/tv-qned-miniled-lg-50-qned87-b3a-120hz-300837.jpg",
     "stores": {
       "Neptun": {
         "price": 37999,
         "regularPrice": 48999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-50-qned87-b3a-50-4k-qned-miniled-300837.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-50-qned87-b3a-120hz-300837.jpg",
         "url": "https://www.neptun.mk/84123606-LG-50-QNED87-B3A"
       }
     }
@@ -5270,10 +5328,10 @@
     "image": "/images/tvs/neptun/lg-50-qned-70b3c-299557.jpg",
     "stores": {
       "Neptun": {
-        "price": 24999,
+        "price": 22999,
         "regularPrice": 29999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-50-qned-70b3c-4k-super-upscaling-299557.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-50-qned70-b3c-299557.jpg",
         "url": "https://www.neptun.mk/84122691-LG-50-QNED-70B3C"
       }
     }
@@ -5350,7 +5408,7 @@
     "image": "/images/tvs/neptun/lg-55-b6-elc-299495.jpg",
     "stores": {
       "Neptun": {
-        "price": 76999,
+        "price": 59999,
         "regularPrice": 76999,
         "inStock": true,
         "image": "/images/tvs/neptun/lg-55-b6-elc-4k-oled-120hz-299495.jpg",
@@ -5473,11 +5531,51 @@
     "image": "/images/tvs/neptun/lg-55-mrgb-87b3b-55-4k-minirgb-144hz-300840.jpg",
     "stores": {
       "Neptun": {
-        "price": 50999,
+        "price": 46999,
         "regularPrice": 78999,
         "inStock": true,
         "image": "/images/tvs/neptun/lg-55-mrgb-87b3b-55-4k-minirgb-144hz-300840.jpg",
         "url": "https://www.neptun.mk/84123609-MiniRGB-LG-55-MRGB-87B3B"
+      }
+    }
+  },
+  {
+    "id": "lg-55-nano-81a3a",
+    "brand": "LG",
+    "model": "55 NANO 81A3A",
+    "size": 55,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "WebOS 25",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "α7 Gen8 4K AI-Processor",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/lg-55-nano-81a3a-55-4k-nano-288117.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 23999,
+        "regularPrice": 31999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/lg-55-nano-81a3a-55-4k-nano-288117.jpg",
+        "url": "https://www.neptun.mk/84113719-LG-55-NANO-81A3A"
       }
     }
   },
@@ -5556,8 +5654,48 @@
         "price": 36999,
         "regularPrice": 36999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-55-qned71-b3b-55-4k-qned-miniled-300839.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-55-qned71-b3b-300839.jpg",
         "url": "https://www.neptun.mk/84123608-LG-55-QNED71-B3B"
+      }
+    }
+  },
+  {
+    "id": "lg-55-qned72-b3b",
+    "brand": "LG",
+    "model": "55 QNED72 B3B",
+    "size": 55,
+    "technology": "QNED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "webOS 26",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Alpha 6 Gen9 4K AI-Prozessor",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/tv-qned-miniled-lg-55-qned72-b3b-301708.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 31999,
+        "regularPrice": 31999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-55-qned72-b3b-301708.jpg",
+        "url": "https://www.neptun.mk/84124361-LG-55-QNED72-B3B"
       }
     }
   },
@@ -5596,7 +5734,7 @@
         "price": 26999,
         "regularPrice": 34999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-55-qned7e-b3c-55-4k-qned-miniled-298048.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-55-qned7e-b3c-298048.jpg",
         "url": "https://www.neptun.mk/84121543-LG-55-QNED7E-B3C"
       }
     }
@@ -5708,7 +5846,7 @@
     "image": "/images/tvs/neptun/lg-55-c61-la-298666.jpg",
     "stores": {
       "Neptun": {
-        "price": 76999,
+        "price": 74999,
         "regularPrice": 102999,
         "inStock": true,
         "image": "/images/tvs/neptun/lg-55-c61-la-55-120hz-298666.jpg",
@@ -5824,7 +5962,7 @@
         "price": 29999,
         "regularPrice": 38999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-55-qned-70b3c-55-4k-qned-miniled-300040.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-55-qned70-b3c-300040.jpg",
         "url": "https://www.neptun.mk/84123062-LG-55-QNED-70B3C"
       }
     }
@@ -5864,7 +6002,7 @@
         "price": 43999,
         "regularPrice": 43999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-55-qned-80a3a-55-4k-qned-smart-288105.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-55-qned80-a3a-288105.jpg",
         "url": "https://www.neptun.mk/84113707-LG-55-QNED-80A3A"
       }
     }
@@ -5904,7 +6042,7 @@
         "price": 42999,
         "regularPrice": 42999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-55-qned-81b3a-55-4k-qned-miniled-299858.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-55-qned81-b3a-299858.jpg",
         "url": "https://www.neptun.mk/84122932-LG-55-QNED-81B3A"
       }
     }
@@ -5944,7 +6082,7 @@
         "price": 34999,
         "regularPrice": 44999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-55-qned-83b3a-120-hz-299558.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-55-qned83-b3a-299558.jpg",
         "url": "https://www.neptun.mk/84122692-LG-55-QNED-83B3A"
       }
     }
@@ -6013,15 +6151,7 @@
     "specialFeatures": [],
     "specsSource": "neptun+technopolis",
     "image": "/images/tvs/neptun/lg-55-qned-8mb6c-300041.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 29999,
-        "regularPrice": 41999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/lg-55-qned-8mb6c-55-4k-qned-miniled-144hz-300041.jpg",
-        "url": "https://www.neptun.mk/84123063-LG-55-QNED-8MB6C"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "lg-55ua75003la",
@@ -6064,6 +6194,46 @@
     }
   },
   {
+    "id": "lg-65-8mb6c-120hz",
+    "brand": "LG",
+    "model": "65 8MB6C 120Hz",
+    "size": 65,
+    "technology": "QNED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "webOS 26",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "a8 Gen3 4K AI-Processor",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": true,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-8mb6c-120hz-300843.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 36999,
+        "regularPrice": 56999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-8mb6c-120hz-300843.jpg",
+        "url": "https://www.neptun.mk/84123612-LG-65-QNED8M-B6C"
+      }
+    }
+  },
+  {
     "id": "lg-65-b6-elc",
     "brand": "LG",
     "model": "65 B6 ELC",
@@ -6101,6 +6271,42 @@
         "inStock": true,
         "image": "/images/tvs/neptun/lg-65-b6-elc-65-4k-oled-120hz-300844.jpg",
         "url": "https://www.neptun.mk/84123613-OLED-LG-65-B6-ELC"
+      }
+    }
+  },
+  {
+    "id": "lg-65-g51-lw",
+    "brand": "LG",
+    "model": "65 G51 LW",
+    "size": 65,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Smart TV",
+    "hdr": false,
+    "dolbyVision": false,
+    "hdmi": 0,
+    "usb": 0,
+    "vrr": false,
+    "allm": false,
+    "pictureProcessor": "—",
+    "hdrFormats": [],
+    "brightness": "—",
+    "audioPower": 0,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "image": "/images/tvs/neptun/lg-65-g51-lw-65-4k-oled-120hz-288113.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 101995,
+        "regularPrice": 147999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/lg-65-g51-lw-65-4k-oled-120hz-288113.jpg",
+        "url": "https://www.neptun.mk/84113715-LG-65-G51-LW"
       }
     }
   },
@@ -6187,6 +6393,42 @@
     }
   },
   {
+    "id": "lg-65-mrgb-87b3b-4k-ultra-hd-144hz",
+    "brand": "LG",
+    "model": "65 MRGB 87B3B",
+    "size": 65,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Smart TV",
+    "hdr": false,
+    "dolbyVision": false,
+    "hdmi": 0,
+    "usb": 0,
+    "vrr": false,
+    "allm": false,
+    "pictureProcessor": "—",
+    "hdrFormats": [],
+    "brightness": "—",
+    "audioPower": 0,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "image": "/images/tvs/neptun/lg-65-mrgb-87b3b-4k-ultra-hd-144hz-299563.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 62999,
+        "regularPrice": 79999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/lg-65-mrgb-87b3b-4k-ultra-hd-144hz-299563.jpg",
+        "url": "https://www.neptun.mk/84122697-LG-65-MRGB-87B3B"
+      }
+    }
+  },
+  {
     "id": "lg-65-nu800-b3la",
     "brand": "LG",
     "model": "65 NU800 B3LA",
@@ -6269,22 +6511,22 @@
     }
   },
   {
-    "id": "lg-65-qned-87b3a",
+    "id": "lg-65-qned71-b3b",
     "brand": "LG",
-    "model": "65 QNED 87B3A",
+    "model": "65 QNED71 B3B",
     "size": 65,
-    "technology": "QNED MiniLED",
+    "technology": "QNED",
     "resolution": "4K",
-    "refreshRate": 120,
+    "refreshRate": 60,
     "year": 2026,
-    "os": "WebOS 25",
+    "os": "webOS 26",
     "hdr": true,
-    "dolbyVision": true,
-    "hdmi": 4,
-    "usb": 2,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
     "vrr": true,
-    "allm": false,
-    "pictureProcessor": "α8 Gen2 4K AI-Prozessor",
+    "allm": true,
+    "pictureProcessor": "Alpha 6 Gen9 4K AI-Prozessor",
     "hdrFormats": [
       "HDR10",
       "HLG"
@@ -6297,14 +6539,14 @@
     "gSync": false,
     "specialFeatures": [],
     "specsSource": "рачно",
-    "image": "/images/tvs/neptun/lg-65-qned-87b3a-299562.jpg",
+    "image": "/images/tvs/neptun/lg-65-qned71-b3b-4k-uhd-301348.jpg",
     "stores": {
       "Neptun": {
-        "price": 56999,
-        "regularPrice": 69999,
+        "price": 45999,
+        "regularPrice": 45999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-65-qned-87b3a-65-120-hz-299562.jpg",
-        "url": "https://www.neptun.mk/84122696-LG-65-QNED-87B3A"
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-qned71-b3b-301348.jpg",
+        "url": "https://www.neptun.mk/84124024-LG-65-QNED71-B3B"
       }
     }
   },
@@ -6342,50 +6584,130 @@
         "price": 49999,
         "regularPrice": 49999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-65-qned72-b3b-65-4k-qned-miniled-300842.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-qned72-b3b-300842.jpg",
         "url": "https://www.neptun.mk/84123611-LG-65-QNED72-B3B"
       }
     }
   },
   {
-    "id": "lg-65-qned8m-b6c-4k-ultra-hd-120hz",
+    "id": "lg-65-qned81-b3a",
     "brand": "LG",
-    "model": "65 QNED8M B6C",
+    "model": "65 QNED81 B3A",
     "size": 65,
-    "technology": "Mini LED",
+    "technology": "QNED",
     "resolution": "4K",
     "refreshRate": 60,
     "year": 2026,
-    "os": "webOS",
-    "hdr": false,
+    "os": "webOS 26",
+    "hdr": true,
     "dolbyVision": false,
     "hdmi": 3,
     "usb": 1,
-    "vrr": false,
-    "allm": false,
-    "pictureProcessor": "A8 AI PROCESSOR GEN2",
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Alpha 6 Gen9 4K AI-Prozessor",
     "hdrFormats": [
       "HDR10",
-      "Dolby Vision"
+      "HLG"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "image": "/images/tvs/neptun/lg-65-qned8m-b6c-4k-ultra-hd-120hz-300843.jpg",
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/lg-65-qned81-b3a-4k-ultra-hd-301967.jpg",
     "stores": {
       "Neptun": {
-        "price": 36999,
-        "regularPrice": 56999,
+        "price": 49999,
+        "regularPrice": 49999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-65-qned8m-b6c-4k-ultra-hd-120hz-300843.jpg",
-        "url": "https://www.neptun.mk/84123612-LG-65-QNED8M-B6C"
+        "image": "/images/tvs/neptun/lg-65-qned81-b3a-4k-ultra-hd-301967.jpg",
+        "url": "https://www.neptun.mk/84124597-TV-UHD-LG-65-QNED81-B3A"
       }
-    },
-    "specsSource": "technopolis"
+    }
+  },
+  {
+    "id": "lg-65-qned87-b3a-120hz",
+    "brand": "LG",
+    "model": "65 QNED87 B3A 120Hz",
+    "size": 65,
+    "technology": "QNED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "webOS 26",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Alpha 8 AI Processor 4K Gen3",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": true,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-qned87-b3a-120hz-299562.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 56999,
+        "regularPrice": 69999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-qned87-b3a-120hz-299562.jpg",
+        "url": "https://www.neptun.mk/84122696-LG-65-QNED-87B3A"
+      }
+    }
+  },
+  {
+    "id": "lg-65-ut-80003-la",
+    "brand": "LG",
+    "model": "65 UT 80003 LA",
+    "size": 65,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2024,
+    "os": "WebOS 24",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 2,
+    "vrr": false,
+    "allm": true,
+    "pictureProcessor": "α5 Gen7 4K AI Processor",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/4k-uhd-smart-tv-lg-65-ut-80003-la-65-165-1cm-280256.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 27995,
+        "regularPrice": 44999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/4k-uhd-smart-tv-lg-65-ut-80003-la-65-165-1cm-280256.jpg",
+        "url": "https://www.neptun.mk/LG-65-UT-80003-LA"
+      }
+    }
   },
   {
     "id": "lg-65b62la",
@@ -6583,11 +6905,11 @@
     "resolution": "4K",
     "refreshRate": 60,
     "year": 2026,
-    "os": "Smart TV",
+    "os": "webOS 26",
     "hdr": true,
     "dolbyVision": false,
-    "hdmi": 0,
-    "usb": 0,
+    "hdmi": 3,
+    "usb": 1,
     "vrr": true,
     "allm": false,
     "pictureProcessor": "α7 AI Processor 4K Gen9",
@@ -6597,20 +6919,20 @@
       "HLG"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/lg-65-qned-70b3c-300042.jpg",
     "stores": {
       "Neptun": {
         "price": 31999,
         "regularPrice": 47999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-65-qned-70b3c-65-4k-qned-miniled-300042.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-qned70-b3c-300042.jpg",
         "url": "https://www.neptun.mk/84123064-LG-65-QNED-70B3C"
       }
     }
@@ -6624,7 +6946,7 @@
     "resolution": "4K",
     "refreshRate": 60,
     "year": 2025,
-    "os": "webOS",
+    "os": "WebOS 25",
     "hdr": true,
     "dolbyVision": false,
     "hdmi": 3,
@@ -6643,14 +6965,14 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "icecat",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/lg-65-qned-80a3a-65-4k-qned-smart-288129.jpg",
     "stores": {
       "Neptun": {
         "price": 54999,
         "regularPrice": 54999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-65-qned-80a3a-65-4k-qned-smart-288129.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-qned80-a3a-288129.jpg",
         "url": "https://www.neptun.mk/84113730-LG-65-QNED-80A3A"
       }
     }
@@ -6664,7 +6986,7 @@
     "resolution": "4K",
     "refreshRate": 120,
     "year": 2026,
-    "os": "webOS",
+    "os": "webOS 26",
     "hdr": true,
     "dolbyVision": false,
     "hdmi": 3,
@@ -6679,18 +7001,18 @@
     "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": true,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun+technopolis",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/lg-65-qned-83b3a-299045.jpg",
     "stores": {
       "Neptun": {
         "price": 43999,
         "regularPrice": 52999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-65-qned-83b3a-65-120-hz-299045.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-65-qned83-b3a-299045.jpg",
         "url": "https://www.neptun.mk/84122306-LG-65-QNED-83B3A"
       }
     }
@@ -6704,14 +7026,14 @@
     "resolution": "4K",
     "refreshRate": 120,
     "year": 2025,
-    "os": "webOS",
+    "os": "WebOS 26",
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
     "vrr": true,
     "allm": true,
-    "pictureProcessor": "α8 AI Processor 4K",
+    "pictureProcessor": "α8 AI Processor 4K Gen2",
     "hdrFormats": [
       "HDR10",
       "HLG",
@@ -6724,9 +7046,57 @@
     "freeSync": true,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "icecat",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/lg-65-qned-92a6a-65-4k-qned-miniled-120hz-294779.jpg",
-    "stores": {}
+    "stores": {
+      "Neptun": {
+        "price": 39995,
+        "regularPrice": 71999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/lg-65-qned-92a6a-65-4k-qned-miniled-120hz-294779.jpg",
+        "url": "https://www.neptun.mk/84119028-LG-65-QNED-92A6A"
+      }
+    }
+  },
+  {
+    "id": "lg-75-8mb6a-120hz",
+    "brand": "LG",
+    "model": "75 8MB6A 120Hz",
+    "size": 75,
+    "technology": "QNED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "webOS 26",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Alpha 8 AI Processor 4K Gen3",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": true,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/tv-qned-miniled-lg-75-8mb6a-120hz-300043.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 52999,
+        "regularPrice": 74999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-75-8mb6a-120hz-300043.jpg",
+        "url": "https://www.neptun.mk/84123065-LG-75-QNED-8MB6A"
+      }
+    }
   },
   {
     "id": "lg-75-mrgb-87b3b",
@@ -6737,7 +7107,7 @@
     "resolution": "4K",
     "refreshRate": 120,
     "year": 2026,
-    "os": "webOS",
+    "os": "webOS 26",
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 3,
@@ -6757,7 +7127,7 @@
     "freeSync": true,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "neptun",
+    "specsSource": "рачно",
     "image": "/images/tvs/neptun/lg-75-mrgb-87b3b-299565.jpg",
     "stores": {
       "Neptun": {
@@ -6801,11 +7171,51 @@
     "image": "/images/tvs/neptun/lg-75-nu800-b3la-299961.jpg",
     "stores": {
       "Neptun": {
-        "price": 36999,
+        "price": 35999,
         "regularPrice": 46999,
         "inStock": true,
         "image": "/images/tvs/neptun/lg-75-nu800-b3la-75-4k-nano-led-299961.jpg",
         "url": "https://www.neptun.mk/84122985-LG-75-NU800-B3LA"
+      }
+    }
+  },
+  {
+    "id": "lg-75-nu850-b3la",
+    "brand": "LG",
+    "model": "75 NU850 B3LA",
+    "size": 75,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "webOS 26",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Alpha 6 Gen9 4K AI-Prozessor",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/lg-75-nu850-b3la-4k-ultra-hd-302060.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 52999,
+        "regularPrice": 52999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/lg-75-nu850-b3la-4k-ultra-hd-302060.jpg",
+        "url": "https://www.neptun.mk/84124674-LG-75-NU850-B3LA"
       }
     }
   },
@@ -6844,7 +7254,7 @@
         "price": 49999,
         "regularPrice": 64999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-75-qned70-b3a-75-4k-qned-miniled-298051.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-75-qned70-b3a-298051.jpg",
         "url": "https://www.neptun.mk/84121546-LG-75-QNED70-B3A"
       }
     }
@@ -6990,7 +7400,7 @@
         "price": 69999,
         "regularPrice": 81999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-75-qned-87b3a-75-120-hz-299047.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-75-qned87-b3a-299047.jpg",
         "url": "https://www.neptun.mk/84122308-LG-75-QNED-87B3A"
       }
     }
@@ -7026,15 +7436,7 @@
     "specialFeatures": [],
     "specsSource": "neptun+technopolis",
     "image": "/images/tvs/neptun/lg-75-qned-8mb6a-300043.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 52999,
-        "regularPrice": 74999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/lg-75-qned-8mb6a-75-4k-qned-miniled-144hz-300043.jpg",
-        "url": "https://www.neptun.mk/84123065-LG-75-QNED-8MB6A"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "lg-77-b6-elc",
@@ -7231,7 +7633,15 @@
     "specialFeatures": [],
     "specsSource": "neptun+eprel",
     "image": "/images/tvs/neptun/lg-83-g61-lw-299052.jpg",
-    "stores": {}
+    "stores": {
+      "Neptun": {
+        "price": 249999,
+        "regularPrice": 309999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/lg-83-g61-lw-83-120-hz-299052.jpg",
+        "url": "https://www.neptun.mk/84122313-LG-83-G61-LW"
+      }
+    }
   },
   {
     "id": "lg-83c61la",
@@ -7390,8 +7800,44 @@
         "price": 74999,
         "regularPrice": 89999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-85-qned70-b3a-85-4k-qned-miniled-298052.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-85-qned70-b3a-298052.jpg",
         "url": "https://www.neptun.mk/84121547-LG-85-QNED70-B3A"
+      }
+    }
+  },
+  {
+    "id": "lg-85-qned81-b3a-4k-ultra-hd",
+    "brand": "LG",
+    "model": "85 QNED81 B3A",
+    "size": 85,
+    "technology": "QNED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Smart TV",
+    "hdr": false,
+    "dolbyVision": false,
+    "hdmi": 0,
+    "usb": 0,
+    "vrr": false,
+    "allm": false,
+    "pictureProcessor": "—",
+    "hdrFormats": [],
+    "brightness": "—",
+    "audioPower": 0,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "image": "/images/tvs/neptun/lg-85-qned81-b3a-4k-ultra-hd-301349.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 99999,
+        "regularPrice": 99999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-85-qned81-b3a-301349.jpg",
+        "url": "https://www.neptun.mk/84124025-LG-85-QNED81-B3A"
       }
     }
   },
@@ -7437,43 +7883,45 @@
     }
   },
   {
-    "id": "lg-86-qned87-b3a-4k-ultra-hd",
+    "id": "lg-86-qned87-b3a-120hz",
     "brand": "LG",
-    "model": "86 QNED87 B3A",
+    "model": "86 QNED87 B3A 120Hz",
     "size": 86,
     "technology": "QNED",
     "resolution": "4K",
-    "refreshRate": 60,
+    "refreshRate": 120,
     "year": 2026,
-    "os": "webOS",
-    "hdr": false,
-    "dolbyVision": false,
+    "os": "webOS 26",
+    "hdr": true,
+    "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
-    "vrr": false,
-    "allm": false,
-    "pictureProcessor": "ALPHA 8 4K GEN3 AI PROCESSOR",
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Alpha 8 Gen3 4K AI Processor",
     "hdrFormats": [
-      "HDR10"
+      "HDR10",
+      "HLG",
+      "Dolby Vision"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": false,
-    "freeSync": false,
+    "freeSync": true,
     "gSync": false,
     "specialFeatures": [],
-    "image": "/images/tvs/neptun/lg-86-qned87-b3a-4k-ultra-hd-300847.jpg",
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/tv-qned-miniled-lg-86-qned87-b3a-120hz-300847.jpg",
     "stores": {
       "Neptun": {
         "price": 109999,
         "regularPrice": 159999,
         "inStock": true,
-        "image": "/images/tvs/neptun/lg-86-qned87-b3a-4k-ultra-hd-300847.jpg",
+        "image": "/images/tvs/neptun/tv-qned-miniled-lg-86-qned87-b3a-120hz-300847.jpg",
         "url": "https://www.neptun.mk/84123616-LG-86-QNED87-B3A"
       }
-    },
-    "specsSource": "technopolis"
+    }
   },
   {
     "id": "lg-98-nu900-b6lb",
@@ -7507,7 +7955,7 @@
     "image": "/images/tvs/neptun/lg-98-nu900-b6lb-298053.jpg",
     "stores": {
       "Neptun": {
-        "price": 96999,
+        "price": 89999,
         "regularPrice": 119999,
         "inStock": true,
         "image": "/images/tvs/neptun/lg-98-nu900-b6lb-120hz-144hz-40w-298053.jpg",
@@ -7528,7 +7976,7 @@
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 3,
-    "usb": 0,
+    "usb": 2,
     "vrr": false,
     "allm": false,
     "pictureProcessor": "—",
@@ -7539,15 +7987,55 @@
       "Dolby Vision"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "ddstore+eprel",
+    "specsSource": "рачно",
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1037864-product_19463_0.png?___store=mk",
     "stores": {}
+  },
+  {
+    "id": "metz-55muf7000z",
+    "brand": "METZ",
+    "model": "55MUF7000Z",
+    "size": 55,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Google TV",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 2,
+    "vrr": false,
+    "allm": false,
+    "pictureProcessor": "—",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": true,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1037865-product_19464_0.png?___store=mk",
+    "stores": {
+      "DDStore": {
+        "price": 21500,
+        "regularPrice": null,
+        "inStock": true,
+        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/9/5/9596a03737cb5a99f96cd274.jpg?___store=mk",
+        "url": "https://ddstore.mk/mk/ce-tv-led-smart-55-metz-tv-direct-led-uhd-4k-120hz-hdmi-usb-google-tv-frameless-black-55muf7000z.html"
+      }
+    }
   },
   {
     "id": "neo-32hd14f25",
@@ -7774,6 +8262,49 @@
         "inStock": true,
         "image": "/images/tvs/anhoch/tv-neo-32-vf924s-hd-smart-led-2140.jpg",
         "url": "tv-neo-32--vf924s-hd-smart-led-2140"
+      }
+    }
+  },
+  {
+    "id": "philips-100pqs9001",
+    "brand": "PHILIPS",
+    "model": "100PQS9001",
+    "size": 100,
+    "technology": "Ultra HD QLED",
+    "resolution": "4k",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "Titan OS",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "P5 Perfect Picture Engine",
+    "hdrFormats": [
+      "Dolby Vision",
+      "HLG",
+      "HDR10+"
+    ],
+    "brightness": "—",
+    "audioPower": 40,
+    "audioChannels": "2.0",
+    "dolbyAtmos": true,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [
+      "ambilight"
+    ],
+    "specsSource": "рачно",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_482635?$png$&wid=1200&hei=632&fit=constrain",
+    "stores": {
+      "Setec": {
+        "price": 104999,
+        "regularPrice": 119999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/PHILIPS-100PQS9001_92494-01M7SGGPB8WJC5JVKWB8TJFDYH.png",
+        "handle": "philips-100pqs9001"
       }
     }
   },
@@ -8206,15 +8737,7 @@
     "specialFeatures": [],
     "specsSource": "icecat+eprel",
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1008912_97_w.png?___store=mk",
-    "stores": {
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1008912_97_w.png?___store=mk",
-        "url": "https://ddstore.mk/mk/tv-philips-43pfs6808-12-43-ultra-slim-full-hd-led-smart-tv.html"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "philips-43punt7620-10",
@@ -8287,7 +8810,7 @@
       "Setec": {
         "price": 14995,
         "regularPrice": 17999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63449_PHILIPS 43PUS7000-01K4ADCZK44RKKPRPR5XV8X5FF.webp",
         "handle": "philips-43pus7000"
       }
@@ -8587,6 +9110,49 @@
     }
   },
   {
+    "id": "philips-50pqs8501",
+    "brand": "PHILIPS",
+    "model": "50PQS8501",
+    "size": 50,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "TITAN OS",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Pixel Precise Ultra HD",
+    "hdrFormats": [
+      "HLG",
+      "HDR10+",
+      "HDR10"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": true,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [
+      "ambilight"
+    ],
+    "specsSource": "рачно",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_273861?$png$&wid=2400&hei=1264&fit=constrain",
+    "stores": {
+      "Setec": {
+        "price": 25999,
+        "regularPrice": 29999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/PHILIPS%2050PQS8501_92492-01M7SYWWPQAYXTHSSTS88ZWG9G.png",
+        "handle": "philips-50pqs8501"
+      }
+    }
+  },
+  {
     "id": "philips-50pus7000",
     "brand": "PHILIPS",
     "model": "50PUS7000",
@@ -8631,13 +9197,47 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63450_PHILIPS 50PUS7000-01K452DKYY3QXKFF4B2CCRJ2WV.webp",
         "handle": "philips-50pus7000"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1026372_1_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/tv-philips-50pus7000-12-4k-uhd-led-smart-tv.html"
+      }
+    }
+  },
+  {
+    "id": "philips-50pus7001",
+    "brand": "PHILIPS",
+    "model": "50PUS7001",
+    "size": 50,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "TITAN OS",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "—",
+    "hdrFormats": [
+      "HDR10",
+      "HLG",
+      "HDR10+"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_266710?$png$&wid=2400&hei=1264&fit=constrain",
+    "stores": {
+      "Setec": {
+        "price": 22999,
+        "regularPrice": 25999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/PHILIPS%2050PUS7001_92495-01M7T1CXQ58RMRR7BM5PFZBFMZ.png",
+        "handle": "philips-50pus7001"
       }
     }
   },
@@ -8769,13 +9369,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92267_PHILIPS%2050PUS7810-01KHR2VTHJK9K0NDXSD9HECCR0.jpg",
         "handle": "philips-50pus7810"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1031922_71_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/tv-philips-50pus7810-12-4k-uhd-qled-smart-tv.html"
       }
     }
   },
@@ -8822,7 +9415,7 @@
         "price": 19499,
         "regularPrice": 28999,
         "inStock": true,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63141_PHILIPS 50PUS8010-01JYP6M8S82J6V7GA7VTC7KT1Q.jpg",
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63141-01M83ZNQWX7054SS0SRDWWNP2N.jpg",
         "handle": "philips-55pus8110"
       }
     }
@@ -8856,8 +9449,10 @@
     "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
-    "specialFeatures": [],
-    "specsSource": "icecat+eprel+philips",
+    "specialFeatures": [
+      "ambilight"
+    ],
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-philips-50pus811812-50-4k-ambilight-smart-tv-1597.jpg",
     "stores": {}
   },
@@ -9028,6 +9623,50 @@
     }
   },
   {
+    "id": "philips-55oled801",
+    "brand": "PHILIPS",
+    "model": "55OLED801",
+    "size": 55,
+    "technology": "OLED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "TITAN OS",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "P5 Intelligent Picture Engine with AI",
+    "hdrFormats": [
+      "HDR10+ Adaptive",
+      "Dolby Vision",
+      "HLG",
+      "HGIG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": true,
+    "freeSync": true,
+    "gSync": true,
+    "specialFeatures": [
+      "ambilight"
+    ],
+    "specsSource": "рачно",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_559698?$png$&wid=2400&hei=1264&fit=constrain",
+    "stores": {
+      "Setec": {
+        "price": 64999,
+        "regularPrice": 74999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/PHILIPS%2055OLED801_92489-01M7T1N2F6CS76A2BMFG33JK5G.jpg",
+        "handle": "philips-55oled801"
+      }
+    }
+  },
+  {
     "id": "philips-55pml8709",
     "brand": "PHILIPS",
     "model": "55PML8709",
@@ -9061,6 +9700,49 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/59561_PHILIPS 55PML8709-01K94XVC124R5Q7YP0M7932GF5.jpg",
         "handle": "philips-55pml8709"
+      }
+    }
+  },
+  {
+    "id": "philips-55pqs8501",
+    "brand": "PHILIPS",
+    "model": "55PQS8501",
+    "size": 55,
+    "technology": "QLED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "TITAN OS",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Pixel Precise Ultra HD",
+    "hdrFormats": [
+      "HLG",
+      "HDR10+",
+      "HDR10"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": true,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [
+      "ambilight"
+    ],
+    "specsSource": "рачно",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_273861?$png$&wid=2400&hei=1264&fit=constrain",
+    "stores": {
+      "Setec": {
+        "price": 29999,
+        "regularPrice": 34999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/PHILIPS%2055PQS8501_92491-01M7T1YEMQ6D677RVSD0AVPW9N.png",
+        "handle": "philips-55pqs8501"
       }
     }
   },
@@ -9131,6 +9813,47 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63142_PHILIPS 55PUS7000-01KEH17MXFBG0Z4YBP569GXE3P.png",
         "handle": "philips-55pus7000"
+      }
+    }
+  },
+  {
+    "id": "philips-55pus7001",
+    "brand": "PHILIPS",
+    "model": "55PUS7001",
+    "size": 55,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "TITAN OS",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Pixel Precise Ultra HD",
+    "hdrFormats": [
+      "HDR10",
+      "HLG",
+      "HDR10+"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_266710?$png$&wid=1264&hei=1264&fit=constrain",
+    "stores": {
+      "Setec": {
+        "price": 22999,
+        "regularPrice": 26999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/PHILIPS%2055PUS7001_92496-01M83Y9G13EZ31X8TVCR8F5XEE.png",
+        "handle": "philips-55pus7001"
       }
     }
   },
@@ -9334,7 +10057,7 @@
       "Anhoch": {
         "price": 24980,
         "regularPrice": null,
-        "inStock": false,
+        "inStock": true,
         "image": "/images/tvs/anhoch/tv-philips-55pus8009-55-4k-ambilight-smart-ultra-hd-led-tv-3436.jpg",
         "url": "tv-philips-55pus8009-55-4k-ambilight-smart-ultra-hd-led-tv-3436"
       }
@@ -9586,7 +10309,7 @@
       "Anhoch": {
         "price": 21980,
         "regularPrice": null,
-        "inStock": true,
+        "inStock": false,
         "image": "/images/tvs/anhoch/tv-55-philips-55pus845012-55-4k-ambilight-smart-ultra-hd-qled-tv-9000.jpg",
         "url": "tv-55-philips-55pus845012-55-4k-ambilight-smart-ultra-hd-qled-tv-9000"
       },
@@ -10108,7 +10831,7 @@
       "Anhoch": {
         "price": 32980,
         "regularPrice": null,
-        "inStock": true,
+        "inStock": false,
         "image": "/images/tvs/anhoch/tv-philips-65-65pus801012-65-uhd-led-smart-tv-ambilight-8500.jpg",
         "url": "tv-philips-65-65pus801012-65-uhd-led-smart-tv-ambilight-8500"
       },
@@ -10359,15 +11082,7 @@
     "specialFeatures": [],
     "specsSource": "icecat+eprel+philips",
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1036558_73_w.jpg?___store=mk",
-    "stores": {
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1036558_73_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/tv-philips-75mled950-12-4k-120-hz-qd-miniled-smart-ambilight-tv.html"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "philips-75pml8709",
@@ -10604,6 +11319,92 @@
     }
   },
   {
+    "id": "philips-77oled811",
+    "brand": "PHILIPS",
+    "model": "77OLED811",
+    "size": 77,
+    "technology": "OLED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "TITAN OS",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "P5 Intelligent Picture Engine",
+    "hdrFormats": [
+      "HDR10",
+      "HLG",
+      "HDR10+"
+    ],
+    "brightness": "—",
+    "audioPower": 50,
+    "audioChannels": "4.2",
+    "dolbyAtmos": true,
+    "freeSync": true,
+    "gSync": true,
+    "specialFeatures": [
+      "ambilight"
+    ],
+    "specsSource": "рачно",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_549469",
+    "stores": {
+      "Setec": {
+        "price": 129999,
+        "regularPrice": 149999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/PHILIPS%2077OLED811_92490-01M83YE5014RF326BWV45KY5S0.png",
+        "handle": "philips-77oled811"
+      }
+    }
+  },
+  {
+    "id": "philips-85pqs9001",
+    "brand": "PHILIPS",
+    "model": "85PQS9001",
+    "size": 85,
+    "technology": "QLED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "Smart TV",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "P5 Perfect Picture Engine",
+    "hdrFormats": [
+      "Dolby Vision",
+      "HLG",
+      "HDR10+"
+    ],
+    "brightness": "—",
+    "audioPower": 40,
+    "audioChannels": "2.0",
+    "dolbyAtmos": true,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [
+      "ambilight"
+    ],
+    "specsSource": "рачно",
+    "image": "https://images.philips.com/is/image/philipsconsumer/tpv_274705?$png$&wid=1264&hei=1264&fit=constrain",
+    "stores": {
+      "Setec": {
+        "price": 79999,
+        "regularPrice": 89999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/PHILIPS%2085PQS9001_92493-01M83YS2YC92F6WWKSX0G0V220.png",
+        "handle": "philips-85pqs9001"
+      }
+    }
+  },
+  {
     "id": "philips-85pus8510",
     "brand": "PHILIPS",
     "model": "85PUS8510",
@@ -10687,6 +11488,48 @@
     }
   },
   {
+    "id": "samsung-frame-qe-55-ls03h-auxxh",
+    "brand": "SAMSUNG",
+    "model": "FRAME QE 55 LS03H AUXXH",
+    "size": 55,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 4,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Neural Quantum 4K AI Gen2 Processor",
+    "hdrFormats": [
+      "HDR10",
+      "HDR10+"
+    ],
+    "brightness": "—",
+    "audioPower": 40,
+    "audioChannels": "5.1",
+    "dolbyAtmos": true,
+    "freeSync": true,
+    "gSync": false,
+    "specialFeatures": [
+      "one-connect"
+    ],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/samsung-frame-qe-55-ls03h-auxxh-55-4k-uhd-144hz-298173.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 54999,
+        "regularPrice": 84999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/samsung-frame-qe-55-ls03h-auxxh-55-4k-uhd-144hz-298173.jpg",
+        "url": "https://www.neptun.mk/84121662-SAMSUNG-FRAME-QE-55-LS03H-AUXXH"
+      }
+    }
+  },
+  {
     "id": "samsung-hg55q60aaeuxeh",
     "brand": "SAMSUNG",
     "model": "HG55Q60AAEUXEH",
@@ -10758,14 +11601,14 @@
     "image": "/images/tvs/neptun/samsung-mre-55-r85h-auxxh-55-4k-microrgb-144hz-298157.jpg",
     "stores": {
       "Setec": {
-        "price": 69999,
+        "price": 64999,
         "regularPrice": 96999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92307_SAMSUNG%20MRE55R85HAUXXH-01KQSNWQTZ2V4HWV148F6XAVMX.jpg",
         "handle": "samsung-mre55r85hauxxh"
       },
       "Neptun": {
-        "price": 69999,
+        "price": 64999,
         "regularPrice": 96999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-mre-55-r85h-auxxh-55-4k-microrgb-144hz-298157.jpg",
@@ -10805,14 +11648,14 @@
     "image": "/images/tvs/neptun/samsung-mre-65-r85h-auxxh-298156.jpg",
     "stores": {
       "Setec": {
-        "price": 89999,
+        "price": 79999,
         "regularPrice": 114999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92306_SAMSUNG%20MRE65R85HAUXXH-01KQSNVXQVRRW8EB79HCK4EAVB.jpg",
         "handle": "samsung-mre65r85hauxxh"
       },
       "Neptun": {
-        "price": 89999,
+        "price": 79999,
         "regularPrice": 114999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-mre-65-r85h-auxxh-65-4k-144-hz-298156.jpg",
@@ -10851,15 +11694,8 @@
     "specsSource": "icecat+samsung",
     "image": "/images/tvs/neptun/samsung-mre-65-r95h-atxxh-65-4k-microrgb-165hz-298026.jpg",
     "stores": {
-      "Setec": {
-        "price": 149999,
-        "regularPrice": 194999,
-        "inStock": true,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92303_SAMSUNG%20MRE65R95HATXXH-01KQSNRK8RTKCV485P8RHXTFH6.jpg",
-        "handle": "samsung-mre65r95hatxxh"
-      },
       "Neptun": {
-        "price": 149999,
+        "price": 139999,
         "regularPrice": 194999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-mre-65-r95h-atxxh-65-4k-microrgb-165hz-298026.jpg",
@@ -10899,7 +11735,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92305_SAMSUNG%20MRE75R85HAUXXH-01KQSNTT59EP6ZJW2FH354R1RD.jpg",
     "stores": {
       "Setec": {
-        "price": 139999,
+        "price": 104999,
         "regularPrice": 169999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92305_SAMSUNG%20MRE75R85HAUXXH-01KQSNTT59EP6ZJW2FH354R1RD.jpg",
@@ -11437,6 +12273,46 @@
     }
   },
   {
+    "id": "samsung-qe55ls03hauxxh",
+    "brand": "SAMSUNG",
+    "model": "QE55LS03HAUXXH",
+    "size": 55,
+    "technology": "QLED",
+    "resolution": "4K",
+    "refreshRate": 100,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 4,
+    "usb": 3,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "NQ4 AI Gen2 Processor",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 40,
+    "audioChannels": "2.0.2",
+    "dolbyAtmos": true,
+    "freeSync": true,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20QE55LS03HAUXXH_92448-01M52EG8H5B61FTDS7W1VPBQGB.png",
+    "stores": {
+      "Setec": {
+        "price": 54999,
+        "regularPrice": 69999,
+        "inStock": false,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20QE55LS03HAUXXH_92448-01M52EG8H5B61FTDS7W1VPBQGB.png",
+        "handle": "samsung-qe55ls03hauxxh"
+      }
+    }
+  },
+  {
     "id": "samsung-qe55ls03hwuxxh",
     "brand": "SAMSUNG",
     "model": "QE55LS03HWUXXH",
@@ -11468,7 +12344,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92316_SAMSUNG%20QE55LS03HWUXXH-01KR3CZV162C6872JGTE6D9G38.jpg",
     "stores": {
       "Setec": {
-        "price": 87999,
+        "price": 69999,
         "regularPrice": 92999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92316_SAMSUNG%20QE55LS03HWUXXH-01KR3CZV162C6872JGTE6D9G38.jpg",
@@ -11641,13 +12517,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63087_SAMSUNG QE55Q8FAAUXÐ¥H-01K3JWKXZMP951BJH59EFBV08A.jpg",
         "handle": "samsung-qe55q8faauxkhh"
-      },
-      "Neptun": {
-        "price": 27995,
-        "regularPrice": 48999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/samsung-qe-55-q8f-aauxxh-55-4k-qled-291646.jpg",
-        "url": "https://www.neptun.mk/84116731-SAMSUNG-QE-55-Q8F-AAUXXH"
       }
     }
   },
@@ -11685,7 +12554,7 @@
       "Setec": {
         "price": 28995,
         "regularPrice": 65999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/62859_0-01JWDZEA83EAYEV8PQ3HNVDA21.webp",
         "handle": "samsung-qe55qn70fauxxh-1"
       }
@@ -11723,7 +12592,7 @@
     "image": "/images/tvs/neptun/samsung-qe-55-qn70h-auxxh-55-4k-neo-qled-297963.jpg",
     "stores": {
       "Setec": {
-        "price": 42999,
+        "price": 36999,
         "regularPrice": 46999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92288_SAMSUNG%20QE55QN70HAUXXH-01KQENBJRA3P9YXAVW4B7H8242.jpg",
@@ -11808,7 +12677,7 @@
       "Setec": {
         "price": 35995,
         "regularPrice": 71999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/62861_SAMSUNG QE55QN80FAUXXH-01K2PQPEX071B8TXS190TVW1T0.jpg",
         "handle": "samsung-qe55qn80fauxxh-1"
       }
@@ -11846,7 +12715,7 @@
     "image": "/images/tvs/neptun/samsung-qe-55-qn80h-auxxh-298159.jpg",
     "stores": {
       "Neptun": {
-        "price": 49999,
+        "price": 47999,
         "regularPrice": 65999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-qe-55-qn80h-auxxh-55-4k-uhd-298159.jpg",
@@ -11884,15 +12753,7 @@
     "specialFeatures": [],
     "specsSource": "icecat+samsung",
     "image": "/images/tvs/neptun/samsung-qe-55-qn85f-auxxh-55-4k-mini-led-100hz-291085.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 47995,
-        "regularPrice": 80999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/samsung-qe-55-qn85f-auxxh-55-4k-mini-led-100hz-291085.jpg",
-        "url": "https://www.neptun.mk/84116246-SAMSUNG-QE-55-QN85F-AUXXH"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "samsung-qe55qn90fatxxh",
@@ -11924,15 +12785,7 @@
     "specialFeatures": [],
     "specsSource": "icecat+eprel+samsung",
     "image": "/images/tvs/neptun/samsung-qe-55-qn90f-atxxh-55-4k-mini-led-120hz-287912.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 57995,
-        "regularPrice": 102999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/samsung-qe-55-qn90f-atxxh-55-4k-mini-led-120hz-287912.jpg",
-        "url": "https://www.neptun.mk/84113524-SAMSUNG-QE-55-QN90F-ATXXH"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "samsung-qe55s85fauxxh",
@@ -12006,7 +12859,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92335_SAMSUNG%20QE55S85HEUXXH-01KRN7SBZ5QYN234NRKMX4H5CX.jpg",
     "stores": {
       "Setec": {
-        "price": 79999,
+        "price": 62999,
         "regularPrice": 92999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92335_SAMSUNG%20QE55S85HEUXXH-01KRN7SBZ5QYN234NRKMX4H5CX.jpg",
@@ -12087,14 +12940,14 @@
     "image": "/images/tvs/neptun/samsung-qe-55-s90h-aexxh-55-4k-oled-165hz-297962.jpg",
     "stores": {
       "Setec": {
-        "price": 79999,
+        "price": 74999,
         "regularPrice": 107999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92294_SAMSUNG%20QE65S90HAEXXH-01KQSNB0AF1PSWJVNQSGQ8VF2C.jpg",
         "handle": "samsung-qe65s90haexxh"
       },
       "Neptun": {
-        "price": 79999,
+        "price": 74999,
         "regularPrice": 107999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-qe-55-s90h-aexxh-55-4k-oled-165hz-297962.jpg",
@@ -12139,13 +12992,6 @@
         "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63545_SAMSUNG QE55S95FATXXH-01K5B7CZTGS861P7TJ3VZDTV3K.jpg",
         "handle": "samsung-qe55s95fatxxh"
-      },
-      "Neptun": {
-        "price": 79995,
-        "regularPrice": 142999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/samsung-qe-55-s95f-atxxh-55-4k-oled-100hz-288874.jpg",
-        "url": "https://www.neptun.mk/84114449-SAMSUNG-QE-55-S95F-ATXXH"
       }
     }
   },
@@ -12181,7 +13027,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92300_SAMSUNG%20QE55S95FATXXH-01KQSNKWWNMBGHY655PFK7XVBZ.jpg",
     "stores": {
       "Setec": {
-        "price": 109999,
+        "price": 99999,
         "regularPrice": 129999,
         "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92300_SAMSUNG%20QE55S95FATXXH-01KQSNKWWNMBGHY655PFK7XVBZ.jpg",
@@ -12221,18 +13067,11 @@
     "image": "/images/tvs/neptun/samsung-frame-qe-65-ls03f-auxxh-4k-qled-144hz-286877.jpg",
     "stores": {
       "Setec": {
-        "price": 59995,
+        "price": 54995,
         "regularPrice": 105999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63161_SAMSUNG QE65LS03FAUXXH(1)-01JZ04A3T4DEYCPHQNAVJP5AA5.jpg",
         "handle": "samsung-qe65ls03fauxxh"
-      },
-      "Neptun": {
-        "price": 64999,
-        "regularPrice": 105999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/samsung-frame-qe-65-ls03f-auxxh-4k-qled-144hz-286877.jpg",
-        "url": "https://www.neptun.mk/84112897-SAMSUNG-FRAME-QE-65-LS03F-AUXXH"
       }
     }
   },
@@ -12270,7 +13109,7 @@
       "Setec": {
         "price": 67995,
         "regularPrice": 109999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92198_SAMSUNG QE65LS03FWUXXH-01KABH0GP2JBC9GT702XZ2RPQY.jpg",
         "handle": "samsung-qe65ls03fwuxxh"
       }
@@ -12308,18 +13147,11 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92315_SAMSUNG%20QE65LS03HAUXXH-01KR3CT8RR3R3EGQVJK4D1BZF6.jpg",
     "stores": {
       "Setec": {
-        "price": 79999,
+        "price": 69999,
         "regularPrice": 107999,
         "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92315_SAMSUNG%20QE65LS03HAUXXH-01KR3CT8RR3R3EGQVJK4D1BZF6.jpg",
         "handle": "samsung-qe65ls03hauxxh"
-      },
-      "Neptun": {
-        "price": 79999,
-        "regularPrice": 107999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/samsung-frame-qe-65-ls03h-auxxh-65-4k-ultra-hd-298172.jpg",
-        "url": "https://www.neptun.mk/84121661-SAMSUNG-FRAME-QE-65-LS03H-AUXXH"
       }
     }
   },
@@ -12355,7 +13187,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92314_SAMSUNG%20QE65LS03HWUXXH-01KR3CQ0J6HS0VHF27001Z7F3T.jpg",
     "stores": {
       "Setec": {
-        "price": 114999,
+        "price": 94999,
         "regularPrice": 120999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92314_SAMSUNG%20QE65LS03HWUXXH-01KR3CQ0J6HS0VHF27001Z7F3T.jpg",
@@ -12395,11 +13227,18 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92268_SAMSUNG%20QE65Q7F2AUX%C3%90%C2%A5H-01KJF9H4Z4YVQRVNFX4RXW6QM3.jpg",
     "stores": {
       "Setec": {
-        "price": 30999,
+        "price": 29995,
         "regularPrice": 59999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92268_SAMSUNG%20QE65Q7F2AUX%C3%90%C2%A5H-01KJF9H4Z4YVQRVNFX4RXW6QM3.jpg",
         "handle": "samsung-qe65q7f2auxkhh"
+      },
+      "Neptun": {
+        "price": 27995,
+        "regularPrice": 59999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/samsung-qe-65q7f2-auxxh-65-4k-qled-smart-292357.jpg",
+        "url": "https://www.neptun.mk/84117382-SAMSUNG-QE-65Q7F2-AUXXH"
       }
     }
   },
@@ -12435,7 +13274,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63085_SAMSUNG QE65Q7FAAUXÐ¥H-01KCGJYGHCSVKVS99FCX028JA2.jpg",
     "stores": {
       "Setec": {
-        "price": 33995,
+        "price": 29995,
         "regularPrice": 59999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63085_SAMSUNG QE65Q7FAAUXÐ¥H-01KCGJYGHCSVKVS99FCX028JA2.jpg",
@@ -12588,14 +13427,14 @@
     "image": "/images/tvs/neptun/samsung-qe-65-qn70h-auxxh-65-4k-neo-qled-297804.jpg",
     "stores": {
       "Setec": {
-        "price": 49999,
+        "price": 44999,
         "regularPrice": 59999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92375_SAMSUNG%20QE65QN70HAUXXH-01KVFN035W6HD8A71NKC8R7ZR7.jpg",
         "handle": "samsung-qe65qn70hauxxh"
       },
       "Neptun": {
-        "price": 50999,
+        "price": 49999,
         "regularPrice": 62999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-qe-65-qn70h-auxxh-65-4k-neo-qled-297804.jpg",
@@ -12631,7 +13470,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20QE55QN72HAUXXH_92449-01M52EPRM9PN4BYSMV6A2V5HM0.png",
     "stores": {
       "Setec": {
-        "price": 49999,
+        "price": 44999,
         "regularPrice": 59999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20QE55QN72HAUXXH_92449-01M52EPRM9PN4BYSMV6A2V5HM0.png",
@@ -12744,58 +13583,18 @@
     "image": "/images/tvs/neptun/samsung-qe-65-qn80h-auxxh-65-4k-neo-qled-144hz-297805.jpg",
     "stores": {
       "Setec": {
-        "price": 66999,
+        "price": 63999,
         "regularPrice": 84999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92340_SAMSUNG%20QE65QN80HAUXXH-01KS7B063PYWY4EWYJ45RNGZ5D.jpg",
         "handle": "samsung-qe65qn80hauxxh"
       },
       "Neptun": {
-        "price": 67999,
+        "price": 64999,
         "regularPrice": 84999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-qe-65-qn80h-auxxh-65-4k-neo-qled-144hz-297805.jpg",
         "url": "https://www.neptun.mk/84121315-SAMSUNG-QE-65-QN80H-AUXXH"
-      }
-    }
-  },
-  {
-    "id": "samsung-qe65qn900-atxxh",
-    "brand": "SAMSUNG",
-    "model": "QE65QN900 ATXXH",
-    "size": 65,
-    "technology": "Neo QLED",
-    "resolution": "8K",
-    "refreshRate": 60,
-    "year": 2021,
-    "os": "Tizen",
-    "hdr": true,
-    "dolbyVision": false,
-    "hdmi": 4,
-    "usb": 3,
-    "vrr": false,
-    "allm": true,
-    "pictureProcessor": "Processor Neo Quantum 8K",
-    "hdrFormats": [
-      "HDR10",
-      "HDR10+"
-    ],
-    "brightness": "—",
-    "audioPower": 80,
-    "audioChannels": "6.2.2",
-    "dolbyAtmos": false,
-    "freeSync": true,
-    "gSync": false,
-    "specialFeatures": [],
-    "specsSource": "icecat+eprel+samsung",
-    "image": "/images/tvs/neptun/8k-qled-neo-smart-tv-samsung-qe65qn900-atxxh-65-165-1cm-4900hz-hdr-3000-wifi-251767.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 99995,
-        "regularPrice": 289999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/8k-qled-neo-smart-tv-samsung-qe65qn900-atxxh-65-165-1cm-4900hz-hdr-3000-wifi-251767.jpg",
-        "url": "https://www.neptun.mk/SAMSUNG-QE-65-QN900-ATXXH"
       }
     }
   },
@@ -12831,7 +13630,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63158_SAMSUNG QE65S85FAUXXH-01JZ02YM4GBC6PG7PPHST8H0FY.jpg",
     "stores": {
       "Setec": {
-        "price": 69995,
+        "price": 59995,
         "regularPrice": 123999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63158_SAMSUNG QE65S85FAUXXH-01JZ02YM4GBC6PG7PPHST8H0FY.jpg",
@@ -12871,7 +13670,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92336_SAMSUNG%20QE65S85HEUXXH-01KRN7HSC7R0J07XZ0ZRYHVGQS.jpg",
     "stores": {
       "Setec": {
-        "price": 84999,
+        "price": 69999,
         "regularPrice": 119999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92336_SAMSUNG%20QE65S85HEUXXH-01KRN7HSC7R0J07XZ0ZRYHVGQS.jpg",
@@ -12911,9 +13710,9 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63544_SAMSUNG QE65S90FAEXXH-01K8N9P1H2NE3BZ04AY8JTVA15.jpg",
     "stores": {
       "Setec": {
-        "price": 79995,
+        "price": 69995,
         "regularPrice": 129999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63544_SAMSUNG QE65S90FAEXXH-01K8N9P1H2NE3BZ04AY8JTVA15.jpg",
         "handle": "samsung-qe65s90faexxh"
       }
@@ -12951,14 +13750,14 @@
     "image": "/images/tvs/neptun/samsung-qe-65-s90h-aexxh-65-4k-oled-165hz-298024.jpg",
     "stores": {
       "Setec": {
-        "price": 94999,
+        "price": 89999,
         "regularPrice": 129999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92321_SAMSUNG%20QE65S90HAEXXH-01KRG94Z3NCFRRDDD9Z5VB3CQY.jpg",
         "handle": "samsung-qe65s90haexxh-1"
       },
       "Neptun": {
-        "price": 94999,
+        "price": 89999,
         "regularPrice": 129999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-qe-65-s90h-aexxh-65-4k-oled-165hz-298024.jpg",
@@ -12998,7 +13797,7 @@
     "image": "/images/tvs/neptun/samsung-qe-65-s95f-atxxh-65-4k-oled-100hz-288625.jpg",
     "stores": {
       "Setec": {
-        "price": 109995,
+        "price": 94995,
         "regularPrice": 199999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63453_SAMSUNG QE65S95DATXXH-01K4ADE5KFGETGB48YDZ315CZN.webp",
@@ -13038,7 +13837,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92322_SAMSUNG%20QE65S95HFTXXH-01KRG99TZY7BF3V0HHYZWEXV3V.jpg",
     "stores": {
       "Setec": {
-        "price": 149999,
+        "price": 119999,
         "regularPrice": 184999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92322_SAMSUNG%20QE65S95HFTXXH-01KRG99TZY7BF3V0HHYZWEXV3V.jpg",
@@ -13076,15 +13875,7 @@
     "specialFeatures": [],
     "specsSource": "icecat+samsung",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92299_SAMSUNG%20QE65S99HATXXH-01KQSNK01KW6EMKJPY5WDEMT88.jpg",
-    "stores": {
-      "Setec": {
-        "price": 184999,
-        "regularPrice": 199999,
-        "inStock": false,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92299_SAMSUNG%20QE65S99HATXXH-01KQSNK01KW6EMKJPY5WDEMT88.jpg",
-        "handle": "samsung-qe65s99hatxxh"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "samsung-qe75q7faauxxh",
@@ -13120,7 +13911,7 @@
       "Setec": {
         "price": 49995,
         "regularPrice": 90999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63086_SAMSUNG QE75Q7FAAUXXH-01JXWGMVMD9TQ30HVF0FGESYS1.jpg",
         "handle": "samsung-qe75q7faauxxh"
       }
@@ -13343,9 +14134,9 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63089_SAMSUNG QE77S85FAEXXH-01JXWG9S2107K343AP5QHJDKAX.jpg",
     "stores": {
       "Setec": {
-        "price": 109995,
+        "price": 99995,
         "regularPrice": 198999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63089_SAMSUNG QE77S85FAEXXH-01JXWG9S2107K343AP5QHJDKAX.jpg",
         "handle": "samsung-qe77s85faexxh"
       }
@@ -13383,14 +14174,14 @@
     "image": "/images/tvs/neptun/samsung-qe-77-s90h-atxxh-298167.jpg",
     "stores": {
       "Setec": {
-        "price": 133999,
+        "price": 122999,
         "regularPrice": 192999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92295_SAMSUNG%20QE77S90HATXXH-01KQSND6PBHV41H90G0ZEKFEJP.jpg",
         "handle": "samsung-qe77s90hatxxh"
       },
       "Neptun": {
-        "price": 133999,
+        "price": 122999,
         "regularPrice": 192999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-qe-77-s90h-atxxh-77-4k-165-hz-298167.jpg",
@@ -13429,12 +14220,12 @@
     "specsSource": "icecat+samsung",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92296_SAMSUNG%20QE65S95HFTXXH-01KQSNE3FS65QX3ZBHFHDG7G8T.jpg",
     "stores": {
-      "Setec": {
-        "price": 199999,
+      "Neptun": {
+        "price": 179999,
         "regularPrice": 254999,
         "inStock": true,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92296_SAMSUNG%20QE65S95HFTXXH-01KQSNE3FS65QX3ZBHFHDG7G8T.jpg",
-        "handle": "samsung-qe65s95hftxxh"
+        "image": "/images/tvs/neptun/samsung-qe-77-s95h-ftxxh-100hz-165hz-oled-glare-free-298164.jpg",
+        "url": "https://www.neptun.mk/84121653-SAMSUNG-QE-77-S95H-FTXXH"
       }
     }
   },
@@ -13536,7 +14327,7 @@
       "Setec": {
         "price": 66995,
         "regularPrice": 109999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63710_SAMSUNG QE85Q7FAAUXXH-01K8WSD8EDD07H0W4X9PS4J5QW.jpg",
         "handle": "samsung-qe85q7faauxxh"
       }
@@ -13971,7 +14762,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92377_SAMSUNG%20UE43M70HAUXXH-01KVW8SH6E33CNGWB93WZ1940S.jpg",
     "stores": {
       "Setec": {
-        "price": 27999,
+        "price": 21999,
         "regularPrice": 29999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92377_SAMSUNG%20UE43M70HAUXXH-01KVW8SH6E33CNGWB93WZ1940S.jpg",
@@ -14059,7 +14850,7 @@
     "image": "/images/tvs/neptun/samsung-ue-43-u8072h-uxxh-298370.jpg",
     "stores": {
       "Neptun": {
-        "price": 19999,
+        "price": 18999,
         "regularPrice": 24999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-43-u8072h-uxxh-43-4k-20w-298370.jpg",
@@ -14099,11 +14890,51 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63364_SAMSUNG UE43U8092FUXXH-01K1J969ZTBV3D9ZHF7Z829EXE.jpg",
     "stores": {
       "Setec": {
-        "price": 17999,
+        "price": 16999,
         "regularPrice": 24999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63364_SAMSUNG UE43U8092FUXXH-01K1J969ZTBV3D9ZHF7Z829EXE.jpg",
         "handle": "samsung-ue43u8092fuxxh"
+      }
+    }
+  },
+  {
+    "id": "samsung-ue43u8092huxxh",
+    "brand": "SAMSUNG",
+    "model": "UE43U8092HUXXH",
+    "size": 43,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Crystal Processor 4K",
+    "hdrFormats": [
+      "HDR10",
+      "HDR10+"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG-UE43U8092HUXXH_92464-01M610AZ20P3PXVFNJHXWVMFBA.jpg",
+    "stores": {
+      "Setec": {
+        "price": 18999,
+        "regularPrice": 22999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG-UE43U8092HUXXH_92464-01M610AZ20P3PXVFNJHXWVMFBA.jpg",
+        "handle": "samsung-ue43u8092huxxh"
       }
     }
   },
@@ -14223,7 +15054,7 @@
       "Anhoch": {
         "price": 25480,
         "regularPrice": null,
-        "inStock": true,
+        "inStock": false,
         "image": "/images/tvs/anhoch/tv-samsung-50-ue50cu7172-crystal-4k-smart-led-hdmix3dvbt2dvbcdvbs2-2362.jpg",
         "url": "tv-samsung-50-ue50cu7172-crystal-4k-smart-led-hdmix3dvbt2dvbcdvbs2-2362"
       }
@@ -14342,7 +15173,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92308_SAMSUNG%20UE50M70HAUXXH-01KQY5HKWGZ6HHCRR6SFV2FAF3.jpg",
     "stores": {
       "Setec": {
-        "price": 24999,
+        "price": 22999,
         "regularPrice": 30999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92308_SAMSUNG%20UE50M70HAUXXH-01KQY5HKWGZ6HHCRR6SFV2FAF3.jpg",
@@ -14418,7 +15249,7 @@
     "image": "/images/tvs/neptun/samsung-ue-50-u8072h-uxxh-298182.jpg",
     "stores": {
       "Neptun": {
-        "price": 20499,
+        "price": 20999,
         "regularPrice": 27999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-50-u8072h-uxxh-50-4k-298182.jpg",
@@ -14463,6 +15294,45 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63349_SAMSUNG UE50U8092FUXXH-01K10SXKEE7HCW3T4TEWNGEYMW.jpg",
         "handle": "samsung-ue50u8092fuxxh"
+      }
+    }
+  },
+  {
+    "id": "samsung-ue50u8092huxxh",
+    "brand": "SAMSUNG",
+    "model": "UE50U8092HUXXH",
+    "size": 50,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 50,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "—",
+    "hdrFormats": [
+      "HDR10"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG-UE50U8092HUXXH_92465-01M610CSRXDFNFSQE03J19B5E4.jpg",
+    "stores": {
+      "Setec": {
+        "price": 19999,
+        "regularPrice": 25999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG-UE50U8092HUXXH_92465-01M610CSRXDFNFSQE03J19B5E4.jpg",
+        "handle": "samsung-ue50u8092huxxh"
       }
     }
   },
@@ -14579,14 +15449,14 @@
     "image": "/images/tvs/neptun/samsung-ue-55-m70h-auxxh-65-4k-miniled-297726.jpg",
     "stores": {
       "Setec": {
-        "price": 27999,
+        "price": 25999,
         "regularPrice": 33999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92309_SAMSUNG%20UE55M70HAUXXH-01KQY4Z276VYZPK4BG4Q392TYV.jpg",
         "handle": "samsung-ue55m70hauxxh"
       },
       "Neptun": {
-        "price": 27999,
+        "price": 31999,
         "regularPrice": 33999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-55-m70h-auxxh-65-4k-miniled-297726.jpg",
@@ -14629,7 +15499,7 @@
         "handle": "samsung-ue55m72hauxxh"
       },
       "Neptun": {
-        "price": 33999,
+        "price": 24999,
         "regularPrice": 33999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-55-m72h-auxxh-55-4k-uhd-120hz-301310.jpg",
@@ -14669,14 +15539,14 @@
     "image": "/images/tvs/neptun/samsung-ue-55-m80h-auxxh-55-4k-miniled-144hz-297728.jpg",
     "stores": {
       "Setec": {
-        "price": 28999,
+        "price": 26999,
         "regularPrice": 37999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92310_SAMSUNG%20UE55M80HAUXXH-01KR3CE2RK24VMQ51ZVBN23YGK.jpg",
         "handle": "samsung-ue55m80hauxxh"
       },
       "Neptun": {
-        "price": 28999,
+        "price": 26999,
         "regularPrice": 37999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-55-m80h-auxxh-55-4k-miniled-144hz-297728.jpg",
@@ -14765,6 +15635,45 @@
     }
   },
   {
+    "id": "samsung-ue55u8092huxxh",
+    "brand": "SAMSUNG",
+    "model": "UE55U8092HUXXH",
+    "size": 55,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 50,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "—",
+    "hdrFormats": [
+      "HDR10"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG-UE55U8092HUXXH_92466-01M610C91BJ19YTF8XFPT9WB0V.jpg",
+    "stores": {
+      "Setec": {
+        "price": 22999,
+        "regularPrice": 29999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG-UE55U8092HUXXH_92466-01M610C91BJ19YTF8XFPT9WB0V.jpg",
+        "handle": "samsung-ue55u8092huxxh"
+      }
+    }
+  },
+  {
     "id": "samsung-ue65du7192uxxh",
     "brand": "SAMSUNG",
     "model": "UE65DU7192UXXH",
@@ -14836,14 +15745,14 @@
     "image": "/images/tvs/neptun/samsung-ue-65-m70h-auxxh-298177.jpg",
     "stores": {
       "Setec": {
-        "price": 35999,
+        "price": 32999,
         "regularPrice": 45999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92356_SAMSUNG%20UE65M70HAUXXH-01KT19F642QC7YQ6JSWA723MW4.jpg",
         "handle": "samsung-ue65m70hauxxh"
       },
       "Neptun": {
-        "price": 35999,
+        "price": 41799,
         "regularPrice": 45999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-65-m70h-auxxh-65-4k-uhd-50hz-120hz-298177.jpg",
@@ -14884,13 +15793,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20UE50M72HAUXXH_92450-01M52F1R9NA4GBD8F9N8GRC5BM.png",
         "handle": "samsung-ue65m72hauxxh"
-      },
-      "Neptun": {
-        "price": 45999,
-        "regularPrice": 45999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/samsung-ue-65-m72h-auxxh-65-4k-uhd-120hz-301311.jpg",
-        "url": "https://www.neptun.mk/84123987-SAMSUNG-UE-65-M72H-AUXXH"
       }
     }
   },
@@ -14973,7 +15875,7 @@
     "image": "/images/tvs/neptun/samsung-ue-65-u8072h-uxxh-298180.jpg",
     "stores": {
       "Neptun": {
-        "price": 33999,
+        "price": 31999,
         "regularPrice": 43999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-65-u8072h-uxxh-65-4k-298180.jpg",
@@ -15018,6 +15920,45 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63063_0-01JXCYZ4FPG3FZ7G6MKGHXRJ2C.jpg",
         "handle": "samsung-ue65u8092fuxxh"
+      }
+    }
+  },
+  {
+    "id": "samsung-ue65u8092huxxh",
+    "brand": "SAMSUNG",
+    "model": "UE65U8092HUXXH",
+    "size": 65,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 50,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "—",
+    "hdrFormats": [
+      "HDR10"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG-UE65U8092HUXXH_92467-01M610BQJV08FEHHNP6MS4ZV8Y.jpg",
+    "stores": {
+      "Setec": {
+        "price": 31999,
+        "regularPrice": 39999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG-UE65U8092HUXXH_92467-01M610BQJV08FEHHNP6MS4ZV8Y.jpg",
+        "handle": "samsung-ue65u8092huxxh"
       }
     }
   },
@@ -15100,11 +16041,58 @@
         "handle": "samsung-ue75m70hauxxh"
       },
       "Neptun": {
-        "price": 48999,
+        "price": 59999,
         "regularPrice": 64999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-75-m70h-auxxh-75-4k-miniled-297725.jpg",
         "url": "https://www.neptun.mk/84121248-SAMSUNG-UE-75-M70H-AUXXH"
+      }
+    }
+  },
+  {
+    "id": "samsung-ue-75-m72h-auxxh-ultra-hd-4k",
+    "brand": "SAMSUNG",
+    "model": "UE75M72HAUXXH",
+    "size": 75,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "—",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/samsung-ue-75-m72h-auxxh-ultra-hd-4k-301312.jpg",
+    "stores": {
+      "Setec": {
+        "price": 48999,
+        "regularPrice": 64999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20UE75M72HAUXXH_92463-01M5YEB8ZAZXZD1CT941HYH20R.png",
+        "handle": "samsung-ue75m72hauxxh"
+      },
+      "Neptun": {
+        "price": 59849,
+        "regularPrice": 64999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/samsung-ue-75-m72h-auxxh-ultra-hd-4k-301312.jpg",
+        "url": "https://www.neptun.mk/84123988-SAMSUNG-UE-75-M72H-AUXXH"
       }
     }
   },
@@ -15140,14 +16128,14 @@
     "image": "/images/tvs/neptun/samsung-ue-75-m80h-auxxh-298175.jpg",
     "stores": {
       "Setec": {
-        "price": 56999,
+        "price": 49999,
         "regularPrice": 74999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92312_SAMSUNG%20UE75M80HAUXXH-01KR3CJ63VJDTVFFG6C7ZC765B.jpg",
         "handle": "samsung-ue75m80hauxxh"
       },
       "Neptun": {
-        "price": 56999,
+        "price": 49999,
         "regularPrice": 74999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-75-m80h-auxxh-75-4k-144-hz-298175.jpg",
@@ -15187,10 +16175,10 @@
     "image": "/images/tvs/neptun/samsung-ue-75-u8072h-uxxh-298179.jpg",
     "stores": {
       "Neptun": {
-        "price": 46999,
+        "price": 39999,
         "regularPrice": 58999,
         "inStock": true,
-        "image": "/images/tvs/neptun/samsung-ue-75-u8072h-uxxh-65-4k-298179.jpg",
+        "image": "/images/tvs/neptun/samsung-ue-75-u8072h-uxxh-4k-uhd-298179.jpg",
         "url": "https://www.neptun.mk/84121668-SAMSUNG-UE-75-U8072H-UXXH"
       }
     }
@@ -15236,6 +16224,45 @@
     }
   },
   {
+    "id": "samsung-ue75u8092huxxh",
+    "brand": "SAMSUNG",
+    "model": "UE75U8092HUXXH",
+    "size": 75,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 49,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "—",
+    "hdrFormats": [
+      "HDR10"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20UE75U8092HUXXH_92468-01M612898NXHNVB6XY3BBV42B5.png",
+    "stores": {
+      "Setec": {
+        "price": 44999,
+        "regularPrice": 55999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20UE75U8092HUXXH_92468-01M612898NXHNVB6XY3BBV42B5.png",
+        "handle": "samsung-ue75u8092huxxh"
+      }
+    }
+  },
+  {
     "id": "samsung-ue85m70hauxxh",
     "brand": "SAMSUNG",
     "model": "UE85M70HAUXXH",
@@ -15267,14 +16294,14 @@
     "image": "/images/tvs/neptun/samsung-ue-85-m70h-auxxh-298176.jpg",
     "stores": {
       "Setec": {
-        "price": 73999,
+        "price": 72999,
         "regularPrice": 94999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92338_SAMSUNG%20UE85M70HAUXXH-01KS28DZ1VFQ47436B11KAYP1X.jpg",
         "handle": "samsung-ue85m70hauxxh"
       },
       "Neptun": {
-        "price": 73999,
+        "price": 79999,
         "regularPrice": 94999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-85-m70h-auxxh-85-4k-uhd-50hz-298176.jpg",
@@ -15314,14 +16341,14 @@
     "image": "/images/tvs/neptun/samsung-ue-85-m80h-auxxh-85-4k-mini-led-144hz-297921.jpg",
     "stores": {
       "Setec": {
-        "price": 89999,
+        "price": 79999,
         "regularPrice": 104999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92313_SAMSUNG%20UE85M80HAUXXH-01KR3CKK0KPEYY6G30FM74EJSD.jpg",
         "handle": "samsung-ue85m80hauxxh"
       },
       "Neptun": {
-        "price": 89999,
+        "price": 79999,
         "regularPrice": 104999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-85-m80h-auxxh-85-4k-mini-led-144hz-297921.jpg",
@@ -15362,18 +16389,11 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63084_SAMSUNG UE85U8072FUXÐ¥H-01JXWD49Z9H7F5WQGGCPDJWJW7.jpg",
     "stores": {
       "Setec": {
-        "price": 64995,
+        "price": 59995,
         "regularPrice": 109999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63084_SAMSUNG UE85U8072FUXÐ¥H-01JXWD49Z9H7F5WQGGCPDJWJW7.jpg",
         "handle": "samsung-ue85u8072fuxkhh-1"
-      },
-      "Neptun": {
-        "price": 64995,
-        "regularPrice": 109999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/samsung-ue-85-u8072f-uxxh-85-4k-smart-288060.jpg",
-        "url": "https://www.neptun.mk/84113665-SAMSUNG-UE-85-U8072F-UXXH"
       }
     }
   },
@@ -15409,7 +16429,7 @@
     "image": "/images/tvs/neptun/samsung-ue-85-u8072h-uxxh-85-4k-smart-297803.jpg",
     "stores": {
       "Neptun": {
-        "price": 72999,
+        "price": 68999,
         "regularPrice": 84999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-85-u8072h-uxxh-85-4k-smart-297803.jpg",
@@ -15449,11 +16469,51 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63207_SAMSUNG UE85U8092FUXÐ¥H-01JZ877K1EXM5JGD10ZJMCD3Y8.jpg",
     "stores": {
       "Setec": {
-        "price": 69999,
+        "price": 64995,
         "regularPrice": 109999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/63207_SAMSUNG UE85U8092FUXÐ¥H-01JZ877K1EXM5JGD10ZJMCD3Y8.jpg",
         "handle": "samsung-ue85u8092fuxkhh-1"
+      }
+    }
+  },
+  {
+    "id": "samsung-ue85u8092huxxh",
+    "brand": "SAMSUNG",
+    "model": "UE85U8092HUXXH",
+    "size": 85,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Tizen",
+    "hdr": true,
+    "dolbyVision": false,
+    "hdmi": 3,
+    "usb": 1,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Crystal Processor 4K",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20UE85U8092HUXXH_92497-01M8408CRC9VK5W3WVNX3PCCFN.png",
+    "stores": {
+      "Setec": {
+        "price": 64999,
+        "regularPrice": 79999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20UE85U8092HUXXH_92497-01M8408CRC9VK5W3WVNX3PCCFN.png",
+        "handle": "samsung-ue85u8092huxxh"
       }
     }
   },
@@ -15489,7 +16549,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/59028_SAMSUNG UE98DU9072UXXH-01K773PNYBEFRMRMY1BXGAMMG2.jpg",
     "stores": {
       "Setec": {
-        "price": 124999,
+        "price": 104999,
         "regularPrice": 199999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/59028_SAMSUNG UE98DU9072UXXH-01K773PNYBEFRMRMY1BXGAMMG2.jpg",
@@ -15529,14 +16589,14 @@
     "image": "/images/tvs/neptun/samsung-ue-98-u9072h-uxxh-298178.jpg",
     "stores": {
       "Setec": {
-        "price": 126999,
+        "price": 109999,
         "regularPrice": 149999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SAMSUNG%20UE98U9072HUXXH_92419-01M1BKEH8KPF6M2S9R29Q2DW2Q.jpg",
         "handle": "samsung-ue98u9072huxxh"
       },
       "Neptun": {
-        "price": 126999,
+        "price": 109999,
         "regularPrice": 149999,
         "inStock": true,
         "image": "/images/tvs/neptun/samsung-ue-98-u9072h-uxxh-4k-uhd-100hz-144hz-298178.jpg",
@@ -15579,7 +16639,7 @@
       "Anhoch": {
         "price": 74990,
         "regularPrice": null,
-        "inStock": false,
+        "inStock": true,
         "image": "/images/tvs/anhoch/tv-sony-55-bravia-6-a65-oled-google-0270.jpg",
         "url": "tv-sony-55-bravia-6-a65-oled-google-0270"
       },
@@ -15819,7 +16879,7 @@
     "usb": 2,
     "vrr": true,
     "allm": true,
-    "pictureProcessor": "4K Processor",
+    "pictureProcessor": "Triluminos Pro",
     "hdrFormats": [
       "HDR10",
       "HLG",
@@ -15832,13 +16892,13 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-65-bravia-6-a65-oled-google-0271.jpg",
     "stores": {
       "Anhoch": {
         "price": 88990,
         "regularPrice": null,
-        "inStock": false,
+        "inStock": true,
         "image": "/images/tvs/anhoch/tv-sony-65-bravia-6-a65-oled-google-0271.jpg",
         "url": "tv-sony-65-bravia-6-a65-oled-google-0271"
       },
@@ -15867,8 +16927,11 @@
     "usb": 2,
     "vrr": false,
     "allm": false,
-    "pictureProcessor": "4K HDR Processor X1",
-    "hdrFormats": [],
+    "pictureProcessor": "4K Processor X1",
+    "hdrFormats": [
+      "HDR 10",
+      "HLG"
+    ],
     "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
@@ -15876,7 +16939,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "setec",
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92384_SONY%20K65S25M2PB.CEI-01KWXY57V6XV3W0A7KR6296EBT.jpg",
     "stores": {
       "Setec": {
@@ -15895,7 +16958,7 @@
     "size": 65,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
+    "refreshRate": 50,
     "year": 2025,
     "os": "Google TV",
     "hdr": true,
@@ -15903,7 +16966,7 @@
     "hdmi": 4,
     "usb": 2,
     "vrr": false,
-    "allm": false,
+    "allm": true,
     "pictureProcessor": "4K HDR Processor X1",
     "hdrFormats": [
       "HDR10",
@@ -15917,7 +16980,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch+setec+eprel",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-65-k65s35b-4k-smart-led-tv-7314.jpg",
     "stores": {
       "Anhoch": {
@@ -15950,21 +17013,21 @@
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
-    "vrr": false,
-    "allm": false,
+    "vrr": true,
+    "allm": true,
     "pictureProcessor": "XR processor",
     "hdrFormats": [
       "HDR10",
       "Dolby Vision"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 40,
     "audioChannels": "2.0",
     "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "setec+eprel",
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79323_SONY K65XR55B.CEI-01K6WWJX751MDNKZE3XDAGFGRK.jpg",
     "stores": {
       "Setec": {
@@ -15990,21 +17053,23 @@
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
-    "vrr": false,
-    "allm": false,
-    "pictureProcessor": "Cognitive processor XR",
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "XR Processor",
     "hdrFormats": [
       "HDR10",
       "Dolby Vision"
     ],
     "brightness": "—",
-    "audioPower": 0,
-    "audioChannels": "2.0",
+    "audioPower": 50,
+    "audioChannels": "2.1",
     "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
-    "specialFeatures": [],
-    "specsSource": "setec+eprel",
+    "specialFeatures": [
+      "acoustic-surface"
+    ],
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92221_SONY K65XR8APB.CEI-01KD7ZKYNRY9C08KQTY4WARAB4.jpg",
     "stores": {
       "Setec": {
@@ -16023,17 +17088,20 @@
     "size": 75,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
+    "refreshRate": 50,
+    "year": 2025,
     "os": "Google TV",
     "hdr": true,
     "dolbyVision": false,
     "hdmi": 4,
     "usb": 2,
     "vrr": false,
-    "allm": false,
-    "pictureProcessor": "4K HDR Processor X1",
-    "hdrFormats": [],
+    "allm": true,
+    "pictureProcessor": "4K Processor X1",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
     "brightness": "—",
     "audioPower": 20,
     "audioChannels": "2.0",
@@ -16041,7 +17109,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "setec",
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92385_SONY%20K75S25M2PB.CEI-01KWXXYFVD30ET9RVT5SSF5F9J.jpg",
     "stores": {
       "Setec": {
@@ -16060,7 +17128,7 @@
     "size": 75,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
+    "refreshRate": 50,
     "year": 2025,
     "os": "Google TV",
     "hdr": true,
@@ -16082,7 +17150,7 @@
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch+setec+eprel",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-75-k75s35b-4k-smart-led-tv-7928.jpg",
     "stores": {
       "Anhoch": {
@@ -16102,6 +17170,47 @@
     }
   },
   {
+    "id": "sony-k77a65pb-cei",
+    "brand": "SONY",
+    "model": "K77A65PB.CEI",
+    "size": 77,
+    "technology": "OLED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "Google TV",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
+    "usb": 2,
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "—",
+    "hdrFormats": [
+      "HDR10",
+      "HLG",
+      "Dolby Vision"
+    ],
+    "brightness": "—",
+    "audioPower": 20,
+    "audioChannels": "2.0",
+    "dolbyAtmos": true,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SONY-K77A65PB.CEI_92456-01M5HVZ6KP65QCVXV4Q7YHSFKB.jpg",
+    "stores": {
+      "Setec": {
+        "price": 127999,
+        "regularPrice": 144999,
+        "inStock": true,
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/SONY-K77A65PB.CEI_92456-01M5HVZ6KP65QCVXV4Q7YHSFKB.jpg",
+        "handle": "sony-k77a65pbcei"
+      }
+    }
+  },
+  {
     "id": "sony-k77xr80paep",
     "brand": "SONY",
     "model": "K77XR80PAEP",
@@ -16115,31 +17224,26 @@
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
-    "vrr": false,
-    "allm": false,
-    "pictureProcessor": "XR processor",
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "Cognitive Processor XR",
     "hdrFormats": [
       "HDR10",
-      "Dolby Vision"
+      "Dolby Vision",
+      "HLG"
     ],
     "brightness": "—",
-    "audioPower": 0,
-    "audioChannels": "2.0",
+    "audioPower": 50,
+    "audioChannels": "3.2",
     "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
-    "specialFeatures": [],
-    "specsSource": "setec+eprel",
+    "specialFeatures": [
+      "acoustic-surface"
+    ],
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/78863_0-01JVA7X43WQYP73EC0XP9N3ZWF.webp",
-    "stores": {
-      "Setec": {
-        "price": 149995,
-        "regularPrice": 229999,
-        "inStock": true,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/78863_0-01JVA7X43WQYP73EC0XP9N3ZWF.webp",
-        "handle": "sony-k77xr80paep-1"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "sony-k77xr8ab-cei",
@@ -16149,37 +17253,32 @@
     "technology": "OLED",
     "resolution": "4K",
     "refreshRate": 120,
-    "year": 2025,
+    "year": 2024,
     "os": "Google TV",
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
-    "vrr": false,
-    "allm": false,
-    "pictureProcessor": "Cognitive processor XR",
+    "vrr": true,
+    "allm": true,
+    "pictureProcessor": "XR Processor",
     "hdrFormats": [
       "HDR10",
-      "Dolby Vision"
+      "Dolby Vision",
+      "HLG"
     ],
     "brightness": "—",
-    "audioPower": 0,
-    "audioChannels": "2.0",
+    "audioPower": 50,
+    "audioChannels": "3.2",
     "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
-    "specialFeatures": [],
-    "specsSource": "setec+eprel",
+    "specialFeatures": [
+      "acoustic-surface"
+    ],
+    "specsSource": "рачно",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92222_SONY K77XR8AB.CEI-01KD7ZTX0PYMH9PP65ZD4ZB9ZM.jpg",
-    "stores": {
-      "Setec": {
-        "price": 159990,
-        "regularPrice": 179990,
-        "inStock": false,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92222_SONY K77XR8AB.CEI-01KD7ZTX0PYMH9PP65ZD4ZB9ZM.jpg",
-        "handle": "sony-k77xr8abcei"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "sony-kd-43x75wlpaep",
@@ -16188,29 +17287,29 @@
     "size": 43,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
+    "refreshRate": 50,
+    "year": 2023,
     "os": "Smart TV",
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
     "vrr": false,
-    "allm": false,
-    "pictureProcessor": "—",
+    "allm": true,
+    "pictureProcessor": "4K Processor X1",
     "hdrFormats": [
       "HDR10",
       "HLG",
       "Dolby Vision"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kd43x75wlpaep-43-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-0552.jpg",
     "stores": {
       "Anhoch": {
@@ -16229,25 +17328,28 @@
     "size": 50,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
-    "os": "Smart TV",
-    "hdr": false,
+    "refreshRate": 50,
+    "year": 2021,
+    "os": "Android TV",
+    "hdr": true,
     "dolbyVision": false,
-    "hdmi": 0,
-    "usb": 0,
+    "hdmi": 3,
+    "usb": 2,
     "vrr": false,
     "allm": false,
-    "pictureProcessor": "—",
-    "hdrFormats": [],
+    "pictureProcessor": "4K Processor X1",
+    "hdrFormats": [
+      "HDR 10",
+      "HLG"
+    ],
     "brightness": "—",
-    "audioPower": 10,
+    "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": true,
+    "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kd50x75w-50-4k-ultra-hd-smart-led-android-hdmix4usbx2lanwifidvbct2s2-9837.jpg",
     "stores": {
       "Anhoch": {
@@ -16266,25 +17368,29 @@
     "size": 55,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
-    "os": "Smart TV",
-    "hdr": false,
-    "dolbyVision": false,
-    "hdmi": 3,
+    "refreshRate": 50,
+    "year": 2023,
+    "os": "Google TV",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
     "usb": 2,
     "vrr": false,
-    "allm": false,
-    "pictureProcessor": "—",
-    "hdrFormats": [],
+    "allm": true,
+    "pictureProcessor": "4K Processor X1",
+    "hdrFormats": [
+      "HDR10",
+      "Dolby Vision",
+      "HLG"
+    ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kd55x75wlpaep-55-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9532.jpg",
     "stores": {
       "Anhoch": {
@@ -16303,28 +17409,29 @@
     "size": 55,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
-    "os": "Smart TV",
+    "refreshRate": 50,
+    "year": 2021,
+    "os": "Android TV",
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
     "vrr": false,
-    "allm": false,
-    "pictureProcessor": "—",
+    "allm": true,
+    "pictureProcessor": "4K Processor X1",
     "hdrFormats": [
       "HDR10",
-      "Dolby Vision"
+      "Dolby Vision",
+      "HLG"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kd55x80j-55-4k-ultra-hd-smart-led-androidhdmix4usbx3lanwifidvbct2s2-1895.jpg",
     "stores": {
       "Anhoch": {
@@ -16343,15 +17450,15 @@
     "size": 65,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
+    "refreshRate": 50,
+    "year": 2022,
     "os": "Google TV",
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 4,
-    "usb": 0,
+    "usb": 2,
     "vrr": false,
-    "allm": false,
+    "allm": true,
     "pictureProcessor": "4K HDR Processor X1™",
     "hdrFormats": [
       "HDR10",
@@ -16359,13 +17466,13 @@
       "Dolby Vision"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kd65x80kaep-65-4k-ultra-hd-led-smart-google-hdmix4usbx2lanwifidvbct2s2-7124.jpg",
     "stores": {
       "Anhoch": {
@@ -16384,28 +17491,29 @@
     "size": 65,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 120,
-    "year": 2026,
+    "refreshRate": 50,
+    "year": 2023,
     "os": "Google TV",
     "hdr": true,
     "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
     "vrr": false,
-    "allm": false,
-    "pictureProcessor": "—",
+    "allm": true,
+    "pictureProcessor": "4K Processor X1",
     "hdrFormats": [
       "HDR10",
-      "Dolby Vision"
+      "Dolby Vision",
+      "HLG"
     ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
     "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kd65x80laep-65-4k-ultra-hd-google-tvhdrled-2567.jpg",
     "stores": {
       "Anhoch": {
@@ -16424,25 +17532,29 @@
     "size": 75,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
-    "os": "Smart TV",
+    "refreshRate": 50,
+    "year": 2023,
+    "os": "Google TV",
     "hdr": true,
-    "dolbyVision": false,
+    "dolbyVision": true,
     "hdmi": 4,
     "usb": 2,
     "vrr": false,
-    "allm": false,
-    "pictureProcessor": "—",
-    "hdrFormats": [],
+    "allm": true,
+    "pictureProcessor": "4K Processor X1",
+    "hdrFormats": [
+      "HDR10",
+      "Dolby Vision",
+      "HLG"
+    ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kd75x75wlpaep-75-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9534.jpg",
     "stores": {
       "Anhoch": {
@@ -16461,25 +17573,29 @@
     "size": 65,
     "technology": "LED",
     "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
+    "refreshRate": 50,
+    "year": 2023,
     "os": "Smart TV",
-    "hdr": false,
-    "dolbyVision": false,
-    "hdmi": 3,
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 4,
     "usb": 2,
     "vrr": false,
-    "allm": false,
-    "pictureProcessor": "—",
-    "hdrFormats": [],
+    "allm": true,
+    "pictureProcessor": "4K Processor X1",
+    "hdrFormats": [
+      "HDR10",
+      "Dolby Vision",
+      "HLG"
+    ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 20,
     "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "dolbyAtmos": true,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kd65x75wlpaep-65-4k-ultra-hd-google-tvhdmix4usbx2lanwifidvbct2s2-9533.jpg",
     "stores": {
       "Anhoch": {
@@ -16504,26 +17620,29 @@
     "model": "KDL-32WE615",
     "size": 32,
     "technology": "LED",
-    "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
-    "os": "Smart TV",
-    "hdr": false,
+    "resolution": "HD",
+    "refreshRate": 50,
+    "year": 2017,
+    "os": "Linux",
+    "hdr": true,
     "dolbyVision": false,
     "hdmi": 2,
     "usb": 2,
     "vrr": false,
     "allm": false,
-    "pictureProcessor": "—",
-    "hdrFormats": [],
+    "pictureProcessor": "X-Reality PRO",
+    "hdrFormats": [
+      "HDR 10",
+      "HLG"
+    ],
     "brightness": "—",
-    "audioPower": 0,
+    "audioPower": 10,
     "audioChannels": "2.0",
     "dolbyAtmos": false,
     "freeSync": false,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "anhoch",
+    "specsSource": "рачно",
     "image": "/images/tvs/anhoch/tv-sony-kdl32we615-32-hd-led-hdrhdmix2usbx2landvbt-6492.jpg",
     "stores": {
       "Anhoch": {
@@ -16650,13 +17769,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/59659_0-01JVA79HTD9TBS6MJR3V0G8XBB.webp",
         "handle": "st-32dh4300"
-      },
-      "DDStore": {
-        "price": 5999,
-        "regularPrice": null,
-        "inStock": true,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1027431_74_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/st-32dh4300-32-82cm-hd-ready-led-tv.html"
       }
     }
   },
@@ -16879,13 +17991,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/59965_0-01JVYCT38DAF4XKH5PA1ARKHM2.webp",
         "handle": "st-50dx7800"
-      },
-      "DDStore": {
-        "price": 14499,
-        "regularPrice": null,
-        "inStock": true,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1027433_39_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/st-50dx7800-50-127cm-android-smart-ultrahd-led-tv.html"
       }
     }
   },
@@ -17034,13 +18139,6 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/61071_0-01JVA7BRT7BMJEAEPP4BPAG6MY.webp",
         "handle": "st-75dx7900-1"
-      },
-      "DDStore": {
-        "price": 10,
-        "regularPrice": null,
-        "inStock": null,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1027429_73_w.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/st-75dx7900-75-189cm-android-smart-ultrahd-led-tv.html"
       }
     }
   },
@@ -17190,7 +18288,7 @@
       "Setec": {
         "price": 12999,
         "regularPrice": 15999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79437_TCL 40S51K-01K0BT6DEBDREB9HMVV1F1Z03E.jpg",
         "handle": "tcl-40s51k"
       }
@@ -17351,7 +18449,7 @@
       "Setec": {
         "price": 12499,
         "regularPrice": 16999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92254_TCL 43S51K-01KFNM48RW8ZYJ1QT6DCRD0TED.jpg",
         "handle": "tcl-43s51k"
       }
@@ -17387,7 +18485,15 @@
     "specialFeatures": [],
     "specsSource": "icecat",
     "image": "/images/tvs/neptun/tcl-43-s59k-43-fhd-qled-290623.jpg",
-    "stores": {}
+    "stores": {
+      "Neptun": {
+        "price": 12499,
+        "regularPrice": 16999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tcl-43-s59k-43-fhd-qled-290623.jpg",
+        "url": "https://www.neptun.mk/84115808-TCL-43-S59K"
+      }
+    }
   },
   {
     "id": "tcl-43s5k",
@@ -17460,8 +18566,8 @@
         "handle": "tcl-43s5l"
       },
       "Neptun": {
-        "price": 15999,
-        "regularPrice": 16999,
+        "price": 17999,
+        "regularPrice": 19999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-43-s5l-43-299142.jpg",
         "url": "https://www.neptun.mk/84122360-TCL-43-S5L"
@@ -17573,7 +18679,7 @@
       "Setec": {
         "price": 20999,
         "regularPrice": 22999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2050S5L_92435-01M4FVW7D3C9WJ0GXVXG9BSQMQ.png",
         "handle": "tcl-50s5l"
       }
@@ -17741,15 +18847,15 @@
       "Setec": {
         "price": 34999,
         "regularPrice": 36999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2055C69K%20PRO_92437-01M4G9BKZR1V7MSFKBGNKYZCHW.png",
         "handle": "tcl-55c69k-pro"
       },
       "Neptun": {
-        "price": 29999,
+        "price": 31999,
         "regularPrice": 34999,
         "inStock": true,
-        "image": "/images/tvs/neptun/tcl-55-c69k-55-4k-mini-led-144hz-293195.jpg",
+        "image": "/images/tvs/neptun/qd-mini-led-tcl-55-c69k-144hz-293195.jpg",
         "url": "https://www.neptun.mk/84117997-TCL-55-C69K-144Hz"
       }
     }
@@ -17786,15 +18892,7 @@
     "specialFeatures": [],
     "specsSource": "icecat",
     "image": "/images/tvs/neptun/tcl-55-c6k-55-qd-miniled-4k-144hz-295781.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 25995,
-        "regularPrice": 34999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/tcl-55-c6k-55-qd-miniled-4k-144hz-295781.jpg",
-        "url": "https://www.neptun.mk/84119775-TCL-55-C6K-144Hz"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "tcl-55c71k",
@@ -17868,7 +18966,7 @@
       "Setec": {
         "price": 50999,
         "regularPrice": 54999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2055C79L_92438-01M4G9G1A7AQ383AZFHB5TRFJN.png",
         "handle": "tcl-55c79l"
       }
@@ -17979,7 +19077,7 @@
     "image": "/images/tvs/neptun/tcl-55-p69k-55-4k-dled-290624.jpg",
     "stores": {
       "Neptun": {
-        "price": 21999,
+        "price": 19999,
         "regularPrice": 28999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-55-p69k-55-4k-dled-290624.jpg",
@@ -18017,7 +19115,7 @@
       "Setec": {
         "price": 25999,
         "regularPrice": 28999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2055P6L_92436-01M4G9N8F33GD0BE2YYJCQPDWQ.png",
         "handle": "tcl-55p6l"
       }
@@ -18099,7 +19197,7 @@
     "image": "/images/tvs/neptun/tcl-55-p79k-55-4k-qled-smart-290625.jpg",
     "stores": {
       "Neptun": {
-        "price": 23999,
+        "price": 19995,
         "regularPrice": 30999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-55-p79k-55-4k-qled-smart-290625.jpg",
@@ -18139,7 +19237,7 @@
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79279_TCL 55P81K-01JY6NADY0DBHK14CMNGPPYKPY.jpg",
     "stores": {
       "Setec": {
-        "price": 28999,
+        "price": 26999,
         "regularPrice": 31999,
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79279_TCL 55P81K-01JY6NADY0DBHK14CMNGPPYKPY.jpg",
@@ -18181,7 +19279,7 @@
     "image": "/images/tvs/neptun/tcl-55-p89k-55-4k-qled-144hz-290627.jpg",
     "stores": {
       "Neptun": {
-        "price": 28999,
+        "price": 25999,
         "regularPrice": 34999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-55-p89k-55-4k-qled-144hz-290627.jpg",
@@ -18219,7 +19317,7 @@
       "Setec": {
         "price": 32999,
         "regularPrice": 36999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2055P89L_92439-01M4G9SA1C0NNZ8M06M8E3E6T9.png",
         "handle": "tcl-55p89l"
       }
@@ -18262,12 +19360,12 @@
         "price": 22999,
         "regularPrice": 25999,
         "inStock": true,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92362_TCL%2055T69C-01KWEMBQDCJ79P65PS9P1JHFHF.jpg",
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92362-01M86ZDS72NSCHFKP0JWP9JQE2.jpg",
         "handle": "tcl-55t69c"
       },
       "Neptun": {
-        "price": 23999,
-        "regularPrice": 25999,
+        "price": 25999,
+        "regularPrice": 29999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-55-t69c-55-299140.jpg",
         "url": "https://www.neptun.mk/84122358-TCL-55-T69C"
@@ -18309,46 +19407,49 @@
       "Setec": {
         "price": 17995,
         "regularPrice": 24999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79267_TCL 55V6C-01JY6QETPZ72SXD9N0VZR784G3.jpg",
         "handle": "tcl-55v6c"
       }
     }
   },
   {
-    "id": "tcl-65-c7l-144hz-b-o",
+    "id": "tcl-65-c6k-pro",
     "brand": "TCL",
-    "model": "65 C7L 144Hz B&O",
+    "model": "65 C6K Pro",
     "size": 65,
-    "technology": "QLED",
+    "technology": "Mini LED",
     "resolution": "4K",
-    "refreshRate": 144,
+    "refreshRate": 120,
     "year": 2026,
     "os": "Google TV",
     "hdr": true,
     "dolbyVision": true,
-    "hdmi": 0,
-    "usb": 0,
+    "hdmi": 4,
+    "usb": 1,
     "vrr": true,
     "allm": false,
-    "pictureProcessor": "TSR AiPQ Processor",
-    "hdrFormats": [],
-    "brightness": "3000 nits",
-    "audioPower": 0,
-    "audioChannels": "2.0",
-    "dolbyAtmos": false,
+    "pictureProcessor": "AiPQ Processor",
+    "hdrFormats": [
+      "HDR10",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 40,
+    "audioChannels": "2.1",
+    "dolbyAtmos": true,
     "freeSync": true,
     "gSync": false,
     "specialFeatures": [],
-    "specsSource": "eprel+tcl",
-    "image": "/images/tvs/neptun/tcl-65-c7l-144hz-b-o-299141.jpg",
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/tcl-65-c6k-pro-4k-uhd-301166.jpg",
     "stores": {
       "Neptun": {
-        "price": 56999,
-        "regularPrice": 62999,
+        "price": 39999,
+        "regularPrice": 46999,
         "inStock": true,
-        "image": "/images/tvs/neptun/tcl-65-c7l-144hz-b-o-65-4k-uhd-144hz-299141.jpg",
-        "url": "https://www.neptun.mk/84122359-TCL-65-C7L-144Hz-B-O"
+        "image": "/images/tvs/neptun/tcl-65-c6k-pro-4k-uhd-301166.jpg",
+        "url": "https://www.neptun.mk/84123847-TCL-65-C6K-Pro"
       }
     }
   },
@@ -18384,15 +19485,7 @@
     "specialFeatures": [],
     "specsSource": "icecat",
     "image": "/images/tvs/neptun/tcl-nxtframe-65-a300-pro-285653.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 49995,
-        "regularPrice": 79999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/tcl-nxtframe-65-a300-pro-285653.jpg",
-        "url": "https://www.neptun.mk/84111749-TCL-NXTFRAME-65-A300-PRO"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "tcl-65c61k",
@@ -18431,7 +19524,7 @@
         "price": 39999,
         "regularPrice": 52999,
         "inStock": true,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79276_TCL 65C61K-01JY65E2MRV6QK616WYS277WT4.jpg",
+        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79276-01M86ZBX14CX277ZDRXQGE31YA.jpg",
         "handle": "tcl-65c61k"
       }
     }
@@ -18512,10 +19605,10 @@
     "image": "/images/tvs/neptun/tcl-65-c79k-65-4k-qd-mini-led-144hz-audio-by-b-o-297931.jpg",
     "stores": {
       "Neptun": {
-        "price": 56999,
+        "price": 49995,
         "regularPrice": 62999,
         "inStock": true,
-        "image": "/images/tvs/neptun/tcl-65-c79k-65-4k-qd-mini-led-144hz-audio-by-b-o-297931.jpg",
+        "image": "/images/tvs/neptun/qd-mini-led-tcl-65-c79k-144hz-b-o-297931.jpg",
         "url": "https://www.neptun.mk/84121441-TCL-65-C79K-144Hz-B-O"
       }
     }
@@ -18592,7 +19685,7 @@
       "Setec": {
         "price": 82999,
         "regularPrice": 89999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2065C89L_92440-01M4G9Y9DE1EB43YX1BXJGENJR.png",
         "handle": "tcl-65c89l"
       }
@@ -18711,15 +19804,7 @@
     "specialFeatures": [],
     "specsSource": "icecat+eprel",
     "image": "/images/tvs/neptun/tcl-65-p79k-65-4k-qled-smart-290626.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 33999,
-        "regularPrice": 40999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/tcl-65-p79k-65-4k-qled-smart-290626.jpg",
-        "url": "https://www.neptun.mk/84115811-TCL-65-P79K"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "tcl-65p79l",
@@ -18755,7 +19840,7 @@
     "image": "/images/tvs/neptun/tcl-65-p79l-65-4k-qled-smart-297933.jpg",
     "stores": {
       "Neptun": {
-        "price": 33999,
+        "price": 28995,
         "regularPrice": 40999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-65-p79l-65-4k-qled-smart-297933.jpg",
@@ -18909,7 +19994,7 @@
       "Setec": {
         "price": 72999,
         "regularPrice": 79999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2065RM7L_92443-01M4GA2E65HN5B1VDEZ9B1QHCE.png",
         "handle": "tcl-65rm7l"
       }
@@ -18957,7 +20042,7 @@
       },
       "Neptun": {
         "price": 30999,
-        "regularPrice": 35999,
+        "regularPrice": 38999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-65-t69c-65-299143.jpg",
         "url": "https://www.neptun.mk/84122361-TCL-65-T69C"
@@ -19072,7 +20157,15 @@
     "specialFeatures": [],
     "specsSource": "icecat",
     "image": "/images/tvs/neptun/tcl-75-c6k-75-qd-miniled-4k-144hz-295779.jpg",
-    "stores": {}
+    "stores": {
+      "Neptun": {
+        "price": 56999,
+        "regularPrice": 63999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tcl-75-c6k-pro-4k-uhd-301167.jpg",
+        "url": "https://www.neptun.mk/84123848-TCL-75-C6K-Pro"
+      }
+    }
   },
   {
     "id": "tcl-75c71k",
@@ -19110,7 +20203,7 @@
       "Setec": {
         "price": 69999,
         "regularPrice": 79999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79443_TCL 75C71K-01K0BTM1V0SAAWSV0XT1FQWFBP.jpg",
         "handle": "tcl-75c71k"
       }
@@ -19148,15 +20241,7 @@
     "specialFeatures": [],
     "specsSource": "icecat",
     "image": "/images/tvs/neptun/tcl-75-c79k-75-4k-qd-mini-led-144hz-audio-by-b-o-297932.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 69999,
-        "regularPrice": 82999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/tcl-75-c79k-75-4k-qd-mini-led-144hz-audio-by-b-o-297932.jpg",
-        "url": "https://www.neptun.mk/84121442-TCL-75-C79K-144Hz-B-O"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "tcl-75c79l",
@@ -19230,7 +20315,7 @@
       "Setec": {
         "price": 103999,
         "regularPrice": 109999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2075C89L_92441-01M4GA64D1QQ9Q21FTBG3ZESZV.png",
         "handle": "tcl-75c89l"
       }
@@ -19351,15 +20436,7 @@
     "specialFeatures": [],
     "specsSource": "icecat+eprel",
     "image": "/images/tvs/neptun/tcl-75-p79k-75-4k-qled-smart-293190.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 45999,
-        "regularPrice": 52999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/tcl-75-p79k-75-4k-qled-smart-293190.jpg",
-        "url": "https://www.neptun.mk/84117992-TCL-75-P79K"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "tcl-75p79l",
@@ -19479,7 +20556,7 @@
     "image": "/images/tvs/neptun/tcl-75-p89l-144hz-299146.jpg",
     "stores": {
       "Neptun": {
-        "price": 52999,
+        "price": 48995,
         "regularPrice": 56999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-75-p89l-144hz-75-299146.jpg",
@@ -19517,7 +20594,7 @@
       "Setec": {
         "price": 89999,
         "regularPrice": 96999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2075RM7L_92444-01M4GAVF48G02JTRFR0XPTWM3J.png",
         "handle": "tcl-75rm7l"
       }
@@ -19555,6 +20632,47 @@
     "specsSource": "icecat",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79414_TCL 75V6C-01K0BRJ675RGNHXJ6S01WD5QYD.jpg",
     "stores": {}
+  },
+  {
+    "id": "tcl-85-p8l-144hz",
+    "brand": "TCL",
+    "model": "85 P8L 144Hz",
+    "size": 85,
+    "technology": "Mini LED",
+    "resolution": "4K",
+    "refreshRate": 120,
+    "year": 2026,
+    "os": "Google TV",
+    "hdr": true,
+    "dolbyVision": true,
+    "hdmi": 0,
+    "usb": 1,
+    "vrr": true,
+    "allm": false,
+    "pictureProcessor": "AiPQ Processor",
+    "hdrFormats": [
+      "HDR10",
+      "HDR10+",
+      "HLG"
+    ],
+    "brightness": "—",
+    "audioPower": 40,
+    "audioChannels": "2.1",
+    "dolbyAtmos": true,
+    "freeSync": true,
+    "gSync": false,
+    "specialFeatures": [],
+    "specsSource": "рачно",
+    "image": "/images/tvs/neptun/tcl-85-p8l-144hz-4k-uhd-301134.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 69999,
+        "regularPrice": 77999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tcl-85-p8l-144hz-4k-uhd-301134.jpg",
+        "url": "https://www.neptun.mk/84123834-TCL-85-P8L-144Hz"
+      }
+    }
   },
   {
     "id": "tcl-85c69b",
@@ -19755,51 +20873,7 @@
     "specialFeatures": [],
     "specsSource": "neptun",
     "image": "/images/tvs/neptun/tcl-85-c803-285649.jpg",
-    "stores": {
-      "Neptun": {
-        "price": 79995,
-        "regularPrice": 115999,
-        "inStock": true,
-        "image": "/images/tvs/neptun/tcl-85-c803-285649.jpg",
-        "url": "https://www.neptun.mk/84111745-TCL-85-C803"
-      }
-    }
-  },
-  {
-    "id": "tcl-tcl-85c89l",
-    "brand": "TCL",
-    "model": "85C89L",
-    "size": 85,
-    "technology": "LED",
-    "resolution": "4K",
-    "refreshRate": 60,
-    "year": 2026,
-    "os": "Smart TV",
-    "hdr": false,
-    "dolbyVision": false,
-    "hdmi": 0,
-    "usb": 0,
-    "vrr": false,
-    "allm": false,
-    "pictureProcessor": "—",
-    "hdrFormats": [],
-    "brightness": "—",
-    "audioPower": 0,
-    "audioChannels": "2.0",
-    "dolbyAtmos": false,
-    "freeSync": false,
-    "gSync": false,
-    "specialFeatures": [],
-    "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2085C89L_92442-01M4GB1HSTTGV3JQ8NCV98EXR7.png",
-    "stores": {
-      "Setec": {
-        "price": 129999,
-        "regularPrice": 139999,
-        "inStock": false,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2085C89L_92442-01M4GB1HSTTGV3JQ8NCV98EXR7.png",
-        "handle": "tcl-85c89l"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "tcl-85p71k",
@@ -19919,7 +20993,7 @@
     "image": "/images/tvs/neptun/tcl-85-p79k-85-4k-qled-smart-297934.jpg",
     "stores": {
       "Neptun": {
-        "price": 67999,
+        "price": 59995,
         "regularPrice": 72999,
         "inStock": true,
         "image": "/images/tvs/neptun/tcl-85-p79k-85-4k-qled-smart-297934.jpg",
@@ -19997,9 +21071,45 @@
       "Setec": {
         "price": 114999,
         "regularPrice": 119999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/TCL%2085RM7L_92445-01M4GB6ZW4FEK3W8X3MXTNRBYB.png",
         "handle": "tcl-85rm7l"
+      }
+    }
+  },
+  {
+    "id": "tcl-98-c7l",
+    "brand": "TCL",
+    "model": "98 C7L",
+    "size": 98,
+    "technology": "LED",
+    "resolution": "4K",
+    "refreshRate": 60,
+    "year": 2026,
+    "os": "Smart TV",
+    "hdr": false,
+    "dolbyVision": false,
+    "hdmi": 0,
+    "usb": 0,
+    "vrr": false,
+    "allm": false,
+    "pictureProcessor": "—",
+    "hdrFormats": [],
+    "brightness": "—",
+    "audioPower": 0,
+    "audioChannels": "2.0",
+    "dolbyAtmos": false,
+    "freeSync": false,
+    "gSync": false,
+    "specialFeatures": [],
+    "image": "/images/tvs/neptun/tcl-98-c7l-4k-uhd-301168.jpg",
+    "stores": {
+      "Neptun": {
+        "price": 149999,
+        "regularPrice": 151999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tcl-98-c7l-4k-uhd-301168.jpg",
+        "url": "https://www.neptun.mk/84123849-TCL-98-C7L"
       }
     }
   },
@@ -20084,6 +21194,13 @@
         "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79278_TCL 98C6K-01KCGKRYGPJPE7E0XPW8BF615K.jpg",
         "handle": "tcl-98c6k"
+      },
+      "Neptun": {
+        "price": 114999,
+        "regularPrice": 129999,
+        "inStock": true,
+        "image": "/images/tvs/neptun/tcl-98-c6k-4k-uhd-301255.jpg",
+        "url": "https://www.neptun.mk/84123931-TCL-98-C6K"
       }
     }
   },
@@ -20119,15 +21236,7 @@
     "specialFeatures": [],
     "specsSource": "setec+eprel",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79445_TCL%2098C71K-01KMMPZ3CDGZ9K15KV9MQFV24C.jpg",
-    "stores": {
-      "Setec": {
-        "price": 139999,
-        "regularPrice": 189999,
-        "inStock": false,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/79445_TCL%2098C71K-01KMMPZ3CDGZ9K15KV9MQFV24C.jpg",
-        "handle": "tcl-98c71k-1"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "tcl-98c79l",
@@ -20161,15 +21270,7 @@
     "specialFeatures": [],
     "specsSource": "icecat",
     "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92367_TCL%2098C79L-01KWXZSKDMBNRY21CYKGAAJCWB.jpg",
-    "stores": {
-      "Setec": {
-        "price": 139999,
-        "regularPrice": 149999,
-        "inStock": false,
-        "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/92367_TCL%2098C79L-01KWXZSKDMBNRY21CYKGAAJCWB.jpg",
-        "handle": "tcl-98c79l"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "tcl-98p81k",
@@ -20280,7 +21381,7 @@
       "Setec": {
         "price": 12995,
         "regularPrice": 22999,
-        "inStock": false,
+        "inStock": true,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/76248_0-01JVYD510P9AKRETWXPWA9TAW3.webp",
         "handle": "telefunken-43ua9005"
       }
@@ -20320,7 +21421,7 @@
       "Setec": {
         "price": 17995,
         "regularPrice": 34999,
-        "inStock": true,
+        "inStock": false,
         "image": "https://setec-pos-web.fra1.cdn.digitaloceanspaces.com/57805_0-01JVYCPCM1RN1P0AKDCTBKK18K.webp",
         "handle": "telefunken-55quak9140bx"
       }
@@ -20971,15 +22072,7 @@
     "gSync": false,
     "specialFeatures": [],
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1043751_6a821b74e787b.jpg?___store=mk",
-    "stores": {
-      "DDStore": {
-        "price": 22001,
-        "regularPrice": 24526,
-        "inStock": true,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/c/b/cb6957bec0736acc099c425d.jpg?___store=mk",
-        "url": "https://ddstore.mk/mk/tv-xiaomi-55-a-55-2026-ela5918gl-led-4k-uhd-google-tv-7000664.html"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "xiaomi-ela5950gl",
@@ -21144,15 +22237,7 @@
     "specialFeatures": [],
     "specsSource": "ddstore",
     "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/1/0/1041623_59_w.png?___store=mk",
-    "stores": {
-      "DDStore": {
-        "price": 47153,
-        "regularPrice": 49370,
-        "inStock": true,
-        "image": "https://ddstore.mk/media/catalog/product/cache/9bb9d677791f8666003e194c8a94aeff/4/8/484afc50d1f66cf841d4aefd_1.png?___store=mk",
-        "url": "https://ddstore.mk/mk/tv-xiaomi-75-s-mini-led-75-2026-ela6488gl-mini-led-4k-uhd-google-tv-7000665.html"
-      }
-    }
+    "stores": {}
   },
   {
     "id": "xiaomi-s-mini-led-55",
@@ -21230,7 +22315,7 @@
       "Anhoch": {
         "price": 39980,
         "regularPrice": null,
-        "inStock": true,
+        "inStock": false,
         "image": "/images/tvs/anhoch/tv-xiaomi-s-mini-led-65-4k-qled-google-9204.jpg",
         "url": "tv-xiaomi-s-mini-led-65-4k-qled-google-9204"
       }

@@ -5,5 +5,19 @@
     "model": "SAMSUNG QE55LS03HAUXXH",
     "rejectedAt": 1792608086492,
     "rejectedBy": "kiko (direct, no admin session)"
+  },
+  {
+    "id": "xiaomi-55-bluetooth-hdmi",
+    "brand": "XIAOMI",
+    "model": "ТВ 55\" + Bluetooth звучник + HDMI кабел",
+    "rejectedAt": 1794779121292,
+    "rejectedBy": "DisplayKiko"
+  },
+  {
+    "id": "xiaomi-65-hdmi-10-m",
+    "brand": "XIAOMI",
+    "model": "ТВ 65\" + звучник за на маса + HDMI кабел 10 m",
+    "rejectedAt": 1794779123902,
+    "rejectedBy": "DisplayKiko"
   }
 ]
