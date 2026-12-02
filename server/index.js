@@ -92,6 +92,23 @@ const SORTS = {
   "size-large": "size DESC, brand ASC",
 };
 
+/*
+  Телевизорите што никој од трговците не ги нуди одат на крајот на списокот,
+  пред кој и да е избран распоред.
+
+  Такви има (63 на 2026-12-02): останале од основниот список од октомври, а
+  трговците веќе не ги листаат. Корисно е да се видат — спецификациите им се
+  цели и служат за споредба — но прво треба да се види што може да се купи.
+
+  Се подредува во SQL, пред LIMIT/OFFSET, за да не се расипе прелистувањето:
+  инаку страна 1 би можела да биде полна со недостапни.
+
+  `stores` е JSON текст во базата; празно е „{}" (види tvRows.js), а старите
+  редови знаат да бидат NULL или празна низа.
+*/
+const AVAILABLE_FIRST =
+  "CASE WHEN stores IS NULL OR stores IN ('', '{}') THEN 1 ELSE 0 END ASC";
+
 const app = Fastify({
   logger: { level: process.env.LOG_LEVEL || "warn" },
 
@@ -262,7 +279,7 @@ app.get(
 
   const rows = db
     .prepare(
-      `SELECT ${LIST_FIELDS.join(", ")} FROM tvs ${clause} ORDER BY ${order} LIMIT ? OFFSET ?`
+      `SELECT ${LIST_FIELDS.join(", ")} FROM tvs ${clause} ORDER BY ${AVAILABLE_FIRST}, ${order} LIMIT ? OFFSET ?`
     )
     .all(...params, limit, offset);
 
