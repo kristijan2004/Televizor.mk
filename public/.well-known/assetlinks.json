@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "mk.display.app",
+      "sha256_cert_fingerprints": [
+        "81:A3:DD:AA:01:A4:BE:A3:1B:5E:C7:E1:3D:4A:35:9F:7D:EA:A2:91:BE:4B:3B:34:A9:0C:16:4F:49:E4:90:F9"
+      ]
+    }
+  }
+]

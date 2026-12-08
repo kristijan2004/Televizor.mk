@@ -465,6 +465,7 @@ app.get("/sitemap.xml", async (request, reply) => {
     { loc: `${SITE}/novosti`, lastmod: null, priority: "0.8", freq: "weekly" },
     { loc: `${SITE}/edu`, lastmod: null, priority: "0.5", freq: "monthly" },
     { loc: `${SITE}/uslovi`, lastmod: null, priority: "0.3", freq: "yearly" },
+    { loc: `${SITE}/privatnost`, lastmod: null, priority: "0.3", freq: "yearly" },
   ];
 
   // Нема updated_at/created_at колона на tvs, па нема вистински lastmod за
@@ -548,6 +549,11 @@ const STATIC_META = {
     title: "Услови за користење | Display.mk",
     description:
       "Услови за користење на Display.mk — точност на податоците и правила за автоматско преземање.",
+  },
+  "/privatnost": {
+    title: "Политика за приватност | Display.mk",
+    description:
+      "Кои податоци ги обработуваат сајтот и апликацијата Display.mk — без сметки, без реклами и без следење.",
   },
   /*
     Овие мора да стојат тука иако не се интересни за пребарување: сè што не е

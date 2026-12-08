@@ -86,6 +86,7 @@ const Footer = () => (
         <FooterLink to="/novosti">Новости</FooterLink>
         <FooterLink to="/odberi-tv">Одбери ТВ</FooterLink>
         <FooterLink to="/uslovi">Услови за користење</FooterLink>
+        <FooterLink to="/privatnost">Приватност</FooterLink>
 
         <SocialLink
           href="https://www.facebook.com/displaymkd"

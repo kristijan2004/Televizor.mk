@@ -9,6 +9,7 @@ import NewsArticle from "./components/NewsArticle";
 import Edu from "./components/Edu";
 import OdberiTv from "./components/OdberiTv";
 import Uslovi from "./components/Uslovi";
+import Privatnost from "./components/Privatnost";
 import Admin from "./components/Admin";
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
         <Route path="edu/:slug" element={<NewsArticle section="edu" />} />
         <Route path="odberi-tv" element={<OdberiTv />} />
         <Route path="uslovi" element={<Uslovi />} />
+        <Route path="privatnost" element={<Privatnost />} />
         <Route path="admin" element={<Admin />} />
       </Routes>
     </ContextProvider>
