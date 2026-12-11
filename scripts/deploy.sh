@@ -31,10 +31,22 @@ echo "→ Качувам на $SERVER:$REMOTE_DIR"
 # слики ги симнува ноќното скрапирање ДИРЕКТНО на серверот (scrapeNeptun.js)
 # и НИКОГАШ не стигнуваат до овој локален repo — без ова исклучување, секој
 # рачен deploy ги бришеше сите слики додадени од последното симнување.
-rsync -az --delete --info=stats1 \
-  --exclude=images/tvs/neptun/ \
-  -e "ssh -o BatchMode=yes -o ConnectTimeout=15" \
-  build/ "$SERVER:$REMOTE_DIR/"
+SSH_OPTS=(-o BatchMode=yes -o ConnectTimeout=15)
+RSYNC_OPTS=(--delete --info=stats1 --exclude=images/tvs/neptun/)
+
+if command -v rsync >/dev/null 2>&1; then
+  rsync -az "${RSYNC_OPTS[@]}" -e "ssh ${SSH_OPTS[*]}" build/ "$SERVER:$REMOTE_DIR/"
+else
+  # rsync го нема во Git Bash на Windows. Затоа билдот се праќа како tar во
+  # привремена папка на серверот, а rsync (кој постои на серверот) ја прави
+  # истата синхронизација таму — со истото --delete и истиот исклучок.
+  echo "  (rsync нема локално — праќам преку tar + ssh)"
+  STAGE="/tmp/displaymk-build-$$"
+  tar -C build -czf - . | ssh "${SSH_OPTS[@]}" "$SERVER" \
+    "rm -rf $STAGE && mkdir -p $STAGE && tar -xzf - -C $STAGE \
+     && rsync -a ${RSYNC_OPTS[*]} $STAGE/ $REMOTE_DIR/; \
+     rc=\$?; rm -rf $STAGE; exit \$rc"
+fi
 
 echo
 echo "→ Проверувам..."
