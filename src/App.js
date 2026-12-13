@@ -1,4 +1,4 @@
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes, useLocation } from "react-router-dom";
 import Home from "../src/components/Home";
 import AddTv from "./components/addTv";
 import Compare from "./components/Compare";
@@ -11,10 +11,18 @@ import OdberiTv from "./components/OdberiTv";
 import Uslovi from "./components/Uslovi";
 import Privatnost from "./components/Privatnost";
 import Admin from "./components/Admin";
+import AppPromo from "./components/AppPromo";
 
 function App() {
+  const { pathname } = useLocation();
+
+  // Админ панелот не е за посетители — таму нема потреба од известувањето.
+  const showAppPromo = !pathname.startsWith("/admin");
+
   return (
     <ContextProvider>
+      {showAppPromo && <AppPromo />}
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="addTv" element={<AddTv />} />

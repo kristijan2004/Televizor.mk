@@ -2,7 +2,9 @@ import React from "react";
 import styled from "styled-components";
 import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faFacebookF, faInstagram } from "@fortawesome/free-brands-svg-icons";
+import { faFacebookF, faGooglePlay, faInstagram } from "@fortawesome/free-brands-svg-icons";
+
+import { APP_URL } from "./AppPromo";
 
 /*
   Сајтот немаше подножје воопшто, па немаше ни каде да стојат условите за
@@ -57,6 +59,23 @@ const FooterLink = styled(Link)`
   }
 `;
 
+/* Андроид апликацијата е надворешен линк, па не може да биде react-router <Link>. */
+const FooterExternal = styled.a`
+  display: inline-flex;
+  align-items: center;
+
+  gap: 7px;
+
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  text-decoration: none;
+
+  &:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+`;
+
 const SocialLink = styled.a`
   display: flex;
   align-items: center;
@@ -83,6 +102,15 @@ const Footer = () => (
       </div>
 
       <Links>
+        <FooterExternal
+          href={APP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <FontAwesomeIcon icon={faGooglePlay} />
+          Android апликација
+        </FooterExternal>
+
         <FooterLink to="/novosti">Новости</FooterLink>
         <FooterLink to="/odberi-tv">Одбери ТВ</FooterLink>
         <FooterLink to="/uslovi">Услови за користење</FooterLink>
