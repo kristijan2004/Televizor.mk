@@ -141,10 +141,22 @@ function validateField(field, value) {
       : { ok: false };
   }
 
-  if (["hdmi", "usb", "audioPower"].includes(field)) {
+  if (["hdmi", "usb"].includes(field)) {
     if (value === null) return { ok: true, value: null };
     const n = Number(value);
     return Number.isInteger(n) && n >= 0 && n <= 50 ? { ok: true, value: n } : { ok: false };
+  }
+
+  /*
+    audioPower е во вати, не број приклучоци: саундбар-системите на
+    Samsung/LG/Philips одат 60-230 W. Со поранешната граница од 50 секој обид
+    за зачувување (вклучително „Потврди проверка") на тие телевизори
+    враќаше 400 и промената воопшто не се зачувуваше.
+  */
+  if (field === "audioPower") {
+    if (value === null) return { ok: true, value: null };
+    const n = Number(value);
+    return Number.isInteger(n) && n >= 0 && n <= 1000 ? { ok: true, value: n } : { ok: false };
   }
 
   // Останатите editable полиња се текст: technology, resolution, os,
