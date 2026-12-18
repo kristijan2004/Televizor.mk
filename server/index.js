@@ -15,6 +15,7 @@ import { fileURLToPath } from "node:url";
 
 import { openDb } from "./db.js";
 import { hydrateRow } from "./tvRows.js";
+import { bodyFor } from "./seoBody.js";
 import adminPlugin from "./admin.js";
 import favoritesPlugin from "./favorites.js";
 
@@ -855,7 +856,81 @@ function jsonLdFor(meta) {
   return [];
 }
 
-app.get("/__html/*", async (request, reply) => {
+/*
+  Податоците што им требаат на телата во seoBody.js. Истите извори како
+  главата — базата и генерираните JSON фајлови за статиите — за да не може
+  роботот да види нешто што посетителот не го гледа.
+*/
+const RELATED_FIELDS = "brand, model, size, technology";
+const RELATED_LIMIT = 8;
+
+// Колку телевизори се набројуваат на почетната. Не сите 600: тоа ниту е
+// страницата што ја гледа посетителот (таа вчитува по 12), ниту е корисно
+// за Google. Доволно за да има вистински линкови низ кои да се тргне —
+// остатокот е во sitemap-от.
+const HOME_TV_COUNT = 60;
+
+const seoCtx = {
+  hydrate,
+  absoluteImage: (img) => absoluteImage(img),
+  sections: ARTICLE_SECTIONS,
+
+  articlesFor: (section) =>
+    readArticles(section).slice().sort((a, b) => articleTime(b) - articleTime(a)),
+
+  homeTvs: () =>
+    db
+      .prepare(
+        `SELECT ${RELATED_FIELDS} FROM tvs ORDER BY ${AVAILABLE_FIRST}, brand ASC, model ASC LIMIT ?`
+      )
+      .all(HOME_TV_COUNT),
+
+  relatedTvs: (row) => {
+    const brand = String(row.brand || "").toLowerCase();
+    const model = String(row.model || "").toLowerCase();
+
+    const sameBrand = db
+      .prepare(
+        `SELECT ${RELATED_FIELDS} FROM tvs
+         WHERE LOWER(brand) = ? AND LOWER(model) <> ?
+         ORDER BY ${AVAILABLE_FIRST}, size ASC, model ASC LIMIT ?`
+      )
+      .all(brand, model, RELATED_LIMIT);
+
+    // Без големина нема со што да се спореди — подобро ниеден линк отколку
+    // список што нема врска со овој телевизор.
+    const sameSize = row.size
+      ? db
+          .prepare(
+            `SELECT ${RELATED_FIELDS} FROM tvs
+             WHERE size = ? AND LOWER(brand) <> ?
+             ORDER BY ${AVAILABLE_FIRST}, brand ASC, model ASC LIMIT ?`
+          )
+          .all(row.size, brand, RELATED_LIMIT)
+      : [];
+
+    return { sameBrand, sameSize };
+  },
+};
+
+app.get("/__html/*", {
+  /*
+    Поголемо ограничување од општото (300/мин), намерно.
+
+    Оваа рута е HTML-от на СЕКОЈА страница: nginx ја служи преку @html за
+    секој пат што не е фајл, значи и за секој посетител и за секој робот.
+    Со општите 300/мин, Googlebot што минува низ 564-те адреси од sitemap-от
+    лесно удира 429 — а 429 кон Googlebot не е само пропуштена страница:
+    Google го намалува темпото на обиколка и ги вади веќе индексираните
+    страници. Токму тоа што се обидуваме да го поправиме.
+
+    Не е вистинска заштита што се губи: страниците се јавни и сите се
+    наброени во sitemap.xml, па 1200/мин наспроти 300/мин само ја менува
+    должината на едно евентуално симнување од 2 минути на 30 секунди.
+    Вистинската брана за масовно земање е /api/tvs (60/мин), не оваа.
+  */
+  config: { rateLimit: { max: 1200, timeWindow: "1 minute", keyGenerator: clientIp } },
+}, async (request, reply) => {
   /*
     НЕ request.params["*"] — Fastify го декодира целиот wildcard наеднаш, па
     %2F (екодирана косинка кај 14 Philips модели, пр. "43PFS6808/12") се
@@ -933,6 +1008,27 @@ app.get("/__html/*", async (request, reply) => {
       `<meta name="description" content="${escAttr(meta.description)}"/>`
     )
     .replace("</head>", `${headExtra}</head>`);
+
+  /*
+    Вистинска содржина во телото, не само во главата.
+
+    Без ова, секоја од ~600-те адреси во sitemap-от му изгледаше на Google
+    како иста празна страница („You need to enable JavaScript to run this
+    app.") и завршуваше под „Crawled – currently not indexed" — затоа беа
+    индексирани само 26. React го брише ова штом ќе се вчита (createRoot, не
+    hydrateRoot во src/index.js), па за посетителот нема промена освен што
+    текстот се гледа пред bundle-от.
+  */
+  try {
+    const body = bodyFor(meta, seoCtx);
+    if (body) {
+      html = html.replace('<div id="root"></div>', `<div id="root">${body}</div>`);
+    }
+  } catch (err) {
+    // Содржината во телото не смее да ја сруши страницата: главата,
+    // JSON-LD и самата апликација работат и без неа.
+    app.log.error({ err, pathname }, "не успеа градењето на телото за SEO");
+  }
 
   reply.header("Content-Type", "text/html; charset=utf-8");
   reply.header("Cache-Control", "no-cache, must-revalidate");
