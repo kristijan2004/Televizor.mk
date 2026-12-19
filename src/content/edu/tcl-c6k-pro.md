@@ -58,4 +58,3 @@ TCL за целата серија наведува природни 144 Hz. П�
 
 * [TCL Europe — C6K Pro (официјална страница)](https://www.tcl.com/eu/en/tvs/55c6k-pro)
 * [avcaesar — TCL C6K Pro TV: 2026 updated specifications for these Gen 7 Mini LED TVs](https://www.avcaesar.com/news/7488/tcl-c6k-pro-tv-2026-updated-specifications-for-these-gen-7-mini-led-tvs)
-
