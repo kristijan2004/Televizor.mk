@@ -11,13 +11,18 @@ import OdberiTv from "./components/OdberiTv";
 import Uslovi from "./components/Uslovi";
 import Privatnost from "./components/Privatnost";
 import Admin from "./components/Admin";
+import ArticlePreview from "./components/ArticlePreview";
 import AppPromo from "./components/AppPromo";
 
 function App() {
   const { pathname } = useLocation();
 
-  // Админ панелот не е за посетители — таму нема потреба од известувањето.
-  const showAppPromo = !pathname.startsWith("/admin");
+  /*
+    Админ панелот не е за посетители — таму нема потреба од известувањето.
+    Истото важи и за прегледот на закажана статија: тој е алатка за уредникот и
+    треба да ја покаже статијата онака како што изгледа, без попап врз неа.
+  */
+  const showAppPromo = !pathname.startsWith("/admin") && !pathname.startsWith("/pregled");
 
   return (
     <ContextProvider>
@@ -36,6 +41,12 @@ function App() {
         <Route path="uslovi" element={<Uslovi />} />
         <Route path="privatnost" element={<Privatnost />} />
         <Route path="admin" element={<Admin />} />
+        {/*
+          Преглед на закажана статија. Бара најава (ArticlePreview прашува
+          /api/admin/me), серверот ја враќа патеката со noindex и robots.txt ја
+          забранува — види го коментарот во ArticlePreview.js.
+        */}
+        <Route path="pregled/:section/:slug" element={<ArticlePreview />} />
       </Routes>
     </ContextProvider>
   );

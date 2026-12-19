@@ -24,7 +24,11 @@ import { parseCookies, serializeCookie, clearCookie } from "./cookies.js";
 import { COLUMNS, EDITABLE_FIELDS, JSON_FIELDS, BOOL_FIELDS, toCell, hydrateRow } from "./tvRows.js";
 import { SPECIAL_FEATURE_KEYS } from "../src/lib/specialFeatures.js";
 import { isPublished } from "../src/lib/isPublished.js";
-import { parseFrontmatter, updateDateFields } from "../scripts/frontmatter.js";
+import {
+  parseFrontmatter,
+  updateDateFields,
+  updateArticleFile,
+} from "../scripts/frontmatter.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -50,6 +54,80 @@ const BUILD_NEWS_SCRIPT = path.join(__dirname, "..", "scripts", "buildNews.js");
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const PUBLISH_AT_RE = /^\d{4}-\d{2}-\d{2}([ T]\d{2}:\d{2})?$/;
+
+/*
+  Полињата што админ панелот смее да ги менува, и границите за секое.
+
+  НАМЕРНО ги нема `slug`, `image` и `id`. Slug-от е адресата на статијата —
+  негова промена ги кине постоечките линкови и индексирањето во Google; патеката
+  до сликата ја решава buildNews.js од самото име на фајлот (resolveImage), па
+  рачно менување таму само би се борело со градењето.
+
+  The fields the admin panel may change, and the bounds for each.
+
+  `slug`, `image` and `id` are DELIBERATELY absent. The slug is the article's
+  address — changing it breaks existing links and Google indexing; the image
+  path is resolved by buildNews.js from the file name itself (resolveImage), so
+  editing it by hand would only fight the build.
+*/
+const ARTICLE_TEXT_FIELDS = {
+  title: { max: 200, required: true, label: "Наслов" },
+  category: { max: 60, required: true, label: "Категорија" },
+  excerpt: { max: 500, required: false, label: "Краток опис" },
+  author: { max: 100, required: false, label: "Автор" },
+  imageCaption: { max: 300, required: false, label: "Потпис под сликата" },
+};
+
+const ARTICLE_BODY_MAX = 100000;
+
+/*
+  Проверка на едно уредувачко поле. Враќа { ok, value } или { ok: false, error }
+  со порака на македонски — истиот образец како validateField погоре.
+*/
+function validateArticleField(key, raw) {
+  const spec = ARTICLE_TEXT_FIELDS[key];
+
+  if (!spec) return { ok: false, error: "Непознато поле." };
+
+  if (typeof raw !== "string") {
+    return { ok: false, error: `Полето „${spec.label}" мора да биде текст.` };
+  }
+
+  const value = raw.trim();
+
+  if (spec.required && value === "") {
+    return { ok: false, error: `Полето „${spec.label}" не смее да биде празно.` };
+  }
+
+  if (value.length > spec.max) {
+    return {
+      ok: false,
+      error: `Полето „${spec.label}" е предолго (највеќе ${spec.max} знаци).`,
+    };
+  }
+
+  /*
+    Истата проверка ја прави и frontmatter.js, но таму се знае само името на
+    полето („title"), не неговата етикета. Тука се фаќа прво, за да пораката на
+    екран го каже полето онака како што пишува до него во панелот.
+
+    frontmatter.js checks this too, but there only the field name is known
+    ("title"), not its label. Catching it here first makes the on-screen message
+    name the field the way the panel labels it.
+  */
+  if (value.includes('"')) {
+    return {
+      ok: false,
+      error: `Полето „${spec.label}" не смее да содржи знак " — користи „ и " наместо него.`,
+    };
+  }
+
+  if (value.includes("\n")) {
+    return { ok: false, error: `Полето „${spec.label}" мора да биде во еден ред.` };
+  }
+
+  return { ok: true, value };
+}
 
 /*
   Листа на статии од дискот, за даден дел — секогаш свежо, никогаш од кеш, за
@@ -731,33 +809,83 @@ export default async function adminPlugin(app, opts) {
     return { items: ordered, total: ordered.length };
   });
 
-  app.put("/articles/:section/:slug", async (request, reply) => {
-    const { section, slug } = request.params;
+  /*
+    Патеката до .md фајлот на една статија, или null ако ја нема. Фајлот секогаш
+    доаѓа од листа на веќе постоечки фајлови (entry.file), никогаш директно од
+    корисничкиот влез — но сепак се проверува дека остана внатре во contentDir.
+  */
+  function resolveArticle(section, slug) {
     const contentDir = CONTENT_SECTIONS[section];
 
-    if (!contentDir) {
-      return reply.code(400).send({ error: "Непознат дел." });
-    }
+    if (!contentDir) return { error: "Непознат дел.", code: 400 };
 
     const entry = listArticles(section, contentDir).find((a) => a.slug === slug);
 
-    if (!entry) {
-      return reply.code(404).send({ error: "Статијата не е пронајдена." });
-    }
+    if (!entry) return { error: "Статијата не е пронајдена.", code: 404 };
 
-    // Патеката секогаш доаѓа од фајл што веќе постои во папката (entry.file),
-    // никогаш директно од корисничкиот влез — сепак се проверува дека
-    // остана внатре во contentDir.
     const resolvedDir = path.resolve(contentDir);
     const filePath = path.resolve(contentDir, entry.file);
 
     if (!filePath.startsWith(resolvedDir + path.sep)) {
-      return reply.code(400).send({ error: "Неисправна патека." });
+      return { error: "Неисправна патека.", code: 400 };
     }
 
-    const body = request.body || {};
-    const date = typeof body.date === "string" ? body.date.trim() : "";
-    const publishAt = typeof body.publishAt === "string" ? body.publishAt.trim() : "";
+    return { entry, filePath };
+  }
+
+  /*
+    Целата статија за уредување: frontmatter плус суровиот markdown на телото.
+
+    Чита од дискот, не од news.generated.json — панелот мора да го покаже она
+    што навистина стои во фајлот, за да не се зачува преработена верзија врз
+    нешто што во меѓувреме е сменето надвор од панелот.
+  */
+  app.get("/articles/:section/:slug", async (request, reply) => {
+    const { section, slug } = request.params;
+    const found = resolveArticle(section, slug);
+
+    if (found.error) return reply.code(found.code).send({ error: found.error });
+
+    let parsed;
+    try {
+      parsed = parseFrontmatter(fs.readFileSync(found.filePath, "utf8"), found.entry.file);
+    } catch (error) {
+      request.log.error(error, "admin article read failed");
+      return reply.code(400).send({ error: "Не можам да прочитам frontmatter на статијата." });
+    }
+
+    const { data, body } = parsed;
+
+    return {
+      section,
+      slug,
+      status: found.entry.status,
+      date: data.date || "",
+      publishAt: data.publishAt || "",
+      title: data.title || "",
+      category: data.category || "",
+      excerpt: data.excerpt || "",
+      author: data.author || "",
+      imageCaption: data.imageCaption || "",
+      readTime: data.readTime || "",
+      featured: String(data.featured).toLowerCase() === "true",
+      // Само за приказ во панелот: патеката ја решава градењето, не панелот.
+      image: data.image || "",
+      body,
+    };
+  });
+
+  app.put("/articles/:section/:slug", async (request, reply) => {
+    const { section, slug } = request.params;
+    const found = resolveArticle(section, slug);
+
+    if (found.error) return reply.code(found.code).send({ error: found.error });
+
+    const { entry, filePath } = found;
+
+    const payload = request.body || {};
+    const date = typeof payload.date === "string" ? payload.date.trim() : "";
+    const publishAt = typeof payload.publishAt === "string" ? payload.publishAt.trim() : "";
 
     if (!DATE_RE.test(date)) {
       return reply.code(400).send({ error: "Датумот мора да е во формат ГГГГ-ММ-ДД." });
@@ -769,14 +897,91 @@ export default async function adminPlugin(app, opts) {
         .send({ error: "Времето на објава мора да е ГГГГ-ММ-ДД или ГГГГ-ММ-ДД ЧЧ:МИ." });
     }
 
+    /*
+      Уредувачките полиња се НЕЗАДОЛЖИТЕЛНИ во барањето: се применува само она
+      што е навистина пратено. Така повик што менува само распоред (каков што
+      праќаше панелот порано) работи точно како дотогаш, без да ја допре
+      содржината.
+
+      The editorial fields are OPTIONAL in the request: only what was actually
+      sent gets applied. A schedule-only call (what the panel used to send) thus
+      behaves exactly as before, without touching the content.
+    */
+    const fields = { date, publishAt };
+
+    for (const key of Object.keys(ARTICLE_TEXT_FIELDS)) {
+      if (!(key in payload)) continue;
+
+      const checked = validateArticleField(key, payload[key]);
+
+      if (!checked.ok) return reply.code(400).send({ error: checked.error });
+
+      fields[key] = checked.value;
+    }
+
+    if ("readTime" in payload) {
+      const minutes = Number(payload.readTime);
+
+      if (!Number.isInteger(minutes) || minutes < 1 || minutes > 120) {
+        return reply
+          .code(400)
+          .send({ error: "Времето на читање мора да е цел број од 1 до 120." });
+      }
+
+      fields.readTime = String(minutes);
+    }
+
+    if ("featured" in payload) {
+      if (typeof payload.featured !== "boolean") {
+        return reply
+          .code(400)
+          .send({ error: `Полето „Истакната" мора да е точно или неточно.` });
+      }
+
+      fields.featured = payload.featured ? "true" : "false";
+    }
+
+    let articleBody;
+
+    if ("body" in payload) {
+      if (typeof payload.body !== "string") {
+        return reply.code(400).send({ error: "Текстот на статијата мора да биде текст." });
+      }
+
+      articleBody = payload.body.replace(/\r\n/g, "\n").trim();
+
+      if (articleBody === "") {
+        return reply.code(400).send({ error: "Текстот на статијата не смее да биде празен." });
+      }
+
+      if (articleBody.length > ARTICLE_BODY_MAX) {
+        return reply
+          .code(400)
+          .send({ error: `Текстот е предолг (највеќе ${ARTICLE_BODY_MAX} знаци).` });
+      }
+    }
+
     const raw = fs.readFileSync(filePath, "utf8");
+
+    // Старата состојба, за историјата и за да се знае што навистина се смени.
+    let previous = { data: {}, body: "" };
+    try {
+      previous = parseFrontmatter(raw, entry.file);
+    } catch {
+      // Истата грешка ја пријавува updateArticleFile подолу, со иста порака.
+    }
 
     let updated;
     try {
-      updated = updateDateFields(raw, entry.file, { date, publishAt });
+      updated = updateArticleFile(raw, entry.file, { fields, body: articleBody });
     } catch (error) {
-      request.log.error(error, "admin article schedule parse failed");
-      return reply.code(400).send({ error: "Не можам да прочитам frontmatter на статијата." });
+      request.log.error(error, "admin article edit parse failed");
+      // Пораките од frontmatterValueError се наменети за екран („...не смее да
+      // содржи..."), па таквата се враќа како што е; сè друго останува општо.
+      const message = /Полето/.test(error.message)
+        ? error.message
+        : "Не можам да прочитам frontmatter на статијата.";
+      return reply.code(400).send({ error: message });
     }
 
     fs.writeFileSync(filePath, updated, "utf8");
@@ -788,29 +993,50 @@ export default async function adminPlugin(app, opts) {
       execFileSync(process.execPath, [BUILD_NEWS_SCRIPT], { stdio: "pipe" });
     } catch (error) {
       fs.writeFileSync(filePath, raw, "utf8");
-      request.log.error(error, "buildNews failed after schedule change");
+      request.log.error(error, "buildNews failed after article edit");
       return reply.code(500).send({ error: "Градењето пропадна — промената е вратена." });
     }
 
-    db.prepare(
-      `INSERT INTO admin_audit_log (tv_id, brand, model, changed_by, changed_at, diff)
-       VALUES (?, ?, ?, ?, ?, ?)`
-    ).run(
-      `article:${section}/${slug}`,
-      section,
-      entry.title,
-      request.adminUsername || "admin",
-      Date.now(),
-      JSON.stringify({
-        date: { before: entry.date, after: date },
-        publishAt: { before: entry.publishAt, after: publishAt },
-      })
-    );
+    /*
+      Историја: само полињата што навистина се сменија. Текстот на статијата не
+      влегува цел во базата (би ја надул историјата со килобајти по измена) —
+      се запишува само дека се сменил и колку е долг сега.
+    */
+    const diff = {};
+
+    for (const [key, after] of Object.entries(fields)) {
+      const before = key === "featured"
+        ? String(previous.data.featured).toLowerCase() === "true" ? "true" : "false"
+        : String(previous.data[key] ?? "");
+
+      if (before !== String(after)) diff[key] = { before, after: String(after) };
+    }
+
+    if (articleBody !== undefined && articleBody !== previous.body.trim()) {
+      diff.body = {
+        before: `${previous.body.trim().length} знаци`,
+        after: `${articleBody.length} знаци`,
+      };
+    }
+
+    if (Object.keys(diff).length > 0) {
+      db.prepare(
+        `INSERT INTO admin_audit_log (tv_id, brand, model, changed_by, changed_at, diff)
+         VALUES (?, ?, ?, ?, ?, ?)`
+      ).run(
+        `article:${section}/${slug}`,
+        section,
+        fields.title || entry.title,
+        request.adminUsername || "admin",
+        Date.now(),
+        JSON.stringify(diff)
+      );
+    }
 
     return {
       section,
       slug,
-      title: entry.title,
+      title: fields.title || entry.title,
       date,
       publishAt,
       status: isPublished({ date, publishAt }) ? "live" : "scheduled",

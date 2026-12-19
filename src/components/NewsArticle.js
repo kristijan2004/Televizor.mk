@@ -9,6 +9,17 @@ import { usePageMeta } from "../lib/usePageMeta";
 import { excerptFor } from "../lib/excerptFor";
 import news from "../Data/news";
 import edu from "../Data/edu";
+/*
+  Нефилтрираните листи, само за режимот „преглед": `news`/`edu` горе веќе ги
+  извадиле закажаните статии преку isPublished, а токму нив прегледот треба да
+  ги покаже. Истите податоци се, само без таа решетка.
+
+  The unfiltered lists, for preview mode only: `news`/`edu` above have already
+  dropped the scheduled articles via isPublished, and those are exactly what the
+  preview needs to show. Same data, just without that filter.
+*/
+import allNews from "../Data/news.generated.json";
+import allEdu from "../Data/edu.generated.json";
 import {
   CategoryBadge,
   formatMkDate,
@@ -529,20 +540,38 @@ const BackButton = styled(Link)`
 const SECTIONS = {
   novosti: {
     articles: news,
+    allArticles: allNews.articles,
     basePath: "/novosti",
     backLabel: "Назад кон новости",
   },
   edu: {
     articles: edu,
+    allArticles: allEdu.articles,
     basePath: "/edu",
     backLabel: "Назад кон Еду",
   },
 };
 
-const NewsArticle = ({ section = "novosti" }) => {
+/*
+  `preview` ја црта истата страница, но бара во нефилтрираната листа — така
+  закажана статија се гледа точно како што ќе изгледа кога ќе излезе, без да се
+  менува датумот и без да се објави предвреме.
+
+  Кој смее да ја види тоа го одлучува ArticlePreview.js (прашува
+  /api/admin/me); оваа компонента само црта.
+
+  `preview` draws the same page but looks in the unfiltered list, so a scheduled
+  article can be seen exactly as it will look, without changing its date and
+  without publishing it early. Who may see it is decided by ArticlePreview.js
+  (which asks /api/admin/me); this component only draws.
+*/
+const NewsArticle = ({ section = "novosti", preview = false }) => {
   const { slug } = useParams();
 
-  const { articles, basePath, backLabel } = SECTIONS[section] || SECTIONS.novosti;
+  const sectionConfig = SECTIONS[section] || SECTIONS.novosti;
+  const { basePath, backLabel } = sectionConfig;
+
+  const articles = preview ? sectionConfig.allArticles : sectionConfig.articles;
 
   const post = useMemo(
     () => articles.find((item) => item.slug === slug),
@@ -552,7 +581,7 @@ const NewsArticle = ({ section = "novosti" }) => {
   // Исто правило за наслов/опис/canonical/og: како за телевизор — секоја
   // статија добива своја вистинска адреса и свој опис наместо општиот.
   usePageMeta(
-    post
+    post && !preview
       ? {
           title: `${post.title} | Display.mk`,
           description: excerptFor(post.excerpt),
@@ -562,7 +591,15 @@ const NewsArticle = ({ section = "novosti" }) => {
           publishedTime: post.date,
           section: post.category,
         }
-      : { title: "Display.mk" }
+      : {
+          /*
+            Во преглед НЕ се поставува canonical/og кон вистинската адреса —
+            инаку преглед на незавршен текст би можел да биде споделен или
+            подигнат како да е самата статија. Серверот ја враќа оваа патека со
+            noindex (види metaForPath во server/index.js).
+          */
+          title: preview && post ? `Преглед: ${post.title} | Display.mk` : "Display.mk",
+        }
   );
 
   /*
@@ -579,6 +616,11 @@ const NewsArticle = ({ section = "novosti" }) => {
       return null;
     }
 
+    // Во преглед нема пренасочување: таму се гледа точно бараната статија.
+    if (preview) {
+      return null;
+    }
+
     for (const [name, other] of Object.entries(SECTIONS)) {
       if (name !== section && other.articles.some((item) => item.slug === slug)) {
         return `${other.basePath}/${slug}`;
@@ -586,7 +628,7 @@ const NewsArticle = ({ section = "novosti" }) => {
     }
 
     return null;
-  }, [post, section, slug]);
+  }, [post, section, slug, preview]);
 
   // Moving between articles should start at the top, not mid-page.
   useEffect(() => {
@@ -598,12 +640,21 @@ const NewsArticle = ({ section = "novosti" }) => {
       return [];
     }
 
+    /*
+      Поврзаните статии ги земаме СЕКОГАШ од објавената листа, и во преглед:
+      инаку прегледот би нудел линкови кон други закажани статии, а тие на
+      својата адреса уште покажуваат „не е пронајдена".
+
+      The related strip ALWAYS comes from the published list, preview included:
+      otherwise the preview would offer links to other scheduled articles, which
+      still show "not found" at their own address.
+    */
     return sortByNewest(
-      articles.filter(
+      sectionConfig.articles.filter(
         (item) => item.category === post.category && item.id !== post.id
       )
     ).slice(0, 3);
-  }, [articles, post]);
+  }, [sectionConfig, post]);
 
   if (movedTo) {
     return <Navigate to={movedTo} replace />;

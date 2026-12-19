@@ -88,6 +88,21 @@ export const adminApi = {
   articles: {
     list: () => request("/articles"),
 
+    // Целата статија за уредување, вклучително суровиот markdown на телото.
+    get: (section, slug) =>
+      request(`/articles/${encodeURIComponent(section)}/${encodeURIComponent(slug)}`),
+
+    /*
+      Истиот PUT и за распоред и за содржина — серверот применува само полиња
+      што се навистина пратени, па `updateSchedule` праќа само датуми и не ја
+      допира содржината.
+    */
+    update: (section, slug, patch) =>
+      request(`/articles/${encodeURIComponent(section)}/${encodeURIComponent(slug)}`, {
+        method: "PUT",
+        body: patch,
+      }),
+
     updateSchedule: (section, slug, patch) =>
       request(`/articles/${encodeURIComponent(section)}/${encodeURIComponent(slug)}`, {
         method: "PUT",

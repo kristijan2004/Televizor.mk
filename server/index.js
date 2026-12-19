@@ -602,6 +602,32 @@ function metaForPath(pathname) {
     return { ...STATIC_META[pathname], found: true, kind: "static", canonicalPath: pathname };
   }
 
+  /*
+    Преглед на закажана статија (/pregled/<дел>/<слаг>). Мора да се фати ТУКА,
+    пред сè друго: без ова паѓа во последниот `return` подолу, кој враќа 200
+    БЕЗ noindex — значи Google би смеел да индексира статија што уште не е
+    објавена, на адреса што не е нејзината вистинска.
+
+    Самата заштита не е овде: страницата прашува /api/admin/me и не покажува
+    ништо без важечка админ-сесија. Ова само гарантира дека адресата никогаш
+    не влегува во пребарувачите. Види и Disallow: /pregled во robots.txt.
+
+    Preview of a scheduled article. Must be caught HERE, before anything else:
+    without it this falls through to the last `return` below, which answers 200
+    WITHOUT noindex — so Google would be allowed to index an article that is not
+    published yet, at an address that is not its real one.
+  */
+  if (pathname === "/pregled" || pathname.startsWith("/pregled/")) {
+    return {
+      ...DEFAULT_META,
+      title: "Преглед | Display.mk",
+      found: true,
+      kind: "static",
+      noindex: true,
+      canonicalPath: pathname,
+    };
+  }
+
   const tv = pathname.match(/^\/tv\/([^/]+)\/([^/]+)\/?$/);
   if (tv) {
     const row = db
