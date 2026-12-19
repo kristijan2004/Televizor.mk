@@ -1,9 +1,4466 @@
 {
-  "generatedAt": "2026-12-19T08:51:37.732Z",
+  "generatedAt": "2026-12-19T19:17:21.037Z",
   "categories": [
     "Совети"
   ],
   "articles": [
+    {
+      "id": "arc-earc-povrzuvanje-soundbar",
+      "slug": "arc-earc-povrzuvanje-soundbar",
+      "title": "ARC и eARC: како да поврзеш soundbar без проблеми",
+      "excerpt": "ARC и eARC го праќаат звукот од телевизорот до soundbar-от преку HDMI. Каква е разликата, дали ти треба eARC за Dolby Atmos и како да ги поврзеш правилно.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-04",
+      "publishAt": "2027-01-04 20:00",
+      "readTime": 4,
+      "image": "/images/edu/arc-earc-povrzuvanje-soundbar.webp",
+      "imageCaption": "Задниот дел на телевизор со HDMI приклучоци, од кои еден е означен како ARC. Фото: What Hi-Fi",
+      "imageCandidates": [
+        "/images/edu/arc-earc-povrzuvanje-soundbar.webp",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.jpg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.jpeg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.png",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.avif",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.svg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.jpg.jpg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.jpeg.jpeg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.png.png",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кога купуваш soundbar, најчеста дилема е како да го поврзеш со телевизорот. Одговорот речиси секогаш е преку HDMI приклучокот означен со ARC или eARC. Тие два приклучоци изгледаат исто како другите HDMI влезови, но само преку нив звукот може да тргне од телевизорот кон soundbar-от. Разликата меѓу ARC и eARC одлучува дали ќе слушаш само компресиран звук или целосен квалитет од Blu-ray и од поскапите формати."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е ARC"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ARC значи Audio Return Channel, канал за враќање на звукот. Воведен е во 2009 година со HDMI 1.4. Пред тоа звукот од телевизорот до засилувач или soundbar се праќаше со оптички кабел. ARC овозможува истиот HDMI кабел што го поврзува soundbar-от со телевизорот да го носи и звукот од апликациите на телевизорот, од ТВ каналите и од уредите приклучени на другите HDMI влезови."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според табелата на HDMI.org, ARC пренесува околу 1 мегабит во секунда. Тоа е доволно за стерео звук и за компресиран 5.1 звук, како Dolby Digital, но не и за некомпресиран звук со повеќе канали."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е eARC"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "eARC (enhanced ARC) е воведен во 2017 година со HDMI 2.1. Најважната разлика е пропусноста: до 37 мегабити во секунда, околу 37 пати повеќе од ARC. Тоа е доволно за осум канали некомпресиран звук со 24 бита и 192 kHz и за форматите од Blu-ray дисковите: Dolby TrueHD, DTS-HD Master Audio, како и Dolby Atmos и DTS:X во нивната целосна верзија."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "eARC носи уште две практични подобрувања. Усогласувањето на звукот со сликата, кое кај ARC е опционално, кај eARC е задолжително. Поврзувањето меѓу уредите е посигурно, затоа што eARC има свој канал за комуникација и помалку зависи од HDMI-CEC."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/arc-earc-povrzuvanje-soundbar-prikluchoci.webp",
+          "alt": "Задниот дел на soundbar со оптички влез и HDMI излез означен како TV ARC",
+          "caption": "Приклучоците на soundbar: оптички влез и HDMI излез означен како TV ARC. Фото: What Hi-Fi"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Дали ти треба eARC за Dolby Atmos"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најчесто не. Netflix, Disney+, Amazon Prime Video и другите стриминг сервиси праќаат Dolby Atmos во компресираниот формат Dolby Digital Plus, кој обичниот ARC може да го пренесе. Значи ако гледаш главно стриминг, ARC е доволен и за Atmos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "eARC ти треба ако:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "гледаш 4K Blu-ray дискови со Dolby TrueHD или DTS-HD Master Audio;"
+              }
+            ],
+            [
+              {
+                "text": "користиш засилувач со повеќе звучници и сакаш некомпресиран звук;"
+              }
+            ],
+            [
+              {
+                "text": "имаш плеер или конзола што праќа повеќеканален PCM звук преку телевизорот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Оптичкиот кабел не може да пренесе Dolby Atmos воопшто, па за Atmos секогаш ти треба HDMI со ARC или eARC. Дали воопшто ти треба Atmos soundbar, објаснуваме во текстот "
+            },
+            {
+              "text": "Dolby Atmos дома",
+              "href": "/edu/dolby-atmos-soundbar-dali-ti-treba"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Како правилно да го поврзеш"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Најди го вистинскиот приклучок.",
+                "bold": true
+              },
+              {
+                "text": " На телевизорот само еден HDMI влез е ARC или eARC и обично е означен. На soundbar-от тоа е HDMI излезот, често означен како „TV ARC“ или „HDMI OUT (TV eARC)“."
+              }
+            ],
+            [
+              {
+                "text": "Користи добар кабел.",
+                "bold": true
+              },
+              {
+                "text": " За ARC е доволен секој HDMI кабел. За eARC HDMI.org препорачува High Speed HDMI кабел со Ethernet или Ultra High Speed HDMI кабел. Многу стари кабли може да прават проблеми."
+              }
+            ],
+            [
+              {
+                "text": "Вклучи го HDMI-CEC.",
+                "bold": true
+              },
+              {
+                "text": " Кај повеќето телевизори звукот по ARC и eARC зависи од CEC. Кај Samsung eARC работи само кога е вклучен Anynet+. Каде се вклучува CEC кај секој бренд, објаснуваме во текстот "
+              },
+              {
+                "text": "HDMI-CEC: Anynet+, SimpLink и BRAVIA Sync",
+                "href": "/edu/hdmi-cec-anynet-simplink-bravia-sync"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Избери излез за звукот.",
+                "bold": true
+              },
+              {
+                "text": " Во поставките за звук на телевизорот избери HDMI ARC, eARC или „надворешен звучник“ наместо звучниците на телевизорот."
+              }
+            ],
+            [
+              {
+                "text": "Провери го форматот.",
+                "bold": true
+              },
+              {
+                "text": " Ако soundbar-от прикажува само PCM или стерео, во поставките за дигитален излез пробај „Auto“ или „Passthrough“."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/arc-earc-povrzuvanje-soundbar-sonos-arc-ultra.webp",
+          "alt": "Sonos Arc Ultra soundbar на дрвена масичка пред голем телевизор",
+          "caption": "Sonos Arc Ultra, soundbar со HDMI eARC. Фото: What Hi-Fi"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Замката кај телевизорите со малку HDMI 2.1 приклучоци"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај многу телевизори eARC приклучокот е и еден од HDMI 2.1 приклучоците за 4K на 120 Hz. What Hi-Fi наведува дека LG и Samsung кај поскапите модели имаат до четири HDMI 2.1 приклучоци, а Sony, Panasonic, Philips, Hisense и TCL кај повеќето модели само два. Ако имаш PS5 и Xbox Series X и soundbar на eARC, може да останеш без еден брз приклучок за конзолите. Тогаш или едната конзола ќе ја поврзеш на обичен HDMI приклучок, или ќе бараш soundbar со HDMI влез што пропушта 4K на 120 Hz. Провери го тоа во спецификацијата на soundbar-от пред купување."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај нас, на пример, "
+            },
+            {
+              "text": "LG G6 од 65 инчи",
+              "href": "/tv/lg/65%20g61%20lw"
+            },
+            {
+              "text": " има четири HDMI приклучоци и на 19 декември 2026 во Нептун чинеше 119.999 денари. Пред купување провери во спецификацијата колку од нив се HDMI 2.1 и кој е eARC. Поставките за конзолата ги објаснивме во текстот "
+            },
+            {
+              "text": "Xbox Series X и S на телевизор",
+              "href": "/edu/xbox-series-x-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Ако нешто не работи"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Нема звук:",
+                "bold": true
+              },
+              {
+                "text": " провери дали кабелот е во ARC или eARC приклучокот на двата уреди и дали CEC е вклучен."
+              }
+            ],
+            [
+              {
+                "text": "Звукот доцни:",
+                "bold": true
+              },
+              {
+                "text": " вклучи автоматско усогласување на звукот или намести го рачно. Повеќе во текстот "
+              },
+              {
+                "text": "звукот доцни зад сликата",
+                "href": "/edu/lip-sync-zvukot-docni-zad-slikata"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "eARC телевизор, ARC soundbar:",
+                "bold": true
+              },
+              {
+                "text": " звук ќе има, но само со ограничувањата на ARC."
+              }
+            ],
+            [
+              {
+                "text": "Звукот се прекинува:",
+                "bold": true
+              },
+              {
+                "text": " пробај друг, сертифициран HDMI кабел и рестартирај ги двата уреди."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "ARC и eARC го праќаат звукот од телевизорот до soundbar-от по HDMI кабел."
+              }
+            ],
+            [
+              {
+                "text": "ARC пренесува околу 1 Mb/s, доволно за стерео, компресиран 5.1 и Atmos од стриминг."
+              }
+            ],
+            [
+              {
+                "text": "eARC пренесува до 37 Mb/s и носи некомпресиран звук од Blu-ray, со TrueHD и DTS-HD MA."
+              }
+            ],
+            [
+              {
+                "text": "Кај повеќето телевизори ARC и eARC бараат вклучен HDMI-CEC."
+              }
+            ],
+            [
+              {
+                "text": "Провери дали eARC приклучокот ти зафаќа HDMI 2.1 порта потребна за конзолата."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "What Hi-Fi — HDMI ARC and HDMI eARC: everything you need to know",
+                "href": "https://www.whathifi.com/advice/hdmi-arc-and-hdmi-earc-everything-you-need-to-know"
+              }
+            ],
+            [
+              {
+                "text": "Engadget — How to set up HDMI-CEC on your Samsung TV",
+                "href": "https://engadget.com/2252825/how-to-set-up-hdmi-cec-samsung-tv"
+              }
+            ],
+            [
+              {
+                "text": "Home Cinema Guide — What is HDMI-CEC, Anynet+ & SimpLink?",
+                "href": "https://www.the-home-cinema-guide.com/hdmi-cec-explained.html"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Кога купуваш soundbar, најчеста дилема е како да го поврзеш со телевизорот. Одговорот речиси секогаш е преку HDMI приклучокот означен со ARC или eARC. Тие два приклучоци изгледаат исто како другите HDMI влезови, но само преку нив звукот може да тргне од телевизорот кон soundbar-от. Разликата меѓу ARC и eARC одлучува дали ќе слушаш само компресиран звук или целосен квалитет од Blu-ray и од поскапите формати.",
+        "ARC значи Audio Return Channel, канал за враќање на звукот. Воведен е во 2009 година со HDMI 1.4. Пред тоа звукот од телевизорот до засилувач или soundbar се праќаше со оптички кабел. ARC овозможува истиот HDMI кабел што го поврзува soundbar-от со телевизорот да го носи и звукот од апликациите на телевизорот, од ТВ каналите и од уредите приклучени на другите HDMI влезови.",
+        "Според табелата на HDMI.org, ARC пренесува околу 1 мегабит во секунда. Тоа е доволно за стерео звук и за компресиран 5.1 звук, како Dolby Digital, но не и за некомпресиран звук со повеќе канали.",
+        "eARC (enhanced ARC) е воведен во 2017 година со HDMI 2.1. Најважната разлика е пропусноста: до 37 мегабити во секунда, околу 37 пати повеќе од ARC. Тоа е доволно за осум канали некомпресиран звук со 24 бита и 192 kHz и за форматите од Blu-ray дисковите: Dolby TrueHD, DTS-HD Master Audio, како и Dolby Atmos и DTS:X во нивната целосна верзија.",
+        "eARC носи уште две практични подобрувања. Усогласувањето на звукот со сликата, кое кај ARC е опционално, кај eARC е задолжително. Поврзувањето меѓу уредите е посигурно, затоа што eARC има свој канал за комуникација и помалку зависи од HDMI-CEC.",
+        "Најчесто не. Netflix, Disney+, Amazon Prime Video и другите стриминг сервиси праќаат Dolby Atmos во компресираниот формат Dolby Digital Plus, кој обичниот ARC може да го пренесе. Значи ако гледаш главно стриминг, ARC е доволен и за Atmos.",
+        "eARC ти треба ако:",
+        "Оптичкиот кабел не може да пренесе Dolby Atmos воопшто, па за Atmos секогаш ти треба HDMI со ARC или eARC. Дали воопшто ти треба Atmos soundbar, објаснуваме во текстот Dolby Atmos дома.",
+        "Кај многу телевизори eARC приклучокот е и еден од HDMI 2.1 приклучоците за 4K на 120 Hz. What Hi-Fi наведува дека LG и Samsung кај поскапите модели имаат до четири HDMI 2.1 приклучоци, а Sony, Panasonic, Philips, Hisense и TCL кај повеќето модели само два. Ако имаш PS5 и Xbox Series X и soundbar на eARC, може да останеш без еден брз приклучок за конзолите. Тогаш или едната конзола ќе ја поврзеш на обичен HDMI приклучок, или ќе бараш soundbar со HDMI влез што пропушта 4K на 120 Hz. Провери го тоа во спецификацијата на soundbar-от пред купување.",
+        "Кај нас, на пример, LG G6 од 65 инчи има четири HDMI приклучоци и на 19 декември 2026 во Нептун чинеше 119.999 денари. Пред купување провери во спецификацијата колку од нив се HDMI 2.1 и кој е eARC. Поставките за конзолата ги објаснивме во текстот Xbox Series X и S на телевизор."
+      ]
+    },
+    {
+      "id": "dolby-atmos-soundbar-dali-ti-treba",
+      "slug": "dolby-atmos-soundbar-dali-ti-treba",
+      "title": "Dolby Atmos дома: дали навистина ти треба soundbar со Atmos",
+      "excerpt": "Atmos додава звук од висина, но само со вистински звучници, добар таван и содржина во Atmos. Кога вреди soundbar со Atmos и кога е доволен обичен.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-04",
+      "publishAt": "2027-01-04 17:00",
+      "readTime": 5,
+      "image": "/images/edu/dolby-atmos-soundbar-dali-ti-treba.webp",
+      "imageCaption": "JBL Bar 1300X, soundbar со 11.1.4 канали, одвоени задни звучници и субвуфер. Фото: Tom's Guide",
+      "imageCandidates": [
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.webp",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.jpg",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.jpeg",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.png",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.avif",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.svg",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.jpg.jpg",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.jpeg.jpeg",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.png.png",
+        "/images/edu/dolby-atmos-soundbar-dali-ti-treba.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Логото Dolby Atmos денес го има на речиси секој soundbar, па дури и на телевизори со два мали звучника од по 10 вати. Тоа не значи дека сите звучат исто. Atmos е формат што на звукот му додава висина, па хеликоптерот навистина звучи како да лета над тебе. За да го чуеш тоа, ти требаат три работи: soundbar што навистина може да го прикаже, соба што му одговара и филмови или серии што се снимени во Atmos. Ако фали една од нив, ќе платиш за лого."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е Dolby Atmos"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Dolby го претстави Atmos во 2012 година, прво во кината, со анимираниот филм Brave на Pixar. Класичниот опкружувачки (surround) звук, како 5.1 или 7.1, е поделен на фиксен број канали околу тебе, на висина на ушите. Atmos додава трета димензија, висина, и работи со „звучни објекти“. Тонскиот мајстор може да постави до 128 одделни звуци во просторот и да ги движи, а уредот дома ги распоредува според звучниците што ги имаш."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значат бројките 3.1.2 и 5.1.4"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ознаката на soundbar-от кажува колку канали има:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "првата бројка",
+                "bold": true
+              },
+              {
+                "text": " се каналите на висина на ушите: лев, десен, централен и задни;"
+              }
+            ],
+            [
+              {
+                "text": "втората",
+                "bold": true
+              },
+              {
+                "text": " е субвуферот за длабок бас;"
+              }
+            ],
+            [
+              {
+                "text": "третата",
+                "bold": true
+              },
+              {
+                "text": " се каналите за висина, односно звучниците насочени кон таванот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Така 3.1.2 значи три канали напред, субвуфер и два канали за висина. 5.1.2 додава и два задни. JBL Bar 1300X има 11.1.4. Ако третата бројка ја нема, на пример 2.0 или 3.1, тој soundbar нема вистински звучници за висина, па Atmos е само виртуелен."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/dolby-atmos-soundbar-dali-ti-treba-samsung-q990h.webp",
+          "alt": "Samsung Q990H soundbar со субвуфер и два задни звучника под телевизор",
+          "caption": "Samsung Q990H доаѓа со субвуфер и задни звучници, што е најблиску до вистински Atmos без звучници на таванот. Фото: Tom's Guide"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Вистински и виртуелен Atmos"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Има три начини soundbar да создаде звук од висина:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Звучници насочени нагоре.",
+                "bold": true
+              },
+              {
+                "text": " Звукот се одбива од таванот и паѓа кон тебе. Ова е најчестото решение кај подобрите soundbar-и."
+              }
+            ],
+            [
+              {
+                "text": "Виртуелен Atmos.",
+                "bold": true
+              },
+              {
+                "text": " Soundbar без звучници за висина со обработка на звукот се обидува да те измами дека звукот доаѓа одозгора. Sonos Beam од втора генерација работи вака. Ефектот е послаб, но звукот сепак е поширок од тој на телевизорот."
+              }
+            ],
+            [
+              {
+                "text": "Звучници на таванот.",
+                "bold": true
+              },
+              {
+                "text": " Ова е решение со AV-ресивер и посебни звучници, за посебна соба за кино."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Важно е каков таван имаш. Tom's Guide наведува дека звучниците насочени нагоре најдобро работат под рамен таван висок околу 2,4 до 3,7 метри. Ако таванот е многу висок или кос, како во мансарда, ефектот речиси исчезнува."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Без содржина во Atmos, нема Atmos"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Soundbar-от може да прикаже Atmos само ако го добие. На Netflix, според нивната страница за помош, Atmos го добиваш само со пакет што поддржува Ultra HD, односно најскапиот, и само кај избрани филмови и серии. Atmos има и на Disney+, Apple TV+ и Amazon Prime Video, но условите зависат од пакетот и од земјата. Најквалитетен Atmos звук имаат 4K Blu-ray дисковите, иако не секој диск го има."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ТВ каналите и повеќето YouTube видеа немаат Atmos. Ако најмногу гледаш вести, спорт преку кабелска и YouTube, Atmos речиси нема да го слушнеш."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Поврзувањето е важно"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За Atmos од телевизорот до soundbar-от ти треба HDMI кабел и приклучок ARC или eARC. Оптичкиот кабел нема доволен капацитет за Atmos. eARC е подобар, бидејќи може да пренесе и звук без компресија од Blu-ray. Како да ги поврзеш, во водичот "
+            },
+            {
+              "text": "ARC и eARC",
+              "href": "/edu/arc-earc-povrzuvanje-soundbar"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/dolby-atmos-soundbar-dali-ti-treba-sonos-beam-ultra.webp",
+          "alt": "Sonos Beam Ultra бел soundbar на дрвена маса",
+          "caption": "Sonos Beam Ultra е компактен soundbar со два звучника насочени нагоре. Фото: Tom's Guide"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "А Atmos во самиот телевизор?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Многу телевизори пишуваат Dolby Atmos во спецификациите, но тоа најчесто значи дека го декодираат форматот, а не дека имаат звучници за висина. На пример, "
+            },
+            {
+              "text": "Sony BRAVIA 6 од 65 инчи",
+              "href": "/tv/sony/k65a65pb.cei"
+            },
+            {
+              "text": " според нашиот каталог поддржува Atmos, но има систем 2.0 со 20 вати. "
+            },
+            {
+              "text": "Samsung R95H од 65 инчи",
+              "href": "/tv/samsung/mre65r95hatxxh"
+            },
+            {
+              "text": " има 4.2.2 канали и 70 вати, што е многу поблиску до вистински ефект. Зошто тенките телевизори генерално звучат послабо, објаснивме во текстот "
+            },
+            {
+              "text": "Зошто новиот телевизор звучи полошо од стариот",
+              "href": "/edu/zosto-noviot-televizor-zvuci-polosho"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кога ти треба soundbar со Atmos"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Вреди ако:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "гледаш филмови и серии на Netflix со најскапиот пакет, на Disney+ или од 4K Blu-ray;"
+              }
+            ],
+            [
+              {
+                "text": "имаш рамен таван со нормална висина;"
+              }
+            ],
+            [
+              {
+                "text": "можеш да издвоиш за модел со најмалку 3.1.2 канали, а идеално 5.1.2 или повеќе, со одвоени задни звучници."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Не вреди ако:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "гледаш главно ТВ канали, спорт и YouTube;"
+              }
+            ],
+            [
+              {
+                "text": "таванот е висок, кос или неправилен;"
+              }
+            ],
+            [
+              {
+                "text": "имаш мал буџет. Евтините модели 2.0 или 2.1 со Atmos на кутијата речиси никогаш не даваат вистински звук од висина. Подобро е да земеш добар soundbar 3.1 со централен канал за јасен говор."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако проблемот ти е што не ги слушаш дијалозите, централниот канал е поважен од Atmos. Кога ќе го поврзеш soundbar-от, провери дали "
+            },
+            {
+              "text": "звукот доцни зад сликата",
+              "href": "/edu/lip-sync-zvukot-docni-zad-slikata"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Atmos додава звук од висина и работи со до 128 звучни објекти."
+              }
+            ],
+            [
+              {
+                "text": "Вистински Atmos бара звучници за висина: третата бројка во ознаката, како 3.1.2."
+              }
+            ],
+            [
+              {
+                "text": "Звучниците насочени нагоре најдобро работат под рамен таван висок 2,4 до 3,7 метри."
+              }
+            ],
+            [
+              {
+                "text": "Без содржина во Atmos нема ефект: на Netflix е само во најскапиот пакет."
+              }
+            ],
+            [
+              {
+                "text": "За ТВ канали и YouTube подобро плати за централен канал и јасен говор отколку за Atmos."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tom's Guide — Not everyone needs Dolby Atmos",
+                "href": "https://www.tomsguide.com/audio/soundbars/do-you-even-need-dolby-atmos-i-test-soundbars-for-a-living-and-heres-what-i-think"
+              }
+            ],
+            [
+              {
+                "text": "Sonos — What Is Dolby Atmos?",
+                "href": "https://www.sonos.com/en-gb/blog/what-is-dolby-atmos"
+              }
+            ],
+            [
+              {
+                "text": "Netflix Help Center — Dolby Atmos on Netflix",
+                "href": "https://help.netflix.com/en/node/64066"
+              }
+            ],
+            [
+              {
+                "text": "Digital Trends — How to get Dolby Atmos on Netflix",
+                "href": "https://www.digitaltrends.com/home-theater/how-to-get-dolby-atmos-on-netflix/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Логото Dolby Atmos денес го има на речиси секој soundbar, па дури и на телевизори со два мали звучника од по 10 вати. Тоа не значи дека сите звучат исто. Atmos е формат што на звукот му додава висина, па хеликоптерот навистина звучи како да лета над тебе. За да го чуеш тоа, ти требаат три работи: soundbar што навистина може да го прикаже, соба што му одговара и филмови или серии што се снимени во Atmos. Ако фали една од нив, ќе платиш за лого.",
+        "Dolby го претстави Atmos во 2012 година, прво во кината, со анимираниот филм Brave на Pixar. Класичниот опкружувачки (surround) звук, како 5.1 или 7.1, е поделен на фиксен број канали околу тебе, на висина на ушите. Atmos додава трета димензија, висина, и работи со „звучни објекти“. Тонскиот мајстор може да постави до 128 одделни звуци во просторот и да ги движи, а уредот дома ги распоредува според звучниците што ги имаш.",
+        "Ознаката на soundbar-от кажува колку канали има:",
+        "Така 3.1.2 значи три канали напред, субвуфер и два канали за висина. 5.1.2 додава и два задни. JBL Bar 1300X има 11.1.4. Ако третата бројка ја нема, на пример 2.0 или 3.1, тој soundbar нема вистински звучници за висина, па Atmos е само виртуелен.",
+        "Има три начини soundbar да создаде звук од висина:",
+        "Важно е каков таван имаш. Tom's Guide наведува дека звучниците насочени нагоре најдобро работат под рамен таван висок околу 2,4 до 3,7 метри. Ако таванот е многу висок или кос, како во мансарда, ефектот речиси исчезнува.",
+        "Soundbar-от може да прикаже Atmos само ако го добие. На Netflix, според нивната страница за помош, Atmos го добиваш само со пакет што поддржува Ultra HD, односно најскапиот, и само кај избрани филмови и серии. Atmos има и на Disney+, Apple TV+ и Amazon Prime Video, но условите зависат од пакетот и од земјата. Најквалитетен Atmos звук имаат 4K Blu-ray дисковите, иако не секој диск го има.",
+        "ТВ каналите и повеќето YouTube видеа немаат Atmos. Ако најмногу гледаш вести, спорт преку кабелска и YouTube, Atmos речиси нема да го слушнеш.",
+        "За Atmos од телевизорот до soundbar-от ти треба HDMI кабел и приклучок ARC или eARC. Оптичкиот кабел нема доволен капацитет за Atmos. eARC е подобар, бидејќи може да пренесе и звук без компресија од Blu-ray. Како да ги поврзеш, во водичот ARC и eARC.",
+        "Многу телевизори пишуваат Dolby Atmos во спецификациите, но тоа најчесто значи дека го декодираат форматот, а не дека имаат звучници за висина. На пример, Sony BRAVIA 6 од 65 инчи според нашиот каталог поддржува Atmos, но има систем 2.0 со 20 вати. Samsung R95H од 65 инчи има 4.2.2 канали и 70 вати, што е многу поблиску до вистински ефект. Зошто тенките телевизори генерално звучат послабо, објаснивме во текстот Зошто новиот телевизор звучи полошо од стариот.",
+        "Вреди ако:",
+        "Не вреди ако:",
+        "Ако проблемот ти е што не ги слушаш дијалозите, централниот канал е поважен од Atmos. Кога ќе го поврзеш soundbar-от, провери дали звукот доцни зад сликата."
+      ]
+    },
+    {
+      "id": "filmmaker-mode-koga-da-go-vklucis",
+      "slug": "filmmaker-mode-koga-da-go-vklucis",
+      "title": "Filmmaker Mode: што е и кога да го вклучиш",
+      "excerpt": "Filmmaker Mode ги исклучува вештачките подобрувања на сликата и го прикажува филмот онака како што е снимен. Кога вреди да го вклучиш, а кога не.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-04",
+      "publishAt": "2027-01-04 08:00",
+      "readTime": 5,
+      "image": "/images/edu/filmmaker-mode-koga-da-go-vklucis.webp",
+      "imageCaption": "Претставувањето на Filmmaker Mode од UHD Alliance, со логото на екран и на сцената. Фото: What Hi-Fi / Future",
+      "imageCandidates": [
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.webp",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.jpg",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.jpeg",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.png",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.avif",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.svg",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.jpg.jpg",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.jpeg.jpeg",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.png.png",
+        "/images/edu/filmmaker-mode-koga-da-go-vklucis.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кога ќе го донесеш новиот телевизор дома, тој е наместен да изгледа најдобро во продавница: многу светол, со засилени бои, изострени рабови и движење што е мазно како во сапуница. Филмовите и сериите не се снимени да изгледаат така. Filmmaker Mode е режим на сликата што ги исклучува тие додатоци и ја прикажува содржината онака како што ја замислил режисерот. На повеќето нови телевизори е на едно-две кликања, но не е секогаш најдобриот избор."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е Filmmaker Mode"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Filmmaker Mode го создаде UHD Alliance, здружение на производители на телевизори, филмски студија и технолошки компании, во соработка со режисери. Според австралиската потрошувачка организација Choice, во развојот учествувале и Мартин Скорсезе и Кристофер Нолан."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Разликата од обичниот режим „Филм“ или „Кино“ е во тоа што Filmmaker Mode е стандард. Секој производител сам одлучува што значи неговиот режим „Кино“, а Filmmaker Mode кај сите брендови ги менува истите поставки. Сликата сепак нема да изгледа идентично на секој телевизор, затоа што панелот, осветленоста и обработката се различни."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што точно менува"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според UHD Alliance, Filmmaker Mode ги поставува следните вредности:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Мазно движење (motion smoothing): исклучено.",
+                "bold": true
+              },
+              {
+                "text": " Филмовите остануваат на 24 слики во секунда, без вештачки додадени слики меѓу нив."
+              }
+            ],
+            [
+              {
+                "text": "Острина: исклучена.",
+                "bold": true
+              },
+              {
+                "text": " Нема бели рабови околу предметите."
+              }
+            ],
+            [
+              {
+                "text": "Намалување шум: исклучено.",
+                "bold": true
+              },
+              {
+                "text": " Филмското зрно останува, а деталите не се размачкуваат."
+              }
+            ],
+            [
+              {
+                "text": "Други „подобрувања“ на сликата: исклучени.",
+                "bold": true
+              },
+              {
+                "text": " Тоа ги опфаќа динамичниот контраст и засилувањето на боите."
+              }
+            ],
+            [
+              {
+                "text": "Бела точка D65.",
+                "bold": true
+              },
+              {
+                "text": " Ова е стандардната температура на белата, па сликата ќе ти изгледа потопла, малку жолтеникава, ако си навикнат на ладна сина бела."
+              }
+            ],
+            [
+              {
+                "text": "Оригинален формат и број на слики во секунда.",
+                "bold": true
+              },
+              {
+                "text": " Сликата не се развлекува и не се сече по рабовите, освен ако содржината тоа не го бара."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/filmmaker-mode-koga-da-go-vklucis-meni-lg.webp",
+          "alt": "Мени за HDR режим на слика на LG телевизор со избрана опција Filmmaker Mode",
+          "caption": "Filmmaker Mode во менито за режими на слика на LG OLED телевизор. Фото: What Hi-Fi / Future"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Како да го вклучиш"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Filmmaker Mode може да се вклучи на три начини:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Рачно, од менито.",
+                "bold": true
+              },
+              {
+                "text": " Во поставките за слика, кај режимите како „Стандард“, „Живо“ и „Кино“, избери Filmmaker Mode."
+              }
+            ],
+            [
+              {
+                "text": "Со копче на далечинскиот,",
+                "bold": true
+              },
+              {
+                "text": " кај моделите што имаат посебно копче."
+              }
+            ],
+            [
+              {
+                "text": "Автоматски.",
+                "bold": true
+              },
+              {
+                "text": " Ако е вклучена опцијата за автоматско префрлување, телевизорот сам го вклучува режимот кога содржината го бара преку метаподатоци. Според Choice, меѓу стриминг услугите тоа досега го поддржувал Amazon Prime Video."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Режимот работи со стриминг, диск и ТВ програма, во SDR и HDR. Според Choice, кај Dolby Vision содржина наместо Filmmaker Mode се користи сличниот режим Dolby Vision Cinema. Повеќе за HDR форматите во водичот "
+            },
+            {
+              "text": "HDR10, HDR10+ и Dolby Vision",
+              "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кои телевизори го имаат"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според UHD Alliance, Filmmaker Mode го поддржуваат LG, Samsung, Panasonic, Philips (TP Vision), Hisense и Vizio, но не секој модел. Choice во 2024 наведе дека Sony и TCL го немаат и користат свои режими за филм. Пред купување провери ја страницата на производителот за точниот модел. Некои постари телевизори го добиле со ажурирање на софтверот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пример од нашите продавници е "
+            },
+            {
+              "text": "LG C6 од 55 инчи",
+              "href": "/tv/lg/55c61la"
+            },
+            {
+              "text": ", кој го има Filmmaker Mode и на 19 декември 2026 во Нептун чинеше 74.999 денари."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/filmmaker-mode-koga-da-go-vklucis-logo-ekran.webp",
+          "alt": "Логото на Filmmaker Mode на екран на телевизор пред небо со ѕвезди",
+          "caption": "Filmmaker Mode е стандард на UHD Alliance што го поддржуваат повеќе брендови. Фото: What Hi-Fi / Future"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кога да го вклучиш"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Филмови и квалитетни серии навечер.",
+                "bold": true
+              },
+              {
+                "text": " Режимот е направен за темна или затемнета соба, слична на кино."
+              }
+            ],
+            [
+              {
+                "text": "Темни сцени што изгледаат премногу темни или „изгорени“ во другите режими.",
+                "bold": true
+              },
+              {
+                "text": " Filmmaker Mode често ги враќа деталите во сенките."
+              }
+            ],
+            [
+              {
+                "text": "Кога сакаш да видиш како телевизорот навистина изгледа.",
+                "bold": true
+              },
+              {
+                "text": " What Hi-Fi го користи како почетна точка во своите тестови, затоа што е брз пат до прилично точна слика без професионална калибрација."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кога подобро не"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Спорт.",
+                "bold": true
+              },
+              {
+                "text": " Фудбалот и брзите сцени изгледаат подобро со режимот за спорт или со малку мазно движење."
+              }
+            ],
+            [
+              {
+                "text": "Игри.",
+                "bold": true
+              },
+              {
+                "text": " За конзола користи го режимот за игри, кој го намалува доцнењето. Поставките за PlayStation ги објаснивме во текстот "
+              },
+              {
+                "text": "PS5 на телевизор",
+                "href": "/edu/ps5-na-televizor-najdobri-postavki"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Многу светла соба преку ден.",
+                "bold": true
+              },
+              {
+                "text": " Filmmaker Mode е потемен, па во сончева дневна соба сликата може да изгледа бледа."
+              }
+            ],
+            [
+              {
+                "text": "Поевтини телевизори без добар контраст.",
+                "bold": true
+              },
+              {
+                "text": " Според What Hi-Fi, на телевизор без HDR и со слаб контраст режимот може да изгледа сиво и рамно."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Ако ти изгледа чудно"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најчестите поплаки се дека сликата е премногу темна, жолтеникава и зрнеста. Тоа е делумно навика: ако со години гледаш во „Живо“, точната слика ти изгледа погрешно. Choice препорачува да гледаш неколку филмови пред да одлучиш."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Втората поплака е треперењето при бавно панорамско снимање, затоа што мазното движење е исклучено. Ако тоа ти пречи, вклучи го мазното движење на најниското ниво, а останатото остави го како во Filmmaker Mode. Повеќе за треперењето кај содржини со 24 и 25 слики во секунда прочитај во текстот за "
+            },
+            {
+              "text": "фирмверот што препознава тестови",
+              "href": "/novosti/rtings-televizori-firmver-testovi"
+            },
+            {
+              "text": ". Другите поставки што вреди да ги провериш на нов телевизор ги собравме во водичот "
+            },
+            {
+              "text": "Исклучи ги овие 5 поставки",
+              "href": "/edu/iskluci-gi-ovie-postavki-na-noviot-televizor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Filmmaker Mode е стандард на UHD Alliance што ги исклучува мазното движење, острината и намалувањето шум."
+              }
+            ],
+            [
+              {
+                "text": "Белата е D65, па сликата е потопла и потемна од режимот „Стандард“."
+              }
+            ],
+            [
+              {
+                "text": "Најдобар е за филмови и серии во затемнета соба, не за спорт и игри."
+              }
+            ],
+            [
+              {
+                "text": "Го имаат LG, Samsung, Panasonic, Philips, Hisense и Vizio, не секој модел. Според Choice, Sony и TCL користат свои режими."
+              }
+            ],
+            [
+              {
+                "text": "Ако движењето трепери, вклучи мазно движење на најниско ниво во рамките на Filmmaker Mode."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "UHD Alliance — Filmmaker Mode FAQ",
+                "href": "https://filmmakermode.com/faq/"
+              }
+            ],
+            [
+              {
+                "text": "What Hi-Fi — Filmmaker Mode: what is it? Is it any good and should you turn it on?",
+                "href": "https://www.whathifi.com/advice/what-is-filmmaker-mode-is-it-any-good-and-should-you-turn-it-on"
+              }
+            ],
+            [
+              {
+                "text": "Choice — Filmmaker Mode explained",
+                "href": "https://www.choice.com.au/electronics-and-technology/home-entertainment/tvs-and-projectors/articles/filmmaker-mode-explained"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Кога ќе го донесеш новиот телевизор дома, тој е наместен да изгледа најдобро во продавница: многу светол, со засилени бои, изострени рабови и движење што е мазно како во сапуница. Филмовите и сериите не се снимени да изгледаат така. Filmmaker Mode е режим на сликата што ги исклучува тие додатоци и ја прикажува содржината онака како што ја замислил режисерот. На повеќето нови телевизори е на едно-две кликања, но не е секогаш најдобриот избор.",
+        "Filmmaker Mode го создаде UHD Alliance, здружение на производители на телевизори, филмски студија и технолошки компании, во соработка со режисери. Според австралиската потрошувачка организација Choice, во развојот учествувале и Мартин Скорсезе и Кристофер Нолан.",
+        "Разликата од обичниот режим „Филм“ или „Кино“ е во тоа што Filmmaker Mode е стандард. Секој производител сам одлучува што значи неговиот режим „Кино“, а Filmmaker Mode кај сите брендови ги менува истите поставки. Сликата сепак нема да изгледа идентично на секој телевизор, затоа што панелот, осветленоста и обработката се различни.",
+        "Според UHD Alliance, Filmmaker Mode ги поставува следните вредности:",
+        "Filmmaker Mode може да се вклучи на три начини:",
+        "Режимот работи со стриминг, диск и ТВ програма, во SDR и HDR. Според Choice, кај Dolby Vision содржина наместо Filmmaker Mode се користи сличниот режим Dolby Vision Cinema. Повеќе за HDR форматите во водичот HDR10, HDR10+ и Dolby Vision.",
+        "Според UHD Alliance, Filmmaker Mode го поддржуваат LG, Samsung, Panasonic, Philips (TP Vision), Hisense и Vizio, но не секој модел. Choice во 2024 наведе дека Sony и TCL го немаат и користат свои режими за филм. Пред купување провери ја страницата на производителот за точниот модел. Некои постари телевизори го добиле со ажурирање на софтверот.",
+        "Пример од нашите продавници е LG C6 од 55 инчи, кој го има Filmmaker Mode и на 19 декември 2026 во Нептун чинеше 74.999 денари.",
+        "Најчестите поплаки се дека сликата е премногу темна, жолтеникава и зрнеста. Тоа е делумно навика: ако со години гледаш во „Живо“, точната слика ти изгледа погрешно. Choice препорачува да гледаш неколку филмови пред да одлучиш.",
+        "Втората поплака е треперењето при бавно панорамско снимање, затоа што мазното движење е исклучено. Ако тоа ти пречи, вклучи го мазното движење на најниското ниво, а останатото остави го како во Filmmaker Mode. Повеќе за треперењето кај содржини со 24 и 25 слики во секунда прочитај во текстот за фирмверот што препознава тестови. Другите поставки што вреди да ги провериш на нов телевизор ги собравме во водичот Исклучи ги овие 5 поставки."
+      ]
+    },
+    {
+      "id": "lip-sync-zvukot-docni-zad-slikata",
+      "slug": "lip-sync-zvukot-docni-zad-slikata",
+      "title": "Звукот доцни зад сликата? Како да го поправиш lip sync",
+      "excerpt": "Устите се мрдаат, а зборовите доаѓаат подоцна? Од каде доаѓа доцнењето на звукот кај телевизор и soundbar и кои поставки да ги провериш по ред.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-04",
+      "publishAt": "2027-01-04 14:00",
+      "readTime": 5,
+      "image": "/images/edu/lip-sync-zvukot-docni-zad-slikata.webp",
+      "imageCaption": "Samsung soundbar поврзан со телевизор во дневна соба. Фото: Samsung",
+      "imageCandidates": [
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.webp",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.jpg",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.jpeg",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.png",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.avif",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.svg",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.jpg.jpg",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.jpeg.jpeg",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.png.png",
+        "/images/edu/lip-sync-zvukot-docni-zad-slikata.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најчесто го забележуваш на вестите или во филм со многу дијалози: устите на актерите се мрдаат, а зборовите доаѓаат малку подоцна. Тоа е проблем со lip sync, односно усогласеноста на звукот и сликата. Доцнење од неколку десетици милисекунди е доволно мозокот да го забележи и гледањето да стане напорно. Добрата вест е дека во повеќето случаи причината е во поставките или во начинот на поврзување, а не во дефект."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто звукот доцни"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Телевизорот и звучниците обработуваат слика и звук одделно, и секоја обработка трае. Кога звукот излегува од звучниците на самиот телевизор, тој може да ги усогласи двете. Проблемот најчесто настанува кога ќе приклучиш soundbar, што многумина го прават токму затоа што "
+            },
+            {
+              "text": "новиот телевизор звучи полошо од стариот",
+              "href": "/edu/zosto-noviot-televizor-zvuci-polosho"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според PopSci, кога гледаш филм на Netflix или Blu-ray, звукот е кодиран во формат како Dolby Digital или DTS. Ако телевизорот го праќа таков сигнал до soundbar-от, soundbar-от мора да го декодира, а тоа трае. Телевизорот не знае точно колку, па сликата стигнува на екранот пред звукот. Формати со повеќе канали, како Dolby Atmos, може да бараат уште повеќе време. Секоја дополнителна обработка, како режим за виртуелен опкружувачки звук или засилување на дијалогот, додава уште неколку милисекунди."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung наведува уште две причини: самиот емитувач, кога доцнењето постои само на одредени канали, и надворешниот уред, на пример кутијата за IPTV, кога сигналот поминува преку неа."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Чекор 1: најди каде е проблемот"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да менуваш поставки, утврди дали доцнењето е секаде или само на едно место."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Пушти YouTube или Netflix од апликацијата на телевизорот.",
+                "bold": true
+              },
+              {
+                "text": " Samsung го препорачува ова како прв тест. Ако таму нема доцнење, проблемот е во изворот: ТВ каналот, кутијата или филмот од USB."
+              }
+            ],
+            [
+              {
+                "text": "Пробај со звучниците на телевизорот.",
+                "bold": true
+              },
+              {
+                "text": " Ако доцнењето исчезне кога го исклучиш soundbar-от, причината е во врската меѓу нив."
+              }
+            ],
+            [
+              {
+                "text": "Провери само еден канал.",
+                "bold": true
+              },
+              {
+                "text": " Ако доцни само еден ТВ канал, најверојатно е проблем кај емитувачот и тука не можеш многу да направиш."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Чекор 2: подеси го доцнењето во менито"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Повеќето телевизори и soundbar-и имаат поставка за усогласување на звукот. Името се разликува по бренд:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung:",
+                "bold": true
+              },
+              {
+                "text": " Settings → All Settings → Sound → Expert Settings → Digital Output Audio Delay. Со лизгачот го зголемуваш доцнењето на звукот. Samsung наведува дека оваа поставка работи само кога уредот е поврзан преку HDMI eARC или оптички кабел (SPDIF)."
+              }
+            ],
+            [
+              {
+                "text": "LG и Sony:",
+                "bold": true
+              },
+              {
+                "text": " поставката е во менито за звук и обично се вика AV Sync или A/V Sync. Точното место зависи од моделот и верзијата на софтверот."
+              }
+            ],
+            [
+              {
+                "text": "Soundbar:",
+                "bold": true
+              },
+              {
+                "text": " многу soundbar-и имаат своја поставка за lip sync или AV Sync, во апликацијата или на далечинскиот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/lip-sync-zvukot-docni-zad-slikata-samsung-meni.webp",
+          "alt": "Менито Expert Settings на Samsung телевизор со поставката Digital Output Audio Delay",
+          "caption": "Поставката Digital Output Audio Delay на Samsung телевизор од 2025. Фото: Samsung"
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Има една замка. PopSci наведува дека многу уреди дозволуваат само дополнително да го задоцниш звукот. Тоа помага кога звукот оди "
+            },
+            {
+              "text": "пред",
+              "bold": true
+            },
+            {
+              "text": " сликата, но не и кога веќе доцни. Затоа, ако подесувањето не помага, оди на следниот чекор."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Чекор 3: исклучи ја дополнителната обработка"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Исклучи ги сите функции што го менуваат звукот или сликата:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "на soundbar-от: еквилајзер, режими како „Филм“ или „Спорт“, засилување на дијалогот, изедначување на гласноста и виртуелен 3D звук;"
+              }
+            ],
+            [
+              {
+                "text": "на телевизорот: изедначување на движењето (motion smoothing) и другите силни обработки на сликата."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според PopSci, по ова доцнењето често значително се намалува или исчезнува."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Чекор 4: смени го форматот на звукот"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во поставките за звук на телевизорот побарај го форматот на дигиталниот излез. Ако е поставен на Bitstream, Passthrough или Auto, пробај со "
+            },
+            {
+              "text": "PCM",
+              "bold": true
+            },
+            {
+              "text": ". Тогаш телевизорот сам го декодира звукот и подобро го усогласува со сликата."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Цената е тоа што може да го изгубиш опкружувачкиот звук. Ако soundbar-от има 5.1 канали или Dolby Atmos, со PCM најчесто ќе добиеш само стерео. Кај soundbar од два канали тоа не е проблем. За тоа кога Atmos навистина има смисла, прочитај го текстот "
+            },
+            {
+              "text": "Dolby Atmos дома: дали ти треба soundbar со Atmos",
+              "href": "/edu/dolby-atmos-soundbar-dali-ti-treba"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/lip-sync-zvukot-docni-zad-slikata-zvuk-poddeska.webp",
+          "alt": "Главното мени Settings на Samsung телевизор со избрано Sound",
+          "caption": "Поставките за звук на Samsung телевизор, од каде почнува подесувањето. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Чекор 5: смени го начинот на поврзување"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Користи eARC, ако го имаш.",
+              "bold": true
+            },
+            {
+              "text": " Новата HDMI спецификација содржи протокол што уредите го користат за меѓусебно да си кажат колкаво доцнење внесуваат, особено кога сигналот минува преку soundbar или ресивер. Поврзи го soundbar-от на HDMI приклучокот означен со eARC. Разликата меѓу ARC и eARC ја објаснуваме во текстот "
+            },
+            {
+              "text": "ARC и eARC: како да поврзеш soundbar",
+              "href": "/edu/arc-earc-povrzuvanje-soundbar"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Приклучи го изворот директно во soundbar-от.",
+              "bold": true
+            },
+            {
+              "text": " Ако soundbar-от има HDMI влез, поврзи ја конзолата или кутијата во него, а од soundbar-от до телевизорот. Тогаш soundbar-от ја пушта сликата дури откако ќе го обработи звукот. Недостаток е што повеќето soundbar-и имаат само еден HDMI влез."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Bluetooth слушалки и звучници"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung е директен: не постојат поставки што го решаваат доцнењето кај Bluetooth и безжични звучници, бидејќи безжичниот пренос е побавен. Ако ти треба безжичен звук без доцнење, побарај слушалки со сопствен предавател или со Bluetooth со мало доцнење, што телевизорот мора да го поддржува."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Совети при купување"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ако купуваш soundbar, провери дали има HDMI eARC, а не само оптички влез."
+              }
+            ],
+            [
+              {
+                "text": "Пред купување побарај во упатството дали може да се подеси доцнењето во двете насоки."
+              }
+            ],
+            [
+              {
+                "text": "Ако често играш, исклучи ја обработката на звукот и вклучи го режимот за игри, кој е опишан во водичот "
+              },
+              {
+                "text": "PS5 на телевизор: најдобри поставки",
+                "href": "/edu/ps5-na-televizor-najdobri-postavki"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Доцнењето најчесто доаѓа од декодирање на звукот во soundbar-от и од дополнителната обработка."
+              }
+            ],
+            [
+              {
+                "text": "Прво провери со апликација на телевизорот и со неговите звучници за да видиш каде е проблемот."
+              }
+            ],
+            [
+              {
+                "text": "Кај Samsung поставката е Digital Output Audio Delay и работи само преку eARC или оптички кабел."
+              }
+            ],
+            [
+              {
+                "text": "Форматот PCM често го решава проблемот, но може да го изгуби опкружувачкиот звук."
+              }
+            ],
+            [
+              {
+                "text": "Кај Bluetooth звучниците доцнењето не може да се поправи со поставка."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung — Audio Delays on your TV",
+                "href": "https://www.samsung.com/au/support/tv-audio-video/Audio-delay-on-tv"
+              }
+            ],
+            [
+              {
+                "text": "PopSci — How to fix the annoying audio delay on your soundbar",
+                "href": "https://www.popsci.com/story/diy/fix-audio-delay-soundbar-tv/"
+              }
+            ],
+            [
+              {
+                "text": "HDMI Licensing Administrator — HDMI 2.1 спецификација",
+                "href": "https://www.hdmi.org/spec/hdmi2_1"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Најчесто го забележуваш на вестите или во филм со многу дијалози: устите на актерите се мрдаат, а зборовите доаѓаат малку подоцна. Тоа е проблем со lip sync, односно усогласеноста на звукот и сликата. Доцнење од неколку десетици милисекунди е доволно мозокот да го забележи и гледањето да стане напорно. Добрата вест е дека во повеќето случаи причината е во поставките или во начинот на поврзување, а не во дефект.",
+        "Телевизорот и звучниците обработуваат слика и звук одделно, и секоја обработка трае. Кога звукот излегува од звучниците на самиот телевизор, тој може да ги усогласи двете. Проблемот најчесто настанува кога ќе приклучиш soundbar, што многумина го прават токму затоа што новиот телевизор звучи полошо од стариот.",
+        "Според PopSci, кога гледаш филм на Netflix или Blu-ray, звукот е кодиран во формат како Dolby Digital или DTS. Ако телевизорот го праќа таков сигнал до soundbar-от, soundbar-от мора да го декодира, а тоа трае. Телевизорот не знае точно колку, па сликата стигнува на екранот пред звукот. Формати со повеќе канали, како Dolby Atmos, може да бараат уште повеќе време. Секоја дополнителна обработка, како режим за виртуелен опкружувачки звук или засилување на дијалогот, додава уште неколку милисекунди.",
+        "Samsung наведува уште две причини: самиот емитувач, кога доцнењето постои само на одредени канали, и надворешниот уред, на пример кутијата за IPTV, кога сигналот поминува преку неа.",
+        "Пред да менуваш поставки, утврди дали доцнењето е секаде или само на едно место.",
+        "Повеќето телевизори и soundbar-и имаат поставка за усогласување на звукот. Името се разликува по бренд:",
+        "Има една замка. PopSci наведува дека многу уреди дозволуваат само дополнително да го задоцниш звукот. Тоа помага кога звукот оди пред сликата, но не и кога веќе доцни. Затоа, ако подесувањето не помага, оди на следниот чекор.",
+        "Исклучи ги сите функции што го менуваат звукот или сликата:",
+        "Според PopSci, по ова доцнењето често значително се намалува или исчезнува.",
+        "Во поставките за звук на телевизорот побарај го форматот на дигиталниот излез. Ако е поставен на Bitstream, Passthrough или Auto, пробај со PCM. Тогаш телевизорот сам го декодира звукот и подобро го усогласува со сликата.",
+        "Цената е тоа што може да го изгубиш опкружувачкиот звук. Ако soundbar-от има 5.1 канали или Dolby Atmos, со PCM најчесто ќе добиеш само стерео. Кај soundbar од два канали тоа не е проблем. За тоа кога Atmos навистина има смисла, прочитај го текстот Dolby Atmos дома: дали ти треба soundbar со Atmos.",
+        "Користи eARC, ако го имаш. Новата HDMI спецификација содржи протокол што уредите го користат за меѓусебно да си кажат колкаво доцнење внесуваат, особено кога сигналот минува преку soundbar или ресивер. Поврзи го soundbar-от на HDMI приклучокот означен со eARC. Разликата меѓу ARC и eARC ја објаснуваме во текстот ARC и eARC: како да поврзеш soundbar.",
+        "Приклучи го изворот директно во soundbar-от. Ако soundbar-от има HDMI влез, поврзи ја конзолата или кутијата во него, а од soundbar-от до телевизорот. Тогаш soundbar-от ја пушта сликата дури откако ќе го обработи звукот. Недостаток е што повеќето soundbar-и имаат само еден HDMI влез.",
+        "Samsung е директен: не постојат поставки што го решаваат доцнењето кај Bluetooth и безжични звучници, бидејќи безжичниот пренос е побавен. Ако ти треба безжичен звук без доцнење, побарај слушалки со сопствен предавател или со Bluetooth со мало доцнење, што телевизорот мора да го поддржува."
+      ]
+    },
+    {
+      "id": "montiranje-televizor-na-zid",
+      "slug": "montiranje-televizor-na-zid",
+      "title": "Како да го монтираш телевизорот на ѕид: висина, носач и кабли",
+      "excerpt": "Центарот на екранот во висина на очите, вистински VESA носач и кабли без хаос. Практичен водич за монтирање телевизор на ѕид без грешки.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-04",
+      "publishAt": "2027-01-04 11:00",
+      "readTime": 5,
+      "image": "/images/edu/montiranje-televizor-na-zid.webp",
+      "imageCaption": "Монтер го порамнува телевизорот на ѕидот пред да го прицврсти. Фото: iStock / Bob Vila",
+      "imageCandidates": [
+        "/images/edu/montiranje-televizor-na-zid.webp",
+        "/images/edu/montiranje-televizor-na-zid.jpg",
+        "/images/edu/montiranje-televizor-na-zid.jpeg",
+        "/images/edu/montiranje-televizor-na-zid.png",
+        "/images/edu/montiranje-televizor-na-zid.avif",
+        "/images/edu/montiranje-televizor-na-zid.svg",
+        "/images/edu/montiranje-televizor-na-zid.jpg.jpg",
+        "/images/edu/montiranje-televizor-na-zid.jpeg.jpeg",
+        "/images/edu/montiranje-televizor-na-zid.png.png",
+        "/images/edu/montiranje-televizor-na-zid.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Телевизор на ѕид заштедува простор и изгледа уредно, но лошо монтиран ти дава болен врат, рефлексии од прозорецот и кабли што висат под екранот. Повеќето грешки се прават пред да се дупне првата дупка: телевизорот се качува превисоко, се купува носач што не одговара или не се мисли каде ќе одат каблите. Еве на што да внимаваш, по ред."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Висина: центарот на екранот во висина на очите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најважното правило е едноставно. Средината на екранот треба да биде приближно во висина на твоите очи кога седиш на местото од каде најчесто гледаш. Tom's Guide објаснува зошто: најголемиот дел од дејството е во средната третина на екранот, па токму таа треба да ти биде пред очите. Bob Vila како добра почетна вредност наведува околу 107 сантиметри од подот до центарот на екранот, но таа бројка важи за просечен кауч."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Како да ја пресметаш за твојата соба:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Седни на каучот и некој нека ја измери висината од подот до твоите очи."
+              }
+            ],
+            [
+              {
+                "text": "Тоа е висината на центарот на екранот."
+              }
+            ],
+            [
+              {
+                "text": "Одземи половина од висината на телевизорот и ќе ја добиеш висината на долниот раб."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако гледаш и од повисоки столчиња, на пример од шанк во отворена кујна, земи ја просечната висина или онаа од местото каде најмногу седиш. Здружението SMPTE препорачува главата да не ја креваш повеќе од 35 степени за да го видиш горниот раб на екранот. Ако телевизорот е над комода, остави 10 до 15 сантиметри меѓу нив. MediaMarkt додава дека телевизорите поголеми од 55 инчи е подобро да се монтираат малку пониско, за да не мора да гледаш нагоре кон горниот дел од екранот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Над камин не е добра идеја.",
+              "bold": true
+            },
+            {
+              "text": " Топлината и чадот можат да ја оштетат електрониката, а позицијата е превисока за вратот. Bob Vila предупредува и дека монтажата над камин може да ја поништи гаранцијата, па прочитај ги условите."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да ја одредиш висината, провери дали и дијагоналата е соодветна за растојанието, со помош на водичот "
+            },
+            {
+              "text": "колкав телевизор ти треба",
+              "href": "/edu/kolkav-televizor-za-tvojata-soba"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "VESA: стандардот за дупките на задната страна"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Речиси секој телевизор на задната страна има четири дупки со навој, распоредени во правоаголник. Растојанието меѓу нив се изразува во милиметри, на пример 200 × 200, 300 × 300 или 400 × 300. Тоа е стандардот VESA. Носачот мора да го поддржува токму тој распоред, а бројот го најдеш во упатството или во спецификацијата на телевизорот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За телевизори од 31 инч нагоре стандардот предвидува завртки M6 или M8. Должината е важна: кај M6 завртката треба да влезе најмалку 9, а најмногу 10 милиметри во телевизорот. Предолга завртка може да ја оштети внатрешноста, затоа користи ги завртките и дистанцерите што доаѓаат со носачот и не стегај со сила."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Внимавај и каде се дупките. Кај некои телевизори не се во средината, туку подолу, што го менува местото каде ќе го дупнеш ѕидот. Носивоста на носачот мора да е поголема од тежината на телевизорот без ногарките."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/montiranje-televizor-na-zid-vesa-nosac.webp",
+          "alt": "Телевизор прицврстен на ѕид со подвижен носач со рачка, гледан од задната страна",
+          "caption": "Подвижен носач прицврстен на VESA дупките на задната страна на телевизорот. Фото: Wikimedia Commons"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кој носач да избереш"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Фиксен:",
+                "bold": true
+              },
+              {
+                "text": " телевизорот е речиси прилепен до ѕидот. Најевтин и најуреден, но подоцна тешко се стига до приклучоците. Добар избор кога телевизорот е точно спроти каучот и на правилна висина."
+              }
+            ],
+            [
+              {
+                "text": "Навалувачки:",
+                "bold": true
+              },
+              {
+                "text": " екранот може да се наведне надолу неколку степени. Помага ако телевизорот мора да биде повисоко, на пример во спална соба, и намалува рефлексии од лустерот."
+              }
+            ],
+            [
+              {
+                "text": "Подвижен со рачка:",
+                "bold": true
+              },
+              {
+                "text": " телевизорот се извлекува од ѕидот и се врти лево-десно. Корисен е за агол во собата, за кауч во облик на „L“ или кога гледаш и од кујната. Бара најцврст ѕид, бидејќи рачката создава голема сила на завртките."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Tom's Guide, отстапување до околу 25 степени лево или десно од центарот е прифатливо. Подвижниот носач има најголема смисла кај LED телевизорите со VA панел, кај кои сликата бледнее кога гледаш од страна, за што пишувавме во текстот "
+            },
+            {
+              "text": "VA или IPS панел",
+              "href": "/edu/va-ili-ips-panel-televizor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каков е твојот ѕид"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред дупчење провери со детектор дали во ѕидот има електрични кабли или цевки, особено над и под приклучниците."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Бетон и полна тула:",
+                "bold": true
+              },
+              {
+                "text": " најсигурна подлога. Користи типли и завртки соодветни за тежината, обично оние што доаѓаат со носачот."
+              }
+            ],
+            [
+              {
+                "text": "Шуплива тула (блок):",
+                "bold": true
+              },
+              {
+                "text": " користи подолги типли наменети за шупливи материјали или хемиско анкерување."
+              }
+            ],
+            [
+              {
+                "text": "Гипс-картон:",
+                "bold": true
+              },
+              {
+                "text": " како што предупредува Tom's Guide, тежок телевизор може да ги извлече завртките од обичен гипс-картон. Прицврсти го носачот на металните профили во ѕидот или користи специјални типли за гипс-картон, и само за полесни телевизори."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако не си сигурен што има во ѕидот, ангажирај мајстор. Поправка на ѕид е поевтина од нов телевизор."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/montiranje-televizor-na-zid-dvajca.webp",
+          "alt": "Двајца монтери внимателно го качуваат телевизорот на носачот на ѕидот",
+          "caption": "Голем телевизор се качува на носачот во двајца. Фото: iStock / Bob Vila"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каблите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Каблите се причината поради која многу ѕидни монтажи изгледаат неуредно."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Најуредно решение:",
+                "bold": true
+              },
+              {
+                "text": " електричар да постави приклучница и цевка за кабли зад телевизорот. Не провлекувај обичен продолжен кабел низ ѕидот."
+              }
+            ],
+            [
+              {
+                "text": "Без штемање:",
+                "bold": true
+              },
+              {
+                "text": " канал за кабли во бојата на ѕидот, од телевизорот до комодата."
+              }
+            ],
+            [
+              {
+                "text": "Пред монтирање:",
+                "bold": true
+              },
+              {
+                "text": " приклучи ги сите HDMI кабли што ти требаат и остави еден резервен, бидејќи кај фиксен носач подоцна тешко ќе стигнеш до приклучоците. Ако имаш soundbar, провери кој HDMI приклучок е ARC или eARC, повеќе во текстот "
+              },
+              {
+                "text": "ARC и eARC",
+                "href": "/edu/arc-earc-povrzuvanje-soundbar"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Проветрување:",
+                "bold": true
+              },
+              {
+                "text": " не го затворај целосно просторот зад телевизорот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Чекори на денот на монтажата"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Нацртај ја позицијата на ѕидот со молив и провери ја со либела."
+              }
+            ],
+            [
+              {
+                "text": "Прицврсти ги рачките на носачот на телевизорот додека лежи со екранот надолу на мек покривач."
+              }
+            ],
+            [
+              {
+                "text": "Дупни и прицврсти ја плочата на ѕидот, повторно провери со либела."
+              }
+            ],
+            [
+              {
+                "text": "Телевизорот качи го во двајца, без притискање на екранот."
+              }
+            ],
+            [
+              {
+                "text": "Затегни ги безбедносните завртки на носачот, ако ги има."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тенките телевизори, како Samsung The Frame, доаѓаат со посебен носач за прилепување до ѕидот. За нив прочитај го текстот "
+            },
+            {
+              "text": "Samsung The Frame 2026",
+              "href": "/novosti/samsung-the-frame-2026-makedonija"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Центарот на екранот треба да е во висина на очите кога седиш, кај просечен кауч околу 107 см од подот."
+              }
+            ],
+            [
+              {
+                "text": "Провери го VESA распоредот и тежината на телевизорот пред да купиш носач."
+              }
+            ],
+            [
+              {
+                "text": "Фиксен носач за гледање однапред, навалувачки за повисока позиција, подвижен за агол и широк кауч."
+              }
+            ],
+            [
+              {
+                "text": "На гипс-картон прицврсти на профили или со специјални типли, а пред дупчење провери за кабли и цевки."
+              }
+            ],
+            [
+              {
+                "text": "Приклучи ги каблите пред монтажата и не го монтирај телевизорот над камин."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tom's Guide — Mounting your TV: Best viewing angle and height",
+                "href": "https://www.tomsguide.com/us/how-to-mount-tv,news-24719.html"
+              }
+            ],
+            [
+              {
+                "text": "Bob Vila — How High to Mount a TV",
+                "href": "https://www.bobvila.com/articles/how-high-to-mount-tv/"
+              }
+            ],
+            [
+              {
+                "text": "MediaMarkt — Best height for your TV",
+                "href": "https://www.mediamarkt.nl/en/content/tv-audio/televisions/best-height-for-your-tv"
+              }
+            ],
+            [
+              {
+                "text": "Wikipedia — VESA mount (Flat Display Mounting Interface)",
+                "href": "https://en.wikipedia.org/wiki/VESA_mount"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Телевизор на ѕид заштедува простор и изгледа уредно, но лошо монтиран ти дава болен врат, рефлексии од прозорецот и кабли што висат под екранот. Повеќето грешки се прават пред да се дупне првата дупка: телевизорот се качува превисоко, се купува носач што не одговара или не се мисли каде ќе одат каблите. Еве на што да внимаваш, по ред.",
+        "Најважното правило е едноставно. Средината на екранот треба да биде приближно во висина на твоите очи кога седиш на местото од каде најчесто гледаш. Tom's Guide објаснува зошто: најголемиот дел од дејството е во средната третина на екранот, па токму таа треба да ти биде пред очите. Bob Vila како добра почетна вредност наведува околу 107 сантиметри од подот до центарот на екранот, но таа бројка важи за просечен кауч.",
+        "Како да ја пресметаш за твојата соба:",
+        "Ако гледаш и од повисоки столчиња, на пример од шанк во отворена кујна, земи ја просечната висина или онаа од местото каде најмногу седиш. Здружението SMPTE препорачува главата да не ја креваш повеќе од 35 степени за да го видиш горниот раб на екранот. Ако телевизорот е над комода, остави 10 до 15 сантиметри меѓу нив. MediaMarkt додава дека телевизорите поголеми од 55 инчи е подобро да се монтираат малку пониско, за да не мора да гледаш нагоре кон горниот дел од екранот.",
+        "Над камин не е добра идеја. Топлината и чадот можат да ја оштетат електрониката, а позицијата е превисока за вратот. Bob Vila предупредува и дека монтажата над камин може да ја поништи гаранцијата, па прочитај ги условите.",
+        "Пред да ја одредиш висината, провери дали и дијагоналата е соодветна за растојанието, со помош на водичот колкав телевизор ти треба.",
+        "Речиси секој телевизор на задната страна има четири дупки со навој, распоредени во правоаголник. Растојанието меѓу нив се изразува во милиметри, на пример 200 × 200, 300 × 300 или 400 × 300. Тоа е стандардот VESA. Носачот мора да го поддржува токму тој распоред, а бројот го најдеш во упатството или во спецификацијата на телевизорот.",
+        "За телевизори од 31 инч нагоре стандардот предвидува завртки M6 или M8. Должината е важна: кај M6 завртката треба да влезе најмалку 9, а најмногу 10 милиметри во телевизорот. Предолга завртка може да ја оштети внатрешноста, затоа користи ги завртките и дистанцерите што доаѓаат со носачот и не стегај со сила.",
+        "Внимавај и каде се дупките. Кај некои телевизори не се во средината, туку подолу, што го менува местото каде ќе го дупнеш ѕидот. Носивоста на носачот мора да е поголема од тежината на телевизорот без ногарките.",
+        "Според Tom's Guide, отстапување до околу 25 степени лево или десно од центарот е прифатливо. Подвижниот носач има најголема смисла кај LED телевизорите со VA панел, кај кои сликата бледнее кога гледаш од страна, за што пишувавме во текстот VA или IPS панел.",
+        "Пред дупчење провери со детектор дали во ѕидот има електрични кабли или цевки, особено над и под приклучниците.",
+        "Ако не си сигурен што има во ѕидот, ангажирај мајстор. Поправка на ѕид е поевтина од нов телевизор.",
+        "Каблите се причината поради која многу ѕидни монтажи изгледаат неуредно.",
+        "Тенките телевизори, како Samsung The Frame, доаѓаат со посебен носач за прилепување до ѕидот. За нив прочитај го текстот Samsung The Frame 2026."
+      ]
+    },
+    {
+      "id": "hdmi-cec-anynet-simplink-bravia-sync",
+      "slug": "hdmi-cec-anynet-simplink-bravia-sync",
+      "title": "HDMI-CEC објаснето: Anynet+, SimpLink и BRAVIA Sync",
+      "excerpt": "HDMI-CEC ти дозволува со еден далечински да ги контролираш телевизорот, soundbar-от и конзолата. Каде се вклучува кај Samsung, LG, Sony и Philips.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 20:00",
+      "readTime": 4,
+      "image": "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.webp",
+      "imageCaption": "HDMI кабел приклучен во задниот дел на телевизор. Фото: Engadget / Shutterstock",
+      "imageCandidates": [
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.webp",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.jpg",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.jpeg",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.png",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.avif",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.svg",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.jpg.jpg",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.jpeg.jpeg",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.png.png",
+        "/images/edu/hdmi-cec-anynet-simplink-bravia-sync.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако твојот телевизор сам се пали кога ќе ја вклучиш конзолата или ако со далечинскиот од телевизорот ја менуваш јачината на soundbar-от, тоа е заслуга на HDMI-CEC. Тоа е функција што постои во HDMI стандардот уште од првата верзија, но секој производител ја крсти со свое име: Samsung ја вика Anynet+, LG SimpLink, Sony BRAVIA Sync, а Philips EasyLink. Кога работи, ти заштедува неколку далечински. Кога не работи, телевизорот почнува сам да менува влезови или soundbar-от престанува да реагира."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е HDMI-CEC"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "CEC значи Consumer Electronics Control. Тоа е посебна жица во секој HDMI кабел преку која уредите си праќаат команди: вклучи се, исклучи се, премини на овој влез, засили го звукот. Сликата и звукот одат по други жици во истиот кабел, па CEC не влијае на нивниот квалитет."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според HDMI спецификацијата, жицата за CEC мора да постои во секој приклучок, но производителот сам одлучува дали уредот ќе ја користи. CEC може да поврзе до 15 уреди и работи многу бавно, само 417 бита во секунда, што е доволно за кратки команди."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најкорисните функции се:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Вклучување со едно копче:",
+                "bold": true
+              },
+              {
+                "text": " ја вклучуваш конзолата или ТВ-кутијата, а телевизорот сам се пали и преминува на тој влез."
+              }
+            ],
+            [
+              {
+                "text": "Заедничко исклучување:",
+                "bold": true
+              },
+              {
+                "text": " го гасиш телевизорот, а со него и soundbar-от и плеерот."
+              }
+            ],
+            [
+              {
+                "text": "Јачина на звукот:",
+                "bold": true
+              },
+              {
+                "text": " далечинскиот од телевизорот ја контролира јачината на soundbar-от или засилувачот."
+              }
+            ],
+            [
+              {
+                "text": "Контрола на репродукција:",
+                "bold": true
+              },
+              {
+                "text": " со далечинскиот од телевизорот паузираш и премотуваш на Blu-ray плеер или ТВ-кутија."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Како се вика и каде се вклучува кај секој бренд"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung — Anynet+.",
+              "bold": true
+            },
+            {
+              "text": " Кај поновите модели оди во Поставки > Сите поставки > Поврзување > Менаџер на надворешни уреди и вклучи го Anynet+ (HDMI-CEC). Кај постарите модели истата опција е под Општо. Според Engadget, Samsung наведува дека првото поврзување со нов уред може да трае до две минути и дека Anynet+ контролира до 12 уреди."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/hdmi-cec-anynet-simplink-bravia-sync-samsung-anynet.webp",
+          "alt": "Мени на Samsung телевизор со вклучена опција Anynet+ (HDMI-CEC)",
+          "caption": "Менаџер на надворешни уреди кај Samsung, со вклучен Anynet+. Фото: Samsung / Engadget"
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG — SimpLink.",
+              "bold": true
+            },
+            {
+              "text": " Притисни го копчето за поставки, па Поврзување > Поставки за HDMI уреди и вклучи SIMPLINK (HDMI-CEC). Таму е и опцијата Auto Power Sync, која одредува дали телевизорот и уредот ќе се палат и гасат заедно. LG во самото мени предупредува дека однесувањето може да е различно ако уредот не е LG."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sony — BRAVIA Sync.",
+              "bold": true
+            },
+            {
+              "text": " Кај BRAVIA телевизорите со Google TV: Брзи поставки > Поставки > Канали и влезови > Надворешни влезови > Поставки за BRAVIA Sync > BRAVIA Sync control. Тука можеш одделно да ги исклучиш автоматското гаснење на уредите и автоматското палење на телевизорот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Philips — EasyLink.",
+              "bold": true
+            },
+            {
+              "text": " Опцијата е во поставките за општи или HDMI поставки, а точната патека зависи од тоа дали телевизорот работи на Google TV или на Titan OS. Ако не ја наоѓаш, пребарај „EasyLink“ во упатството за твојот модел."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "На конзолите исто така има посебно име. На PS5 опцијата е во Поставки > Систем > HDMI > Enable HDMI Device Link. Повеќе поставки за конзолата ќе најдеш во водичот "
+            },
+            {
+              "text": "PS5 на телевизор",
+              "href": "/edu/ps5-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/hdmi-cec-anynet-simplink-bravia-sync-lg-simplink.webp",
+          "alt": "Мени на LG телевизор со вклучена опција SIMPLINK (HDMI-CEC)",
+          "caption": "Опцијата SIMPLINK во менито на LG телевизор. Фото: LG / Home Cinema Guide"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Најчести проблеми"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Телевизорот сам се пали или менува влез.",
+              "bold": true
+            },
+            {
+              "text": " Најчест виновник е уред што праќа команда кога не треба, на пример конзола што се буди за ажурирање. Наместо целосно да го исклучиш CEC, исклучи го само автоматското палење на телевизорот, кај Sony „TV auto power on“, а кај LG Auto Power Sync."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Конзолата се гаси заедно со телевизорот.",
+              "bold": true
+            },
+            {
+              "text": " Ако игра или преземање треба да продолжи, исклучи го заедничкото гаснење кај телевизорот или на самата конзола."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Уредите од различни брендови не се разбираат.",
+              "bold": true
+            },
+            {
+              "text": " CEC е стандард, но производителите не мораат да ги поддржат сите команди. Samsung телевизор со Sony плеер обично работи, но не секогаш целосно. Пред купување на soundbar, провери дали е тестиран со твојот бренд телевизор."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Не работи ништо.",
+              "bold": true
+            },
+            {
+              "text": " Провери дали CEC е вклучен и на телевизорот и на уредот, рестартирај ги двата, пробај друг HDMI кабел и инсталирај ги ажурирањата на софтверот."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Внимавај пред да го исклучиш"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "CEC и звукот преку HDMI се поврзани. Ако soundbar-от е приклучен на ARC или eARC приклучокот, исклучувањето на CEC често значи дека звукот повеќе нема да оди до него или дека далечинскиот од телевизорот нема да ја менува јачината. Engadget наведува дека кај Samsung eARC работи само кога Anynet+ е вклучен. Повеќе за ова во водичот "
+            },
+            {
+              "text": "ARC и eARC: како да поврзеш soundbar",
+              "href": "/edu/arc-earc-povrzuvanje-soundbar"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако звукот е поврзан, но доцни зад сликата, причината не е CEC, туку обработката на звукот. Решенијата ги објаснуваме во текстот "
+            },
+            {
+              "text": "звукот доцни зад сликата",
+              "href": "/edu/lip-sync-zvukot-docni-zad-slikata"
+            },
+            {
+              "text": ". Ако пак телевизорот звучи слабо без soundbar, погледни "
+            },
+            {
+              "text": "зошто новиот телевизор звучи полошо",
+              "href": "/edu/zosto-noviot-televizor-zvuci-polosho"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Совет пред купување"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Сите поголеми брендови имаат CEC, па тоа не е причина да избереш еден телевизор пред друг. Важно е колку HDMI приклучоци има и кој е ARC или eARC. На пример, "
+            },
+            {
+              "text": "Samsung S90H од 65 инчи",
+              "href": "/tv/samsung/qe65s90haexxh"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "Sony BRAVIA 6 од 65 инчи",
+              "href": "/tv/sony/k65a65pb.cei"
+            },
+            {
+              "text": " имаат по четири HDMI приклучоци. Ако планираш soundbar, конзола и ТВ-кутија, четири приклучоци ќе ти бидат доволни без HDMI разделник."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HDMI-CEC е функција на HDMI што им дозволува на уредите да се контролираат меѓусебно."
+              }
+            ],
+            [
+              {
+                "text": "Samsung ја вика Anynet+, LG SimpLink, Sony BRAVIA Sync, а Philips EasyLink."
+              }
+            ],
+            [
+              {
+                "text": "Ако телевизорот сам се пали, исклучи го само автоматското палење, не целиот CEC."
+              }
+            ],
+            [
+              {
+                "text": "Без CEC soundbar-от на ARC или eARC често не работи како што треба."
+              }
+            ],
+            [
+              {
+                "text": "Уредите од различни брендови не секогаш ги поддржуваат сите команди."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Wikipedia — Consumer Electronics Control",
+                "href": "https://en.wikipedia.org/wiki/Consumer_Electronics_Control"
+              }
+            ],
+            [
+              {
+                "text": "Engadget — How to set up HDMI-CEC on your Samsung TV",
+                "href": "https://engadget.com/2252825/how-to-set-up-hdmi-cec-samsung-tv"
+              }
+            ],
+            [
+              {
+                "text": "Home Cinema Guide — What is HDMI-CEC, Anynet+ & SimpLink?",
+                "href": "https://www.the-home-cinema-guide.com/hdmi-cec-explained.html"
+              }
+            ],
+            [
+              {
+                "text": "Sony — Adjusting BRAVIA Sync settings",
+                "href": "https://helpguide.sony.net/tv/husltn2/v1/en-003/04-07_03.html"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Ако твојот телевизор сам се пали кога ќе ја вклучиш конзолата или ако со далечинскиот од телевизорот ја менуваш јачината на soundbar-от, тоа е заслуга на HDMI-CEC. Тоа е функција што постои во HDMI стандардот уште од првата верзија, но секој производител ја крсти со свое име: Samsung ја вика Anynet+, LG SimpLink, Sony BRAVIA Sync, а Philips EasyLink. Кога работи, ти заштедува неколку далечински. Кога не работи, телевизорот почнува сам да менува влезови или soundbar-от престанува да реагира.",
+        "CEC значи Consumer Electronics Control. Тоа е посебна жица во секој HDMI кабел преку која уредите си праќаат команди: вклучи се, исклучи се, премини на овој влез, засили го звукот. Сликата и звукот одат по други жици во истиот кабел, па CEC не влијае на нивниот квалитет.",
+        "Според HDMI спецификацијата, жицата за CEC мора да постои во секој приклучок, но производителот сам одлучува дали уредот ќе ја користи. CEC може да поврзе до 15 уреди и работи многу бавно, само 417 бита во секунда, што е доволно за кратки команди.",
+        "Најкорисните функции се:",
+        "Samsung — Anynet+. Кај поновите модели оди во Поставки > Сите поставки > Поврзување > Менаџер на надворешни уреди и вклучи го Anynet+ (HDMI-CEC). Кај постарите модели истата опција е под Општо. Според Engadget, Samsung наведува дека првото поврзување со нов уред може да трае до две минути и дека Anynet+ контролира до 12 уреди.",
+        "LG — SimpLink. Притисни го копчето за поставки, па Поврзување > Поставки за HDMI уреди и вклучи SIMPLINK (HDMI-CEC). Таму е и опцијата Auto Power Sync, која одредува дали телевизорот и уредот ќе се палат и гасат заедно. LG во самото мени предупредува дека однесувањето може да е различно ако уредот не е LG.",
+        "Sony — BRAVIA Sync. Кај BRAVIA телевизорите со Google TV: Брзи поставки > Поставки > Канали и влезови > Надворешни влезови > Поставки за BRAVIA Sync > BRAVIA Sync control. Тука можеш одделно да ги исклучиш автоматското гаснење на уредите и автоматското палење на телевизорот.",
+        "Philips — EasyLink. Опцијата е во поставките за општи или HDMI поставки, а точната патека зависи од тоа дали телевизорот работи на Google TV или на Titan OS. Ако не ја наоѓаш, пребарај „EasyLink“ во упатството за твојот модел.",
+        "На конзолите исто така има посебно име. На PS5 опцијата е во Поставки > Систем > HDMI > Enable HDMI Device Link. Повеќе поставки за конзолата ќе најдеш во водичот PS5 на телевизор.",
+        "Телевизорот сам се пали или менува влез. Најчест виновник е уред што праќа команда кога не треба, на пример конзола што се буди за ажурирање. Наместо целосно да го исклучиш CEC, исклучи го само автоматското палење на телевизорот, кај Sony „TV auto power on“, а кај LG Auto Power Sync.",
+        "Конзолата се гаси заедно со телевизорот. Ако игра или преземање треба да продолжи, исклучи го заедничкото гаснење кај телевизорот или на самата конзола.",
+        "Уредите од различни брендови не се разбираат. CEC е стандард, но производителите не мораат да ги поддржат сите команди. Samsung телевизор со Sony плеер обично работи, но не секогаш целосно. Пред купување на soundbar, провери дали е тестиран со твојот бренд телевизор.",
+        "Не работи ништо. Провери дали CEC е вклучен и на телевизорот и на уредот, рестартирај ги двата, пробај друг HDMI кабел и инсталирај ги ажурирањата на софтверот.",
+        "CEC и звукот преку HDMI се поврзани. Ако soundbar-от е приклучен на ARC или eARC приклучокот, исклучувањето на CEC често значи дека звукот повеќе нема да оди до него или дека далечинскиот од телевизорот нема да ја менува јачината. Engadget наведува дека кај Samsung eARC работи само кога Anynet+ е вклучен. Повеќе за ова во водичот ARC и eARC: како да поврзеш soundbar.",
+        "Ако звукот е поврзан, но доцни зад сликата, причината не е CEC, туку обработката на звукот. Решенијата ги објаснуваме во текстот звукот доцни зад сликата. Ако пак телевизорот звучи слабо без soundbar, погледни зошто новиот телевизор звучи полошо.",
+        "Сите поголеми брендови имаат CEC, па тоа не е причина да избереш еден телевизор пред друг. Важно е колку HDMI приклучоци има и кој е ARC или eARC. На пример, Samsung S90H од 65 инчи и Sony BRAVIA 6 од 65 инчи имаат по четири HDMI приклучоци. Ако планираш soundbar, конзола и ТВ-кутија, четири приклучоци ќе ти бидат доволни без HDMI разделник."
+      ]
+    },
+    {
+      "id": "hdr10-hdr10plus-dolby-vision-razlika",
+      "slug": "hdr10-hdr10plus-dolby-vision-razlika",
+      "title": "HDR10, HDR10+ и Dolby Vision: која е разликата и што да бараш",
+      "excerpt": "HDR10, HDR10+ и Dolby Vision ја носат истата HDR слика на различен начин. Што значи секој формат, што носи Dolby Vision 2 и што да бараш пред купување.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 11:00",
+      "readTime": 5,
+      "image": "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.webp",
+      "imageCaption": "Hisense телевизор прикажува демо за Dolby Vision 2 на саемот IFA. Фото: TechRadar / Future",
+      "imageCandidates": [
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.webp",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.jpg",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.jpeg",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.png",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.avif",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.svg",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.jpg.jpg",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.jpeg.jpeg",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.png.png",
+        "/images/edu/hdr10-hdr10plus-dolby-vision-razlika.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Речиси секој 4K телевизор денес на кутијата има ознака HDR, но под неа се кријат неколку различни формати: HDR10, HDR10+, Dolby Vision и HLG. Сите служат за истата цел, телевизорот да прикаже посветли светли делови, подлабоки сенки и побогати бои од обичната слика. Разликата е во тоа колку прецизни упатства телевизорот добива за тоа како да ја прикаже секоја сцена. Тоа е важно затоа што различни брендови поддржуваат различни формати, а различни стриминг-сервиси користат различни формати."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што всушност прави HDR"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Филмовите во HDR се мастерираат на професионални монитори што достигнуваат 1.000, 4.000 или повеќе нити. Твојот телевизор најчесто не може толку, па мора да одлучи како да ја „смести“ сликата во својот опсег на осветленост. Тој процес се вика tone mapping. За да го направи добро, телевизорот добива метаподатоци, придружни информации за тоа колку е светла сликата."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тука е главната поделба:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Статични метаподатоци:",
+                "bold": true
+              },
+              {
+                "text": " едно упатство за целиот филм."
+              }
+            ],
+            [
+              {
+                "text": "Динамични метаподатоци:",
+                "bold": true
+              },
+              {
+                "text": " посебно упатство за секоја сцена или кадар."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "HDR10: основата што ја има секој"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "HDR10 е отворен стандард без лиценца и го поддржува секој HDR телевизор, секој стриминг-сервис и секој 4K Blu-ray. Користи статични метаподатоци. Ако филмот има една многу светла сцена и многу темни сцени, телевизорот ги третира сите со истото упатство. Резултатот е често добар, но кај потемните сцени може да изгуби детали во сенките, а кај посветлите да ги „изгори“ светлите делови."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "HDR10+ и Dolby Vision: динамично, сцена по сцена"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Dolby Vision",
+              "bold": true
+            },
+            {
+              "text": " е претставен во 2014 година како прв HDR формат на пазарот. Користи динамични метаподатоци, а производителите плаќаат лиценца на Dolby. Го користат Netflix, Disney+ и Apple TV, како и најголем дел од 4K Blu-ray дисковите."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "HDR10+",
+              "bold": true
+            },
+            {
+              "text": " е одговорот на Samsung, развиен во 2017 со Panasonic и 20th Century Fox. Исто така користи динамични метаподатоци, но е без лиценца. Најголемиот сервис со HDR10+ е Prime Video."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Проблемот е што брендовите се поделени. Samsung никогаш не понудил Dolby Vision, па "
+            },
+            {
+              "text": "Samsung R95H",
+              "href": "/tv/samsung/mre65r95hatxxh"
+            },
+            {
+              "text": " во спецификациите има само HDR10 и HDR10+. LG и Sony, пак, не нудат HDR10+: "
+            },
+            {
+              "text": "LG G6",
+              "href": "/tv/lg/65%20g61%20lw"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "Sony BRAVIA 6",
+              "href": "/tv/sony/k65a65pb.cei"
+            },
+            {
+              "text": " имаат HDR10, HLG и Dolby Vision. Philips, Hisense, TCL и Panasonic најчесто ги поддржуваат и двата формата."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Што се случува ако телевизорот не го поддржува форматот на филмот? Ништо драматично. Секој Dolby Vision или HDR10+ наслов ја содржи и HDR10 верзијата, па телевизорот ја прикажува неа, само без динамичните упатства."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/hdr10-hdr10plus-dolby-vision-razlika-dolby-vision-2.webp",
+          "alt": "Знак Dolby Vision 2 is coming на штанд на саемот IFA",
+          "caption": "Dolby Vision 2 е најавен на саемот IFA во 2025. Фото: TechRadar / Future"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "HLG: HDR за телевизиските канали"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "HLG (Hybrid Log-Gamma) е формат развиен за телевизиско емитување. Нема метаподатоци и истиот сигнал може да се гледа и на обичен и на HDR телевизор. Го користат главно телевизиите и YouTube. Речиси сите телевизори го поддржуваат, па не е критериум за избор."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Новата генерација: Dolby Vision 2 и HDR10+ Advanced"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во 2026 двата табора добија нови верзии."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Dolby Vision 2",
+              "bold": true
+            },
+            {
+              "text": " има две нивоа. Обичното носи нов систем за обработка, Content Intelligence, кој препознава дали гледаш филм, спорт или игра, и лизгач за интензитет со кој ја прилагодуваш сликата на собата. Нивото "
+            },
+            {
+              "text": "Dolby Vision 2 Max",
+              "bold": true
+            },
+            {
+              "text": ", за поскапите модели, додава Authentic Motion, кој го намалува треперењето на движењето без ефектот на „сапунска опера“, и Light Sense 2, кој сликата ја прилагодува на светлината во собата. Hisense на 6 август 2026 почна да го испраќа преку ажурирање на моделите UX, UR9, UR8 и U7 за 2026, во Европа U7 Pro. TCL и Philips го ветија до крајот на 2026."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Важно ограничување: Dolby Vision 2 бара процесор MediaTek Pentonic 800 или понов, па нема да стигне на постари телевизори. Постоечките Dolby Vision наслови се прикажуваат подобро на новите модели, но содржини мастерирани специјално за Dolby Vision 2 се очекуваат најрано во 2027."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "HDR10+ Advanced",
+              "bold": true
+            },
+            {
+              "text": " е одговорот на Samsung, објавен на 4 август 2026 заедно со Prime Video. Носи посилно искористување на осветленоста на телевизорот и паметно измазнување на движењето, различно за спорт и за филм. Поддржан е на Samsung моделите за 2026. Според TechTimes, LG во 2026 не поддржува ниту еден од двата нови формата, а ниту еден телевизор не ги поддржува двата."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/hdr10-hdr10plus-dolby-vision-razlika-philips-oled.webp",
+          "alt": "Philips телевизор од линијата за 2026 со Ambilight светло на ѕидот во дневна соба",
+          "caption": "Philips ги поддржува HDR10+ и Dolby Vision, а најскапите модели за 2026 и Dolby Vision 2 Max. Фото: Philips / TP Vision"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за тебе"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Форматот е помалку важен од самиот телевизор. Евтин телевизор со Dolby Vision нема да изгледа подобро од добар телевизор што има само HDR10+, затоа што квалитетот на HDR најмногу зависи од осветленоста, контрастот и обработката. Затоа прво одлучи за технологијата, со помош на водичот "
+            },
+            {
+              "text": "OLED или Mini LED",
+              "href": "/edu/oled-ili-mini-led-sto-da-izberes"
+            },
+            {
+              "text": ", а потоа погледни ги форматите. Внимавај и на ознаките како „HDR 2000“ на кутијата, за кои пишувавме во текстот за "
+            },
+            {
+              "text": "триковите во спецификациите",
+              "href": "/edu/trikovi-vo-specifikaciite-na-televizorite"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Гледаш најмногу Netflix, Disney+ или Apple TV:",
+                "bold": true
+              },
+              {
+                "text": " Dolby Vision е поважен."
+              }
+            ],
+            [
+              {
+                "text": "Гледаш најмногу Prime Video:",
+                "bold": true
+              },
+              {
+                "text": " HDR10+ има предност."
+              }
+            ],
+            [
+              {
+                "text": "Сакаш сè:",
+                "bold": true
+              },
+              {
+                "text": " Philips, Hisense и TCL најчесто ги имаат и двата формата. На пример, "
+              },
+              {
+                "text": "Hisense 65UR8S",
+                "href": "/tv/hisense/65ur8s"
+              },
+              {
+                "text": ", од серијата што доби Dolby Vision 2 Max, на 19 декември 2026 чинеше 74.999 денари во Сетек и Нептун. Пред купување провери дали ажурирањето е достапно за европската верзија."
+              }
+            ],
+            [
+              {
+                "text": "За точна слика:",
+                "bold": true
+              },
+              {
+                "text": " вклучи Filmmaker Mode или Dolby Vision режимот наменет за темна соба, повеќе во текстот "
+              },
+              {
+                "text": "Filmmaker Mode: кога да го вклучиш",
+                "href": "/edu/filmmaker-mode-koga-da-go-vklucis"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HDR10 го има секој телевизор и користи едно упатство за целиот филм."
+              }
+            ],
+            [
+              {
+                "text": "Dolby Vision и HDR10+ даваат упатства за секоја сцена. Samsung нема Dolby Vision, а LG и Sony немаат HDR10+."
+              }
+            ],
+            [
+              {
+                "text": "Ако телевизорот не го поддржува форматот, филмот се прикажува во HDR10."
+              }
+            ],
+            [
+              {
+                "text": "Dolby Vision 2 бара нов процесор, а стигна на Hisense модели за 2026. Samsung одговори со HDR10+ Advanced."
+              }
+            ],
+            [
+              {
+                "text": "Квалитетот на телевизорот е поважен од бројот на формати."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TechRadar — Dolby Vision 2 HDR is now arriving on Hisense TVs",
+                "href": "https://www.techradar.com/televisions/dolby-vision-2-hdr-is-officially-arriving-on-certain-hisense-tvs"
+              }
+            ],
+            [
+              {
+                "text": "TechTimes — Dolby Vision 2 Lands on Hisense TVs",
+                "href": "https://www.techtimes.com/articles/323316/20260806/dolby-vision-2-lands-hisense-tvs-buying-samsung-hisense-now-picks-your-streaming-tier.htm"
+              }
+            ],
+            [
+              {
+                "text": "What Hi-Fi — I saw Dolby Vision 2 and HDR10+ Advanced back to back at CES 2026",
+                "href": "https://www.whathifi.com/tv-home-cinema/televisions/i-saw-the-future-of-hdr-at-ces-and-things-are-looking-bright-and-smooth-for-2026"
+              }
+            ],
+            [
+              {
+                "text": "What Hi-Fi — Philips 2026 TV lineup with Dolby Vision 2 Max",
+                "href": "https://www.whathifi.com/tv-home-cinema/televisions/philips-announces-an-all-new-tv-lineup-with-tandem-oled-rgb-mini-led-and-dolby-vision-2-max"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Речиси секој 4K телевизор денес на кутијата има ознака HDR, но под неа се кријат неколку различни формати: HDR10, HDR10+, Dolby Vision и HLG. Сите служат за истата цел, телевизорот да прикаже посветли светли делови, подлабоки сенки и побогати бои од обичната слика. Разликата е во тоа колку прецизни упатства телевизорот добива за тоа како да ја прикаже секоја сцена. Тоа е важно затоа што различни брендови поддржуваат различни формати, а различни стриминг-сервиси користат различни формати.",
+        "Филмовите во HDR се мастерираат на професионални монитори што достигнуваат 1.000, 4.000 или повеќе нити. Твојот телевизор најчесто не може толку, па мора да одлучи како да ја „смести“ сликата во својот опсег на осветленост. Тој процес се вика tone mapping. За да го направи добро, телевизорот добива метаподатоци, придружни информации за тоа колку е светла сликата.",
+        "Тука е главната поделба:",
+        "HDR10 е отворен стандард без лиценца и го поддржува секој HDR телевизор, секој стриминг-сервис и секој 4K Blu-ray. Користи статични метаподатоци. Ако филмот има една многу светла сцена и многу темни сцени, телевизорот ги третира сите со истото упатство. Резултатот е често добар, но кај потемните сцени може да изгуби детали во сенките, а кај посветлите да ги „изгори“ светлите делови.",
+        "Dolby Vision е претставен во 2014 година како прв HDR формат на пазарот. Користи динамични метаподатоци, а производителите плаќаат лиценца на Dolby. Го користат Netflix, Disney+ и Apple TV, како и најголем дел од 4K Blu-ray дисковите.",
+        "HDR10+ е одговорот на Samsung, развиен во 2017 со Panasonic и 20th Century Fox. Исто така користи динамични метаподатоци, но е без лиценца. Најголемиот сервис со HDR10+ е Prime Video.",
+        "Проблемот е што брендовите се поделени. Samsung никогаш не понудил Dolby Vision, па Samsung R95H во спецификациите има само HDR10 и HDR10+. LG и Sony, пак, не нудат HDR10+: LG G6 и Sony BRAVIA 6 имаат HDR10, HLG и Dolby Vision. Philips, Hisense, TCL и Panasonic најчесто ги поддржуваат и двата формата.",
+        "Што се случува ако телевизорот не го поддржува форматот на филмот? Ништо драматично. Секој Dolby Vision или HDR10+ наслов ја содржи и HDR10 верзијата, па телевизорот ја прикажува неа, само без динамичните упатства.",
+        "HLG (Hybrid Log-Gamma) е формат развиен за телевизиско емитување. Нема метаподатоци и истиот сигнал може да се гледа и на обичен и на HDR телевизор. Го користат главно телевизиите и YouTube. Речиси сите телевизори го поддржуваат, па не е критериум за избор.",
+        "Во 2026 двата табора добија нови верзии.",
+        "Dolby Vision 2 има две нивоа. Обичното носи нов систем за обработка, Content Intelligence, кој препознава дали гледаш филм, спорт или игра, и лизгач за интензитет со кој ја прилагодуваш сликата на собата. Нивото Dolby Vision 2 Max, за поскапите модели, додава Authentic Motion, кој го намалува треперењето на движењето без ефектот на „сапунска опера“, и Light Sense 2, кој сликата ја прилагодува на светлината во собата. Hisense на 6 август 2026 почна да го испраќа преку ажурирање на моделите UX, UR9, UR8 и U7 за 2026, во Европа U7 Pro. TCL и Philips го ветија до крајот на 2026.",
+        "Важно ограничување: Dolby Vision 2 бара процесор MediaTek Pentonic 800 или понов, па нема да стигне на постари телевизори. Постоечките Dolby Vision наслови се прикажуваат подобро на новите модели, но содржини мастерирани специјално за Dolby Vision 2 се очекуваат најрано во 2027.",
+        "HDR10+ Advanced е одговорот на Samsung, објавен на 4 август 2026 заедно со Prime Video. Носи посилно искористување на осветленоста на телевизорот и паметно измазнување на движењето, различно за спорт и за филм. Поддржан е на Samsung моделите за 2026. Според TechTimes, LG во 2026 не поддржува ниту еден од двата нови формата, а ниту еден телевизор не ги поддржува двата.",
+        "Форматот е помалку важен од самиот телевизор. Евтин телевизор со Dolby Vision нема да изгледа подобро од добар телевизор што има само HDR10+, затоа што квалитетот на HDR најмногу зависи од осветленоста, контрастот и обработката. Затоа прво одлучи за технологијата, со помош на водичот OLED или Mini LED, а потоа погледни ги форматите. Внимавај и на ознаките како „HDR 2000“ на кутијата, за кои пишувавме во текстот за триковите во спецификациите."
+      ]
+    },
+    {
+      "id": "kvantni-tocki-qled-objasnet",
+      "slug": "kvantni-tocki-qled-objasnet",
+      "title": "Quantum Dot објаснет: дали QLED е навистина подобар од обичен LED",
+      "excerpt": "QLED е LED телевизор со слој квантни точки. Како тие ги подобруваат боите, каде не помагаат и зошто ознаката QLED заврши и на суд.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 08:00",
+      "readTime": 5,
+      "image": "/images/edu/kvantni-tocki-qled-objasnet.webp",
+      "imageCaption": "TCL QLED телевизор на штанд на TCL. Фото: TechRadar",
+      "imageCandidates": [
+        "/images/edu/kvantni-tocki-qled-objasnet.webp",
+        "/images/edu/kvantni-tocki-qled-objasnet.jpg",
+        "/images/edu/kvantni-tocki-qled-objasnet.jpeg",
+        "/images/edu/kvantni-tocki-qled-objasnet.png",
+        "/images/edu/kvantni-tocki-qled-objasnet.avif",
+        "/images/edu/kvantni-tocki-qled-objasnet.svg",
+        "/images/edu/kvantni-tocki-qled-objasnet.jpg.jpg",
+        "/images/edu/kvantni-tocki-qled-objasnet.jpeg.jpeg",
+        "/images/edu/kvantni-tocki-qled-objasnet.png.png",
+        "/images/edu/kvantni-tocki-qled-objasnet.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "QLED е една од најчестите ознаки на телевизорите во нашите продавници, а често е и причина за повисока цена. Зад неа не стои посебен тип екран. QLED телевизорот е обичен LCD телевизор со LED позадинско светло, на кој е додаден слој квантни точки. Тој слој навистина може да даде посветли и позаситени бои, но не го решава секој проблем на LED телевизорите. Ознаката во последните две години заврши и пред судовите, па вреди да знаеш што всушност плаќаш."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што се квантните точки"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Квантните точки се ситни кристали од полупроводнички материјал, најчесто кадмиум селенид или индиум фосфид. Големи се од околу 2 до 10 нанометри, а нивната големина одредува која боја ќе ја светат. Поголемите точки светат црвено, помалите зелено."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај QLED телевизорот позадинското светло е сино. Таа сина светлина минува низ филм со квантни точки, кој дел од неа ја претвора во чиста црвена и чиста зелена. Од трите основни бои потоа се создаваат сите останати."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај обичниот LED телевизор позадинското светло е бело, а боите се добиваат со филтри што пропуштаат само еден дел од светлината. Остатокот се губи. Со квантните точки помалку светлина се губи, а боите што ги создаваат се почисти. Затоа QLED телевизорите обично имаат поширок опсег на бои и се посветли при иста потрошувачка."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/kvantni-tocki-qled-objasnet-sloevi.webp",
+          "alt": "Шема на слоевите кај QLED телевизор: Mini LED позадинско светло, слој квантни точки и LCD панел",
+          "caption": "Слоевите на Mini LED телевизор со квантни точки: позадинско светло, квантни точки и LCD панел. Фото: TCL"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде QLED помага"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Заситени бои при висока осветленост.",
+                "bold": true
+              },
+              {
+                "text": " Црвениот залез или зелената трева во HDR сцена остануваат полни, а не избледени."
+              }
+            ],
+            [
+              {
+                "text": "HDR содржина.",
+                "bold": true
+              },
+              {
+                "text": " Поширокиот опсег на бои подобро го користи она што Netflix, Disney+ и 4K Blu-ray го нудат."
+              }
+            ],
+            [
+              {
+                "text": "Светли соби.",
+                "bold": true
+              },
+              {
+                "text": " Поголемата осветленост помага сликата да не изгледа измиено кога има дневна светлина."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде QLED не помага"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Квантните точки ги менуваат боите, а не контрастот. Црната кај QLED телевизорот и понатаму зависи од типот на LCD панелот и од тоа дали телевизорот има локално затемнување. QLED со IPS панел и без затемнување во темна соба ќе има сивкава црна, без разлика на квантните точки. Повеќе за тоа во водичот "
+            },
+            {
+              "text": "VA или IPS панел",
+              "href": "/edu/va-ili-ips-panel-televizor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Затоа евтин QLED не е автоматски подобар од добар LED со Mini LED позадинско светло. Многу повеќе за сликата одлучуваат бројот на зони за затемнување и квалитетот на панелот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Важно е и обратното: и Mini LED може да биде без квантни точки. Според Tom's Guide, Samsung M70H, кој кај нас се продава како "
+            },
+            {
+              "text": "Samsung M70H од 55 инчи",
+              "href": "/tv/samsung/ue55m70hauxxh"
+            },
+            {
+              "text": ", нема квантни точки. Квантни точки има поскапата Neo QLED серија, на пример "
+            },
+            {
+              "text": "Samsung QN80H од 55 инчи",
+              "href": "/tv/samsung/qe55qn80hauxxh"
+            },
+            {
+              "text": ". На 19 декември 2026 првиот чинеше 25.999 денари во Сетек, а вториот 47.999 денари во Нептун. Повеќе во нашиот "
+            },
+            {
+              "text": "преглед на Mini LED телевизорите",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Квантни точки и кај OLED"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Квантните точки не се само за LCD. Кај QD-OLED панелите органскиот слој свети сино, а квантните точки ја претвораат таа светлина во црвена и зелена. Така работат, на пример, "
+            },
+            {
+              "text": "Samsung S95H",
+              "href": "/tv/samsung/qe65s95hftxxh"
+            },
+            {
+              "text": " и дел од Sony OLED моделите. Разликата меѓу двата типа OLED ја објаснивме во текстот "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/kvantni-tocki-qled-objasnet-qd-oled.webp",
+          "alt": "Samsung QD-OLED телевизор на дрвена комода со шарена слика на екранот",
+          "caption": "Samsung S95C, QD-OLED телевизор кај кој квантните точки се поставени над OLED слој. Фото: Tom's Guide"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто QLED заврши на суд"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Купувачот не може со око да провери колку квантни точки има во телевизорот. Тоа доведе до спорови:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Корејски тестови, крај на 2024.",
+                "bold": true
+              },
+              {
+                "text": " Тестовите што ги нарача хемиската компанија Hansol Chemical, која соработува со Samsung, во три TCL QLED модели не пронајдоа ниту индиум ниту кадмиум, без кои квантни точки не може да има. TCL ги оспори резултатите и објави свои тестови."
+              }
+            ],
+            [
+              {
+                "text": "Тужба против Hisense, февруари 2025.",
+                "bold": true
+              },
+              {
+                "text": " Во САД е поднесена колективна тужба со тврдење дека дел од Hisense QLED моделите немаат квантни точки или ги имаат во занемарливо количество. Hisense вели дека тужбата е неоснована."
+              }
+            ],
+            [
+              {
+                "text": "Пресуда во Минхен, март 2026.",
+                "bold": true
+              },
+              {
+                "text": " По тужба на Samsung, германски суд пресуди дека TCL не смее да рекламира и продава одредени QLED модели во Германија, меѓу нив серијата QLED870, затоа што не ја даваат репродукцијата на бои што се очекува од QLED."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TechRadar забележува дека во нивните тестови TCL QLED телевизорите давале бои во рамките на она што го ветуваат. Проблемот е што нема независен стандард за тоа колку квантни точки треба да има еден QLED."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Совети пред купување"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Не плаќај за ознаката.",
+                "bold": true
+              },
+              {
+                "text": " Провери ја покриеноста на просторот на бои DCI-P3 во независен тест. Споредувај модели во ист тест, бидејќи различни лаборатории мерат различно."
+              }
+            ],
+            [
+              {
+                "text": "Прво контраст, потоа бои.",
+                "bold": true
+              },
+              {
+                "text": " Ако гледаш навечер, побарај VA панел и локално затемнување, па дури потоа квантни точки."
+              }
+            ],
+            [
+              {
+                "text": "Спореди во продавница со иста слика.",
+                "bold": true
+              },
+              {
+                "text": " Побарај HDR демо со многу црвено и зелено и гледај дали боите остануваат заситени во најсветлите делови."
+              }
+            ],
+            [
+              {
+                "text": "Внимавај на имињата.",
+                "bold": true
+              },
+              {
+                "text": " Samsung, TCL и Hisense користат различни имиња за слични технологии, а иста ознака не значи иста слика. Повеќе за тоа во текстот за "
+              },
+              {
+                "text": "триковите во спецификациите",
+                "href": "/edu/trikovi-vo-specifikaciite-na-televizorite"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "QLED е LCD телевизор со LED светло и слој квантни точки, не посебен тип екран."
+              }
+            ],
+            [
+              {
+                "text": "Квантните точки даваат поширок опсег на бои и поголема осветленост."
+              }
+            ],
+            [
+              {
+                "text": "Контрастот и црната зависат од панелот и локалното затемнување, не од квантните точки."
+              }
+            ],
+            [
+              {
+                "text": "Дел од QLED моделите на TCL и Hisense се предмет на тужби поради количеството квантни точки."
+              }
+            ],
+            [
+              {
+                "text": "Пред купување гледај независни тестови за бои и контраст, а не само ознаката."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tom's Guide — Quantum Dots in QLED TVs: What are they and what do they do?",
+                "href": "https://www.tomsguide.com/tvs/qled-tvs/quantum-dots"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — TCL now can't call some of its TVs 'QLED' after losing in court to Samsung",
+                "href": "https://www.techradar.com/televisions/tcl-now-cant-call-some-of-its-tvs-qled-after-losing-in-court-to-samsung-and-there-are-more-legal-cases-coming"
+              }
+            ],
+            [
+              {
+                "text": "The Register — Hisense QLED TVs are just LED TVs, lawsuit claims",
+                "href": "https://www.theregister.com/2025/03/01/hisense_qled_tvs_are_just/"
+              }
+            ],
+            [
+              {
+                "text": "Samsung UK — What is QLED TV?",
+                "href": "https://www.samsung.com/uk/tvs/tv-buying-guide/what-is-qled-tv/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "QLED е една од најчестите ознаки на телевизорите во нашите продавници, а често е и причина за повисока цена. Зад неа не стои посебен тип екран. QLED телевизорот е обичен LCD телевизор со LED позадинско светло, на кој е додаден слој квантни точки. Тој слој навистина може да даде посветли и позаситени бои, но не го решава секој проблем на LED телевизорите. Ознаката во последните две години заврши и пред судовите, па вреди да знаеш што всушност плаќаш.",
+        "Квантните точки се ситни кристали од полупроводнички материјал, најчесто кадмиум селенид или индиум фосфид. Големи се од околу 2 до 10 нанометри, а нивната големина одредува која боја ќе ја светат. Поголемите точки светат црвено, помалите зелено.",
+        "Кај QLED телевизорот позадинското светло е сино. Таа сина светлина минува низ филм со квантни точки, кој дел од неа ја претвора во чиста црвена и чиста зелена. Од трите основни бои потоа се создаваат сите останати.",
+        "Кај обичниот LED телевизор позадинското светло е бело, а боите се добиваат со филтри што пропуштаат само еден дел од светлината. Остатокот се губи. Со квантните точки помалку светлина се губи, а боите што ги создаваат се почисти. Затоа QLED телевизорите обично имаат поширок опсег на бои и се посветли при иста потрошувачка.",
+        "Квантните точки ги менуваат боите, а не контрастот. Црната кај QLED телевизорот и понатаму зависи од типот на LCD панелот и од тоа дали телевизорот има локално затемнување. QLED со IPS панел и без затемнување во темна соба ќе има сивкава црна, без разлика на квантните точки. Повеќе за тоа во водичот VA или IPS панел.",
+        "Затоа евтин QLED не е автоматски подобар од добар LED со Mini LED позадинско светло. Многу повеќе за сликата одлучуваат бројот на зони за затемнување и квалитетот на панелот.",
+        "Важно е и обратното: и Mini LED може да биде без квантни точки. Според Tom's Guide, Samsung M70H, кој кај нас се продава како Samsung M70H од 55 инчи, нема квантни точки. Квантни точки има поскапата Neo QLED серија, на пример Samsung QN80H од 55 инчи. На 19 декември 2026 првиот чинеше 25.999 денари во Сетек, а вториот 47.999 денари во Нептун. Повеќе во нашиот преглед на Mini LED телевизорите.",
+        "Квантните точки не се само за LCD. Кај QD-OLED панелите органскиот слој свети сино, а квантните точки ја претвораат таа светлина во црвена и зелена. Така работат, на пример, Samsung S95H и дел од Sony OLED моделите. Разликата меѓу двата типа OLED ја објаснивме во текстот QD-OLED наспроти WOLED.",
+        "Купувачот не може со око да провери колку квантни точки има во телевизорот. Тоа доведе до спорови:",
+        "TechRadar забележува дека во нивните тестови TCL QLED телевизорите давале бои во рамките на она што го ветуваат. Проблемот е што нема независен стандард за тоа колку квантни точки треба да има еден QLED."
+      ]
+    },
+    {
+      "id": "micro-led-televizori-objasneti",
+      "slug": "micro-led-televizori-objasneti",
+      "title": "Micro LED: што е и зошто сè уште не е за обичен дом",
+      "excerpt": "Micro LED е екран каде секој пиксел сам свети, без позадинско светло. Зошто чини над 100.000 долари и по што се разликува од Micro RGB.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 14:00",
+      "readTime": 4,
+      "image": "/images/edu/micro-led-televizori-objasneti.webp",
+      "imageCaption": "Samsung Micro LED од 114 инчи во продавница на Samsung во Кореја. Фото: Samsung",
+      "imageCandidates": [
+        "/images/edu/micro-led-televizori-objasneti.webp",
+        "/images/edu/micro-led-televizori-objasneti.jpg",
+        "/images/edu/micro-led-televizori-objasneti.jpeg",
+        "/images/edu/micro-led-televizori-objasneti.png",
+        "/images/edu/micro-led-televizori-objasneti.avif",
+        "/images/edu/micro-led-televizori-objasneti.svg",
+        "/images/edu/micro-led-televizori-objasneti.jpg.jpg",
+        "/images/edu/micro-led-televizori-objasneti.jpeg.jpeg",
+        "/images/edu/micro-led-televizori-objasneti.png.png",
+        "/images/edu/micro-led-televizori-objasneti.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Micro LED е технологијата што многумина ја сметаат за следниот голем чекор после OLED. Секој пиксел е составен од три ситни диоди, црвена, зелена и сина, кои сами светат и сами се гасат. Нема позадинско светло, нема течни кристали и нема органски материјал што со годините слабее. На хартија тоа е телевизор без слабости. Во пракса, најевтините Micro LED телевизори и денес чинат над 100.000 долари, а се прават само во дијагонали над 85 инчи."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Како работи Micro LED"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај обичен LED телевизор светлото доаѓа од диоди зад екранот, а течните кристали одлучуваат колку од него ќе помине. Кај OLED секој пиксел сам свети, но со органски материјал. Micro LED ја зема добрата страна од двете: пикселите сами светат како кај OLED, но диодите се неоргански, како кај LED."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Резултатот, според Tom's Guide, е вистински црна боја, бидејќи угасениот пиксел не пушта никаква светлина, многу висока осветленост и теоретски без ризик од изгорување на екранот. Ова е и главната разлика од OLED, каде органскиот материјал со време слабее. Повеќе за двата типа OLED во водичот "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто е толку скап"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Проблемот е бројот на диоди. 4K екранот има 3.840 × 2.160 пиксели, а секој пиксел има три подпиксели. Тоа се околу 24,9 милиони микроскопски диоди, и секоја мора да се постави на точното место и да работи. Ако една не работи, на екранот се гледа точка. Производителите сè уште немаат начин тоа да го прават брзо и евтино, па Micro LED екраните најчесто се составуваат од помали модули што се спојуваат."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Од тоа доаѓаат и двете големи ограничувања: големина и цена. Бидејќи пикселите не можат да се направат доволно ситни за мал екран со 4K резолуција, Micro LED телевизорите почнуваат од околу 89 инчи."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/micro-led-televizori-objasneti-hisense-136mx.webp",
+          "alt": "Голем Hisense Micro LED телевизор на ѕид во луксузна дневна соба",
+          "caption": "Hisense 136MX, Micro LED телевизор од 136 инчи. Фото: Hisense / Engadget"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Колку чинат Micro LED телевизорите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Неколку примери што се продаваат или се продаваа:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Micro LED од 114 инчи:",
+                "bold": true
+              },
+              {
+                "text": " во мај 2024 во Кореја чинеше 180 милиони вони, околу 120.000 евра. Samsung ја проширил линијата од 89 и 101 на 114 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Samsung Micro LED во САД:",
+                "bold": true
+              },
+              {
+                "text": " според Digital Trends, моделите од 89, 101 и 114 инчи почнуваат од 110.000 долари."
+              }
+            ],
+            [
+              {
+                "text": "Hisense 136MX:",
+                "bold": true
+              },
+              {
+                "text": " Micro LED од 136 инчи со до 10.000 нити и 120 Hz. Во Кина излезе во март 2025 за 799.999 јуани, а во САД во декември 2025 за 99.999 долари."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG својот Micro LED екран MAGNIT го нуди главно за деловни простори, а не како домашен телевизор. Кај нас ниту еден Micro LED телевизор не е во редовната понуда на продавниците што ги следиме."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Специјализираниот сајт MicroLED-Info во 2026 објави и текст со прашањето дали Samsung го намалува проектот за Micro LED телевизори во корист на LCD телевизори со RGB позадинско светло. Samsung не објавил такво нешто, но насоката на индустријата е јасна."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Micro RGB не е Micro LED"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тука настанува најголемата забуна. Во 2026 Samsung продава телевизори под името "
+            },
+            {
+              "text": "Micro RGB",
+              "bold": true
+            },
+            {
+              "text": ", а LG под името "
+            },
+            {
+              "text": "Micro RGB evo",
+              "bold": true
+            },
+            {
+              "text": ". Тоа "
+            },
+            {
+              "text": "не се",
+              "bold": true
+            },
+            {
+              "text": " Micro LED телевизори. Тоа се LCD телевизори со позадинско светло од многу ситни црвени, зелени и сини диоди. Тие диоди осветлуваат зони, а сликата сè уште ја создаваат течните кристали и филтерот во боја."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Tom's Guide го објаснува едноставно: Micro RGB е подобар од обичниот Mini LED, но не е Micro LED што го чекаме. Може да има многу висока осветленост и широки бои, но не и вистински црна на ниво на пиксел, па околу светлите предмети на темна позадина може да се појави ореол."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/micro-led-televizori-objasneti-micro-rgb.webp",
+          "alt": "Илустрација на црвени, зелени и сини диоди во позадинското светло на Micro RGB телевизор",
+          "caption": "Micro RGB користи црвени, зелени и сини диоди како позадинско светло на LCD екран. Фото: Samsung / Tom's Guide"
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Добрата страна е што Micro RGB веќе е достапен кај нас и по многу пристапна цена. На 19 декември 2026 "
+            },
+            {
+              "text": "Samsung R85H од 65 инчи",
+              "href": "/tv/samsung/mre65r85hauxxh"
+            },
+            {
+              "text": " чинеше 79.999 денари во Сетек и Нептун, а "
+            },
+            {
+              "text": "Samsung R95H од 65 инчи",
+              "href": "/tv/samsung/mre65r95hatxxh"
+            },
+            {
+              "text": " 139.999 денари во Нептун. Повеќе за оваа технологија во текстовите "
+            },
+            {
+              "text": "RGB LED телевизорите во Македонија",
+              "href": "/novosti/rgb-led-televizori-2026-makedonija"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "зошто RGB LED сè уште не го собори OLED",
+              "href": "/novosti/rgb-led-televizori-protiv-oled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што да купиш наместо Micro LED"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако те привлекува Micro LED поради црната и осветленоста, денес можеш да добиеш голем дел од тоа на многу пониска цена:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "За темна соба и филмови:",
+                "bold": true
+              },
+              {
+                "text": " OLED. Има вистински црна на ниво на пиксел, исто како Micro LED."
+              }
+            ],
+            [
+              {
+                "text": "За светла соба:",
+                "bold": true
+              },
+              {
+                "text": " Mini LED или Micro RGB, кои се посветли и немаат ризик од изгорување."
+              }
+            ],
+            [
+              {
+                "text": "За многу голем екран:",
+                "bold": true
+              },
+              {
+                "text": " Mini LED од 98 или 100 инчи чини дел од цената на Micro LED. Пред тоа провери го водичот "
+              },
+              {
+                "text": "колкав телевизор ти треба",
+                "href": "/edu/kolkav-televizor-za-tvojata-soba"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Внимавај и на имињата во продавница. Ознаката „Micro“ во името на LCD телевизор не значи дека е Micro LED. Ако сликата ја создаваат течни кристали, а зад нив има позадинско светло, станува збор за LCD."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Micro LED има неоргански диоди што сами светат, без позадинско светло."
+              }
+            ],
+            [
+              {
+                "text": "4K Micro LED екран има околу 24,9 милиони диоди, па производството е тешко и скапо."
+              }
+            ],
+            [
+              {
+                "text": "Micro LED телевизорите почнуваат од околу 89 инчи и чинат над 100.000 долари."
+              }
+            ],
+            [
+              {
+                "text": "Samsung Micro RGB и LG Micro RGB evo се LCD телевизори, не Micro LED."
+              }
+            ],
+            [
+              {
+                "text": "За домашна употреба денес OLED, Mini LED и Micro RGB даваат многу поголема вредност."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tom's Guide — Micro-LED vs Micro RGB TVs: What's the difference?",
+                "href": "https://www.tomsguide.com/tvs/micro-led-vs-micro-rgb-tvs-whats-the-difference"
+              }
+            ],
+            [
+              {
+                "text": "Samsung Newsroom — Samsung Electronics targets the ultra-premium TV market with Korea's largest 114-inch MICRO LED",
+                "href": "https://news.samsung.com/my/samsung-electronics-targets-the-ultra-premium-tv-market-with-koreas-largest-114-inch-micro-led"
+              }
+            ],
+            [
+              {
+                "text": "Digital Trends преку Yahoo — Samsung adds new sizes to its microLED TV lineup",
+                "href": "https://ca.news.yahoo.com/samsung-adds-sizes-microled-tv-161336785.html"
+              }
+            ],
+            [
+              {
+                "text": "MicroLED-Info — Hisense brings its 136-inch 4K microLED TV to the US, priced at $99,999",
+                "href": "https://www.microled-info.com/hisense-brings-its-136-inch-4k-microled-tv-us-priced-99999"
+              }
+            ],
+            [
+              {
+                "text": "Engadget — Hisense introduces its first-ever consumer microLED TV",
+                "href": "https://www.engadget.com/home/home-theater/hisense-introduces-its-first-ever-consumer-microled-tv-194057452.html"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Micro LED е технологијата што многумина ја сметаат за следниот голем чекор после OLED. Секој пиксел е составен од три ситни диоди, црвена, зелена и сина, кои сами светат и сами се гасат. Нема позадинско светло, нема течни кристали и нема органски материјал што со годините слабее. На хартија тоа е телевизор без слабости. Во пракса, најевтините Micro LED телевизори и денес чинат над 100.000 долари, а се прават само во дијагонали над 85 инчи.",
+        "Кај обичен LED телевизор светлото доаѓа од диоди зад екранот, а течните кристали одлучуваат колку од него ќе помине. Кај OLED секој пиксел сам свети, но со органски материјал. Micro LED ја зема добрата страна од двете: пикселите сами светат како кај OLED, но диодите се неоргански, како кај LED.",
+        "Резултатот, според Tom's Guide, е вистински црна боја, бидејќи угасениот пиксел не пушта никаква светлина, многу висока осветленост и теоретски без ризик од изгорување на екранот. Ова е и главната разлика од OLED, каде органскиот материјал со време слабее. Повеќе за двата типа OLED во водичот QD-OLED наспроти WOLED.",
+        "Проблемот е бројот на диоди. 4K екранот има 3.840 × 2.160 пиксели, а секој пиксел има три подпиксели. Тоа се околу 24,9 милиони микроскопски диоди, и секоја мора да се постави на точното место и да работи. Ако една не работи, на екранот се гледа точка. Производителите сè уште немаат начин тоа да го прават брзо и евтино, па Micro LED екраните најчесто се составуваат од помали модули што се спојуваат.",
+        "Од тоа доаѓаат и двете големи ограничувања: големина и цена. Бидејќи пикселите не можат да се направат доволно ситни за мал екран со 4K резолуција, Micro LED телевизорите почнуваат од околу 89 инчи.",
+        "Неколку примери што се продаваат или се продаваа:",
+        "LG својот Micro LED екран MAGNIT го нуди главно за деловни простори, а не како домашен телевизор. Кај нас ниту еден Micro LED телевизор не е во редовната понуда на продавниците што ги следиме.",
+        "Специјализираниот сајт MicroLED-Info во 2026 објави и текст со прашањето дали Samsung го намалува проектот за Micro LED телевизори во корист на LCD телевизори со RGB позадинско светло. Samsung не објавил такво нешто, но насоката на индустријата е јасна.",
+        "Тука настанува најголемата забуна. Во 2026 Samsung продава телевизори под името Micro RGB, а LG под името Micro RGB evo. Тоа не се Micro LED телевизори. Тоа се LCD телевизори со позадинско светло од многу ситни црвени, зелени и сини диоди. Тие диоди осветлуваат зони, а сликата сè уште ја создаваат течните кристали и филтерот во боја.",
+        "Tom's Guide го објаснува едноставно: Micro RGB е подобар од обичниот Mini LED, но не е Micro LED што го чекаме. Може да има многу висока осветленост и широки бои, но не и вистински црна на ниво на пиксел, па околу светлите предмети на темна позадина може да се појави ореол.",
+        "Добрата страна е што Micro RGB веќе е достапен кај нас и по многу пристапна цена. На 19 декември 2026 Samsung R85H од 65 инчи чинеше 79.999 денари во Сетек и Нептун, а Samsung R95H од 65 инчи 139.999 денари во Нептун. Повеќе за оваа технологија во текстовите RGB LED телевизорите во Македонија и зошто RGB LED сè уште не го собори OLED.",
+        "Ако те привлекува Micro LED поради црната и осветленоста, денес можеш да добиеш голем дел од тоа на многу пониска цена:",
+        "Внимавај и на имињата во продавница. Ознаката „Micro“ во името на LCD телевизор не значи дека е Micro LED. Ако сликата ја создаваат течни кристали, а зад нив има позадинско светло, станува збор за LCD."
+      ]
+    },
+    {
+      "id": "procesor-na-televizorot",
+      "slug": "procesor-na-televizorot",
+      "title": "Процесорот на телевизорот: колку навистина влијае на сликата",
+      "excerpt": "Процесорот ја зголемува сликата до 4K, го чисти шумот и ја прилагодува HDR сликата. Кога разликата меѓу процесорите се гледа и кога не вреди да доплатиш.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 17:00",
+      "readTime": 5,
+      "image": "/images/edu/procesor-na-televizorot.webp",
+      "imageCaption": "LG G5 OLED во лабораторијата на Tom's Guide, со мени за игри на екранот. Фото: Tom's Guide",
+      "imageCandidates": [
+        "/images/edu/procesor-na-televizorot.webp",
+        "/images/edu/procesor-na-televizorot.jpg",
+        "/images/edu/procesor-na-televizorot.jpeg",
+        "/images/edu/procesor-na-televizorot.png",
+        "/images/edu/procesor-na-televizorot.avif",
+        "/images/edu/procesor-na-televizorot.svg",
+        "/images/edu/procesor-na-televizorot.jpg.jpg",
+        "/images/edu/procesor-na-televizorot.jpeg.jpeg",
+        "/images/edu/procesor-na-televizorot.png.png",
+        "/images/edu/procesor-na-televizorot.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во секој опис на телевизор има име на процесор: α11 Gen3 кај LG, NQ4 кај Samsung, XR кај Sony, AiPQ кај TCL. Производителите го рекламираат како мозок на телевизорот, а купувачите ретко знаат што точно прави. Процесорот не ја менува самата технологија на екранот, но одлучува колку добро тој екран ќе ја прикаже сликата што стигнува до него. Разликата најмногу се гледа кај ТВ каналите, кај постарите филмови и кај поголемите дијагонали."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што работи процесорот"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Процесорот на телевизорот е чип што истовремено извршува две групи задачи."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Паметниот систем.",
+              "bold": true
+            },
+            {
+              "text": " Го покренува Google TV, Tizen или webOS, ги отвора апликациите и реагира на далечинскиот и на гласовните наредби. Ако менијата сецкаат, а Netflix се отвора бавно, причината најчесто е послаб процесор или премалку меморија."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Обработката на сликата.",
+              "bold": true
+            },
+            {
+              "text": " Ова е поважниот дел. Процесорот ја анализира секоја слика и одлучува:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "како сликата со пониска резолуција да се зголеми до 4K (upscaling);"
+              }
+            ],
+            [
+              {
+                "text": "колку шум да отстрани и што да изостри;"
+              }
+            ],
+            [
+              {
+                "text": "како да ги измаже премините меѓу нијансите, за да нема видливи пруги на небото или во темни сцени;"
+              }
+            ],
+            [
+              {
+                "text": "како HDR сликата да се прилагоди на можностите на екранот (tone mapping);"
+              }
+            ],
+            [
+              {
+                "text": "како да се прикаже движењето кај спорт и брзи сцени."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/procesor-na-televizorot-lg-alpha9.webp",
+          "alt": "LG Alpha 9 AI Processor Gen7, чип со логото на LG на графичка подлога",
+          "caption": "LG ги рекламира своите процесори како посебен дел од телевизорот. На сликата е α9 AI Processor Gen7. Фото: LG"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Upscaling: најважната задача кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Повеќето од она што го гледаш не е во 4K. ТВ каналите кај нас најчесто се во HD или пониска резолуција, YouTube и стриминг сервисите често праќаат 1080p, а постарите серии и филмови се снимени во уште помала резолуција. Телевизорот со 4K екран мора да ја „дополни“ таа слика со пиксели што ги нема."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TechRadar ги опишува чекорите вака: процесорот го анализира сигналот, отстранува шум, го изострува она што треба и дури потоа сликата ја претвора во 4K. Колку е подобар процесорот, толку посигурно ги разликува деталите од шумот. Слабиот процесор го изострува и шумот, па лицата изгледаат вештачки, а рабовите имаат тенки светли линии."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Истиот извор нагласува уште нешто важно: колку е поголем телевизорот, толку е поважен upscaling-от. Екранот од 43 и од 65 инчи имаат ист број пиксели, но на поголемиот секој пиксел е поголем, па грешките полесно се гледаат. Ако купуваш 65 или 75 инчи, процесорот е поважен отколку кај помал телевизор."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Стримингот исто така не е беспрекорен. Видеото е компресирано, па во темни сцени и на небото се појавуваат пруги и блокови, особено кога интернетот е бавен. Добар процесор ги препознава и ги измазнува во реално време. Според TechRadar, во ова особено се добри Sony, LG и Panasonic."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "HDR и tone mapping"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "HDR филмовите се мастерирани за осветленост до 1.000, 4.000, па и 10.000 нити, а ниту еден телевизор денес не достигнува 10.000. Процесорот мора да ја „смести“ таа слика во она што екранот може, без светлите делови да станат бели дамки и без темните да се претворат во црни. Тоа се вика tone mapping."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "What Hi-Fi наведува пример: OLED како Sony Bravia 8 достигнува околу 1.000 нити, па многу повеќе зависи од tone mapping отколку најсветлите Mini LED модели. Затоа два телевизори со иста максимална осветленост можат да прикажат иста HDR сцена многу различно. Повеќе за форматите со динамички метаподатоци во водичот "
+            },
+            {
+              "text": "HDR10, HDR10+ и Dolby Vision",
+              "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/procesor-na-televizorot-sony-bravia-8.webp",
+          "alt": "Sony Bravia 8 OLED телевизор на дрвена маса со шарена слика на екранот",
+          "caption": "Sony Bravia 8 достигнува околу 1.000 нити, па многу зависи од tone mapping на процесорот. Фото: What Hi-Fi"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде процесорот нема да ти помогне"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Нема да го смени екранот.",
+                "bold": true
+              },
+              {
+                "text": " Процесорот не може да ја направи црната подлабока од она што панелот може, ниту да даде осветленост што екранот ја нема."
+              }
+            ],
+            [
+              {
+                "text": "Кај 4K Blu-ray и добар стриминг разликите се помали.",
+                "bold": true
+              },
+              {
+                "text": " Кога сигналот е квалитетен, процесорот има помалку да поправа."
+              }
+            ],
+            [
+              {
+                "text": "„AI“ во името не значи многу.",
+                "bold": true
+              },
+              {
+                "text": " Речиси сите процесори денес се рекламираат со вештачка интелигенција. Важно е како изгледа сликата, а не етикетата."
+              }
+            ],
+            [
+              {
+                "text": "Процесорот не е секогаш искрен.",
+                "bold": true
+              },
+              {
+                "text": " RTINGS неодамна откри дека дел од телевизорите ја подобруваат сликата само кога ќе препознаат тест-слика. Повеќе во текстот "
+              },
+              {
+                "text": "RTINGS: телевизори препознаваат тест-слики",
+                "href": "/novosti/rtings-televizori-firmver-testovi"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Пример од нашите продавници"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Добар пример се LG B6 и C6 од 2026. "
+            },
+            {
+              "text": "LG B6 од 55 инчи",
+              "href": "/tv/lg/55%20b6%20elc"
+            },
+            {
+              "text": " има процесор α8 AI Gen3, а "
+            },
+            {
+              "text": "LG C6 од 55 инчи",
+              "href": "/tv/lg/55c61la"
+            },
+            {
+              "text": " поновиот α11 AI Gen3. На 19 декември 2026 во Нептун B6 чинеше 59.999, а C6 74.999 денари. Разликата од 15.000 денари не е само процесорот, бидејќи C6 има и други предности, но подобрата обработка е еден од главните аргументи за посериозниот модел. Целата линија ја објаснивме во текстот "
+            },
+            {
+              "text": "LG OLED 2026: B6, C6, G6 и W6",
+              "href": "/novosti/lg-oled-2026-b6-c6-g6-w6"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Совети пред купување"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ако гледаш многу ТВ канали и YouTube:",
+                "bold": true
+              },
+              {
+                "text": " доплати за подобар процесор, особено кај 65 инчи и повеќе."
+              }
+            ],
+            [
+              {
+                "text": "Ако гледаш главно 4K стриминг и Blu-ray на помал екран:",
+                "bold": true
+              },
+              {
+                "text": " вложи повеќе во панелот, а помалку во процесорот."
+              }
+            ],
+            [
+              {
+                "text": "Провери во продавница со ТВ канал, а не со демо-видео:",
+                "bold": true
+              },
+              {
+                "text": " демо-видеата се во одличен квалитет и ги кријат слабостите."
+              }
+            ],
+            [
+              {
+                "text": "Исклучи ги претераните поправки:",
+                "bold": true
+              },
+              {
+                "text": " изострувањето и измазнувањето на движењето често повеќе штетат. Погледни "
+              },
+              {
+                "text": "кои поставки да ги исклучиш на нов телевизор",
+                "href": "/edu/iskluci-gi-ovie-postavki-na-noviot-televizor"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Ако менијата се бавни:",
+                "bold": true
+              },
+              {
+                "text": " надворешен уред за стриминг може да го реши проблемот, но не ја подобрува обработката на сликата."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Процесорот ги води паметниот систем и обработката на сликата: upscaling, шум, пруги, HDR и движење."
+              }
+            ],
+            [
+              {
+                "text": "Разликата најмногу се гледа кај ТВ канали, YouTube и постари содржини во низок квалитет."
+              }
+            ],
+            [
+              {
+                "text": "Колку е поголем екранот, толку е поважен квалитетот на upscaling-от."
+              }
+            ],
+            [
+              {
+                "text": "Процесорот не може да ги надомести слабостите на панелот."
+              }
+            ],
+            [
+              {
+                "text": "LG B6 и C6 од 55 инчи се разликуваат и по процесорот, а на 19 декември 2026 ги делеа 15.000 денари."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Tom's Guide — Does your TV's processor actually matter? Here's what it really does",
+                "href": "https://www.tomsguide.com/tvs/does-your-tvs-processor-actually-matter-heres-what-it-really-does"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — The most important part of your new 4K TV if you're buying on a budget",
+                "href": "https://www.techradar.com/televisions/this-is-the-most-important-part-of-your-new-4k-tv-if-youre-buying-on-a-budget-like-me-and-its-not-the-pixels"
+              }
+            ],
+            [
+              {
+                "text": "What Hi-Fi — What is tone mapping and why it's important",
+                "href": "https://www.whathifi.com/features/what-is-tone-mapping-how-the-hdr-tv-feature-works-and-why-its-important"
+              }
+            ],
+            [
+              {
+                "text": "RTINGS — Upscaling test",
+                "href": "https://www.rtings.com/tv/tests/picture-quality/upscaling"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Во секој опис на телевизор има име на процесор: α11 Gen3 кај LG, NQ4 кај Samsung, XR кај Sony, AiPQ кај TCL. Производителите го рекламираат како мозок на телевизорот, а купувачите ретко знаат што точно прави. Процесорот не ја менува самата технологија на екранот, но одлучува колку добро тој екран ќе ја прикаже сликата што стигнува до него. Разликата најмногу се гледа кај ТВ каналите, кај постарите филмови и кај поголемите дијагонали.",
+        "Процесорот на телевизорот е чип што истовремено извршува две групи задачи.",
+        "Паметниот систем. Го покренува Google TV, Tizen или webOS, ги отвора апликациите и реагира на далечинскиот и на гласовните наредби. Ако менијата сецкаат, а Netflix се отвора бавно, причината најчесто е послаб процесор или премалку меморија.",
+        "Обработката на сликата. Ова е поважниот дел. Процесорот ја анализира секоја слика и одлучува:",
+        "Повеќето од она што го гледаш не е во 4K. ТВ каналите кај нас најчесто се во HD или пониска резолуција, YouTube и стриминг сервисите често праќаат 1080p, а постарите серии и филмови се снимени во уште помала резолуција. Телевизорот со 4K екран мора да ја „дополни“ таа слика со пиксели што ги нема.",
+        "TechRadar ги опишува чекорите вака: процесорот го анализира сигналот, отстранува шум, го изострува она што треба и дури потоа сликата ја претвора во 4K. Колку е подобар процесорот, толку посигурно ги разликува деталите од шумот. Слабиот процесор го изострува и шумот, па лицата изгледаат вештачки, а рабовите имаат тенки светли линии.",
+        "Истиот извор нагласува уште нешто важно: колку е поголем телевизорот, толку е поважен upscaling-от. Екранот од 43 и од 65 инчи имаат ист број пиксели, но на поголемиот секој пиксел е поголем, па грешките полесно се гледаат. Ако купуваш 65 или 75 инчи, процесорот е поважен отколку кај помал телевизор.",
+        "Стримингот исто така не е беспрекорен. Видеото е компресирано, па во темни сцени и на небото се појавуваат пруги и блокови, особено кога интернетот е бавен. Добар процесор ги препознава и ги измазнува во реално време. Според TechRadar, во ова особено се добри Sony, LG и Panasonic.",
+        "HDR филмовите се мастерирани за осветленост до 1.000, 4.000, па и 10.000 нити, а ниту еден телевизор денес не достигнува 10.000. Процесорот мора да ја „смести“ таа слика во она што екранот може, без светлите делови да станат бели дамки и без темните да се претворат во црни. Тоа се вика tone mapping.",
+        "What Hi-Fi наведува пример: OLED како Sony Bravia 8 достигнува околу 1.000 нити, па многу повеќе зависи од tone mapping отколку најсветлите Mini LED модели. Затоа два телевизори со иста максимална осветленост можат да прикажат иста HDR сцена многу различно. Повеќе за форматите со динамички метаподатоци во водичот HDR10, HDR10+ и Dolby Vision.",
+        "Добар пример се LG B6 и C6 од 2026. LG B6 од 55 инчи има процесор α8 AI Gen3, а LG C6 од 55 инчи поновиот α11 AI Gen3. На 19 декември 2026 во Нептун B6 чинеше 59.999, а C6 74.999 денари. Разликата од 15.000 денари не е само процесорот, бидејќи C6 има и други предности, но подобрата обработка е еден од главните аргументи за посериозниот модел. Целата линија ја објаснивме во текстот LG OLED 2026: B6, C6, G6 и W6."
+      ]
+    },
     {
       "id": "va-ili-ips-panel-televizor",
       "slug": "va-ili-ips-panel-televizor",
