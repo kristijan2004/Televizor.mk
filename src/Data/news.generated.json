@@ -1,9 +1,1530 @@
 {
-  "generatedAt": "2026-12-18T11:39:23.410Z",
+  "generatedAt": "2026-12-19T08:51:37.718Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "lg-oled-evo-w7-97-inchi-ces-2027",
+      "slug": "lg-oled-evo-w7-97-inchi-ces-2027",
+      "title": "LG OLED evo W7: Wallpaper телевизор од 97 инчи и 4.000 нити",
+      "excerpt": "LG на CES 2027 носи Wallpaper OLED од 97 инчи со до 4.000 нити и 165 Hz. Што пишува во официјалната пријава, што не е познато и колку чини W6 кај нас.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-02",
+      "publishAt": "2027-01-02 11:00",
+      "readTime": 4,
+      "image": "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.webp",
+      "imageCaption": "LG Wallpaper OLED на презентација на LG. W7 е следната генерација на оваа серија. Фото: StereoNET",
+      "imageCandidates": [
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.webp",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.jpg",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.jpeg",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.png",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.avif",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.svg",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.jpg.jpg",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.jpeg.jpeg",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.png.png",
+        "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG за CES 2027 подготвува нова генерација на својот најтенок телевизор. LG OLED evo W7 е Wallpaper модел што се монтира рамно на ѕид, а во официјалната пријава за наградите CES Innovation Awards се појавува во верзија од 97 инчи, со ознака 97W7. Според таа пријава, екранот достигнува до 4.000 нити и поддржува до 165 Hz. LG целосно ќе го претстави на 4 јануари 2027, на својот настан The Preview во Лас Вегас. Цена и датум на продажба засега нема."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што пишува во пријавата за CES"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG на 10 ноември 2026 објави дека W7 доби награда CES Innovation Award во категоријата за видео екрани. Во самата објава LG не наведува дијагонала, но на страницата на CES моделот е опишан како 97W7, телевизор од 97 инчи со 4K резолуција. Наведени се следните податоци:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Осветленост:",
+                "bold": true
+              },
+              {
+                "text": " до 4.000 нити, на мал светол дел од сликата, а не на цел бел екран."
+              }
+            ],
+            [
+              {
+                "text": "Бои:",
+                "bold": true
+              },
+              {
+                "text": " 83 % покриеност на BT.2020, најширокиот стандард за бои."
+              }
+            ],
+            [
+              {
+                "text": "Рефлексија:",
+                "bold": true
+              },
+              {
+                "text": " 1,1 % од светлината во собата се одбива од екранот."
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " до 165 Hz со VRR, важно за игри на компјутер."
+              }
+            ],
+            [
+              {
+                "text": "Дебелина и тежина:",
+                "bold": true
+              },
+              {
+                "text": " 15,7 милиметри, задна плоча од јаглеродни влакна и вкупна тежина под 40 килограми."
+              }
+            ],
+            [
+              {
+                "text": "Без кабли до екранот:",
+                "bold": true
+              },
+              {
+                "text": " слика и звук стигнуваат безжично од кутијата Zero Connect, во 4K без компресија."
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " виртуелни 11.1.2 канали и Bluetooth со мало доцнење за слушалки."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Австралискиот сајт ChannelNews истакнува дека ова е прв пат LG да стави панел Tandem WOLED во дијагонала од 97 инчи. Минатогодишниот G6 од 97 инчи го немаше овој посветол панел. Повеќе за разликата меѓу типовите OLED панели во водичот "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027-wallpaper.webp",
+          "alt": "LG Wallpaper OLED телевизор монтиран рамно на ѕид во светла дневна соба",
+          "caption": "Wallpaper OLED на LG монтиран рамно на ѕид. Фото: LG Electronics / AV2D"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Од W6 до W7"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG го врати Wallpaper телевизорот во 2026 со моделот W6, за кој пишувавме во текстот "
+            },
+            {
+              "text": "LG го врати Wallpaper телевизорот",
+              "href": "/novosti/lg-oled-evo-w6-wallpaper"
+            },
+            {
+              "text": ". W7 ја задржува истата идеја: тенок екран на ѕидот, а целата електроника во посебна кутија. Новото е дијагоналата од 97 инчи, повисоката осветленост и 165 Hz. Целата линија за 2026 ја објаснивме во текстот "
+            },
+            {
+              "text": "LG OLED 2026: B6, C6, G6 и W6",
+              "href": "/novosti/lg-oled-2026-b6-c6-g6-w6"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Проѕирниот Signature OLED T6"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најголемото признание на LG за CES 2027 не го доби W7, туку LG Signature OLED T6. Тоа е проѕирен OLED телевизор од 77 инчи со 4K резолуција. Кога не гледаш, низ екранот се гледа ѕидот. Кога гледаш, моторизирана темна позадина се крева зад екранот за подобар контраст. T6 доби Best of Innovation, највисоката награда на CES, со што LG петта година по ред има OLED телевизор со оваа награда. Според ChannelNews, во САД се продава по нарачка за 60.000 долари."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-oled-evo-w7-97-inchi-ces-2027-signature-t6.webp",
+          "alt": "LG Signature OLED T6 проѕирен телевизор на ногарка во соба со поглед кон море",
+          "caption": "LG Signature OLED T6, проѕирен OLED од 77 инчи, со наградата Best of Innovation за CES 2027. Фото: LG Electronics"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што уште очекуваме од LG"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG ќе го одржи настанот The Preview од 4 до 8 јануари 2027 во хотелот Fontainebleau во Лас Вегас, паралелно со CES (6 до 9 јануари). Таму ќе биде прикажан и "
+            },
+            {
+              "text": "LG Quad Color Micro RGB од 116 инчи",
+              "href": "/novosti/lg-quad-color-micro-rgb-116-ces-2027"
+            },
+            {
+              "text": ". Наследниците на најпродаваните серии, кои би требало да се викаат B7, C7 и G7, LG сè уште официјално не ги најавил. Според StereoNET, во центарот ќе бидат функциите за вештачка интелигенција што сама извршува задачи, за кои LG засега не кажал дали ќе може да се исклучат."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "W6 веќе се продава кај нас. "
+            },
+            {
+              "text": "LG W6 од 77 инчи",
+              "href": "/tv/lg/77%20w69%20la"
+            },
+            {
+              "text": " на 19 декември 2026 во Нептун чинеше 239.999 денари, со редовна цена од 279.999 денари. Модел од 97 инчи со нова технологија ќе биде значително поскап, а LG за W7 нема објавено ниту цена ниту европски датум."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ако сакаш Wallpaper сега:",
+                "bold": true
+              },
+              {
+                "text": " W6 е единствениот избор кај нас. Попустот од 40.000 денари покажува дека цените на моделите од 2026 веќе паѓаат."
+              }
+            ],
+            [
+              {
+                "text": "Ако ти треба над 85 инчи:",
+                "bold": true
+              },
+              {
+                "text": " почекај ги официјалните спецификации и првите тестови на W7, бидејќи 4.000 нити се максимална вредност на мал дел од екранот."
+              }
+            ],
+            [
+              {
+                "text": "Провери го ѕидот:",
+                "bold": true
+              },
+              {
+                "text": " под 40 килограми звучи малку за 97 инчи, но екранот бара рамен и цврст ѕид и место за кутијата Zero Connect во близина."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG OLED evo W7 доби награда CES Innovation Award, а во пријавата се појавува во верзија од 97 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Според страницата на CES: до 4.000 нити, 83 % BT.2020, 1,1 % рефлексија и 165 Hz."
+              }
+            ],
+            [
+              {
+                "text": "LG Signature OLED T6, проѕирен OLED од 77 инчи, ја доби највисоката награда Best of Innovation."
+              }
+            ],
+            [
+              {
+                "text": "LG целосно ги претставува новитетите на 4 јануари 2027, на настанот The Preview."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се продава W6 од 77 инчи, на 19 декември 2026 за 239.999 денари во Нептун."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG Electronics — LG Electronics Honored at CES 2027 Innovation Awards",
+                "href": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-honored-at-ces-2027-innovation-awards/"
+              }
+            ],
+            [
+              {
+                "text": "CES — LG OLED evo 97\" Wallpaper",
+                "href": "https://www.ces.tech/ces-innovation-awards/2027/lg-oled-evo-97-wallpaper/"
+              }
+            ],
+            [
+              {
+                "text": "StereoNET — LG Prepares OLED and Micro RGB Offensive Ahead of CES 2027",
+                "href": "https://www.stereonet.com/news/lg-prepares-oled-and-micro-rgb-offensive-ahead-of-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "ChannelNews — CES 2027: LG Bets On Agentic AI As TV War With Samsung Heats Up",
+                "href": "https://www.channelnews.com.au/ces-2027-lg-bets-on-agentic-ai-as-tv-war-with-samsung-heats-up/"
+              }
+            ],
+            [
+              {
+                "text": "ChannelNews — LG Reveals New W7 OLED TV Ahead Of CES 2027",
+                "href": "https://www.channelnews.com.au/lg-reveals-new-w7-oled-tv-ahead-of-ces-2027-with-advanced-ai/"
+              }
+            ],
+            [
+              {
+                "text": "AV2D — LG OLED evo 97W7: 97-inch Wallpaper-tv met 4.000 nits",
+                "href": "https://av2d.com/lg-oled-evo-97w7-wallpaper-tv/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "LG за CES 2027 подготвува нова генерација на својот најтенок телевизор. LG OLED evo W7 е Wallpaper модел што се монтира рамно на ѕид, а во официјалната пријава за наградите CES Innovation Awards се појавува во верзија од 97 инчи, со ознака 97W7. Според таа пријава, екранот достигнува до 4.000 нити и поддржува до 165 Hz. LG целосно ќе го претстави на 4 јануари 2027, на својот настан The Preview во Лас Вегас. Цена и датум на продажба засега нема.",
+        "LG на 10 ноември 2026 објави дека W7 доби награда CES Innovation Award во категоријата за видео екрани. Во самата објава LG не наведува дијагонала, но на страницата на CES моделот е опишан како 97W7, телевизор од 97 инчи со 4K резолуција. Наведени се следните податоци:",
+        "Австралискиот сајт ChannelNews истакнува дека ова е прв пат LG да стави панел Tandem WOLED во дијагонала од 97 инчи. Минатогодишниот G6 од 97 инчи го немаше овој посветол панел. Повеќе за разликата меѓу типовите OLED панели во водичот QD-OLED наспроти WOLED.",
+        "LG го врати Wallpaper телевизорот во 2026 со моделот W6, за кој пишувавме во текстот LG го врати Wallpaper телевизорот. W7 ја задржува истата идеја: тенок екран на ѕидот, а целата електроника во посебна кутија. Новото е дијагоналата од 97 инчи, повисоката осветленост и 165 Hz. Целата линија за 2026 ја објаснивме во текстот LG OLED 2026: B6, C6, G6 и W6.",
+        "Најголемото признание на LG за CES 2027 не го доби W7, туку LG Signature OLED T6. Тоа е проѕирен OLED телевизор од 77 инчи со 4K резолуција. Кога не гледаш, низ екранот се гледа ѕидот. Кога гледаш, моторизирана темна позадина се крева зад екранот за подобар контраст. T6 доби Best of Innovation, највисоката награда на CES, со што LG петта година по ред има OLED телевизор со оваа награда. Според ChannelNews, во САД се продава по нарачка за 60.000 долари.",
+        "LG ќе го одржи настанот The Preview од 4 до 8 јануари 2027 во хотелот Fontainebleau во Лас Вегас, паралелно со CES (6 до 9 јануари). Таму ќе биде прикажан и LG Quad Color Micro RGB од 116 инчи. Наследниците на најпродаваните серии, кои би требало да се викаат B7, C7 и G7, LG сè уште официјално не ги најавил. Според StereoNET, во центарот ќе бидат функциите за вештачка интелигенција што сама извршува задачи, за кои LG засега не кажал дали ќе може да се исклучат.",
+        "W6 веќе се продава кај нас. LG W6 од 77 инчи на 19 декември 2026 во Нептун чинеше 239.999 денари, со редовна цена од 279.999 денари. Модел од 97 инчи со нова технологија ќе биде значително поскап, а LG за W7 нема објавено ниту цена ниту европски датум."
+      ]
+    },
+    {
+      "id": "samsung-tvi-core-pro-ultra-ces-2027",
+      "slug": "samsung-tvi-core-pro-ultra-ces-2027",
+      "title": "Samsung TVi Core, Pro и Ultra: нови имиња за телевизорите 2027?",
+      "excerpt": "Samsung ги регистрираше имињата TVi Core, TVi Pro и TVi Ultra пред CES 2027. Што е потврдено, што е само гласина и што значи тоа за изборот на телевизор.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-02",
+      "publishAt": "2027-01-02 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.webp",
+      "imageCaption": "Поканата на Samsung за настанот The First Look на 4 јануари 2027 во Лас Вегас. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.webp",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.jpg",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.jpeg",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.png",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.avif",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.svg",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.jpg.jpg",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.jpeg.jpeg",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.png.png",
+        "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung во Велика Британија поднел барања за заштитни знаци за три нови имиња: TVi Core, TVi Pro и TVi Ultra. Првите извештаи за тоа се појавија на 2 и 3 декември 2026, а австралискиот ChannelNews, повикувајќи се на свој извор, тврди дека тоа ќе бидат трите нивоа на новата линија телевизори што Samsung ќе ја претстави на CES 2027. Samsung засега ништо од ова не потврдил. Ако се покаже точно, тоа би била најголемата промена во имињата на Samsung телевизорите во последната деценија."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е потврдено, а што не"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Потврдено е",
+              "bold": true
+            },
+            {
+              "text": " дека барањата за заштитни знаци постојат. Во нив нема имиња на модели, технологија на екранот ниту цени. "
+            },
+            {
+              "text": "Потврдено е и",
+              "bold": true
+            },
+            {
+              "text": " дека Samsung ги претставува новите производи на настанот The First Look, на 4 јануари 2027 во 19 часот по локално време, во хотелите Wynn и Encore во Лас Вегас. Кај нас тоа е 5 јануари во 4 часот наутро. Настанот ќе се пренесува во живо на Samsung Newsroom, на YouTube каналот на Samsung и на Samsung TV Plus."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Не е потврдено",
+              "bold": true
+            },
+            {
+              "text": " дека TVi ќе ги замени постојните имиња. Според ChannelNews, поделбата би била ваква:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TVi Core",
+                "bold": true
+              },
+              {
+                "text": " — влезно ниво"
+              }
+            ],
+            [
+              {
+                "text": "TVi Pro",
+                "bold": true
+              },
+              {
+                "text": " — пристапни подобри модели"
+              }
+            ],
+            [
+              {
+                "text": "TVi Ultra",
+                "bold": true
+              },
+              {
+                "text": " — најскапите модели"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Истиот извор наведува дека продажбата би почнала во март 2027. Не е јасно како во оваа шема би се вклопиле сегашните серии OLED, Neo QLED, Mini LED и Micro RGB. Тоа го признава и самиот ChannelNews."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027-r95h.webp",
+          "alt": "Samsung R95H Micro RGB телевизор со почетниот екран на Tizen",
+          "caption": "Samsung R95H, Micro RGB модел од 2026 година. Фото: Android Headlines"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи буквата „i“"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "На поканата за The First Look буквата „i“ во зборот „First“ свети, што повеќе сајтови го читаат како најава за повеќе вештачка интелигенција во телевизорите. Корејски медиуми и ChannelNews пишуваат за функции што Samsung наводно ги развива:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "телевизорот сам ја паузира сликата кога ќе излезеш од собата и продолжува кога ќе се вратиш;"
+              }
+            ],
+            [
+              {
+                "text": "сликата и звукот се прилагодуваат на собата и на местото каде седиш;"
+              }
+            ],
+            [
+              {
+                "text": "можеш да поставуваш прашања за она што го гледаш на екранот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ниту една од овие функции не е официјално најавена. Ако дојдат, најверојатно ќе бараат камера или сензор за присуство, па ќе вреди да провериш како се исклучуваат. За тоа што паметните телевизори веќе собираат за тебе, прочитај го текстот "
+            },
+            {
+              "text": "Твојот телевизор знае што гледаш",
+              "href": "/edu/televizorot-znae-sto-gledas-acr"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто Samsung менува нешто"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Позадината е деловна. Според ChannelNews, одделенијата за телевизори и апарати за домаќинство на Samsung во третиот квартал од 2026 имале оперативна загуба од околу 200 милијарди вони, двојно повеќе од година порано. Уделот на Samsung во светската продажба на телевизори, мерено во број на уреди, според Counterpoint паднал од 17 % во првиот квартал на 14 % во третиот, а Hisense е само околу еден процентен поен зад него. Мерено според вредноста, Samsung сè уште е убедливо прв, со 29,5 %."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Неофицијално се зборува и дека Samsung постепено ќе ја напушти ознаката QLED. За тоа, како и за протечените OLED модели S7J и S8J, пишувавме во текстот "
+            },
+            {
+              "text": "Samsung OLED 2027",
+              "href": "/novosti/samsung-oled-2027-s7j-s8j-protekuvanje"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-tvi-core-pro-ultra-ces-2027-nastan.webp",
+          "alt": "Претставување на Samsung телевизори на сцена пред публика, со натпис Next Innovation in TV",
+          "caption": "Samsung на едно од своите претставувања на нови телевизори. Фото: SmartHouse / ChannelNews"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Нови имиња не значат автоматски подобри телевизори. Технологијата ќе остане иста: LCD со Mini LED или Micro RGB и OLED. Ако TVi навистина дојде, внимавај што се крие зад секое ниво, бидејќи иста ознака може да покрива различни технологии на екранот. Тоа веќе се случуваше кај Samsung, на пример кога S90F од 2025 имаше различни панели во различни дијагонали."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Моделите за 2026 засега се добра купувачка. На пример, "
+            },
+            {
+              "text": "Samsung R95H од 65 инчи",
+              "href": "/tv/samsung/mre65r95hatxxh"
+            },
+            {
+              "text": " на 19 декември 2026 во Нептун чинеше 139.999 денари, со редовна цена од 194.999 денари. Повеќе за Micro RGB и останатите новитети на Samsung за 2026 во текстот "
+            },
+            {
+              "text": "Samsung во 2026: Micro RGB и мат екрани",
+              "href": "/novosti/samsung-2026-micro-rgb-matni-ekrani"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Не чекај имиња, чекај спецификации:",
+                "bold": true
+              },
+              {
+                "text": " пред купување провери ја технологијата на екранот, бројот на зони за затемнување и HDMI 2.1 приклучоците, а не ознаката на серијата."
+              }
+            ],
+            [
+              {
+                "text": "Моделите за 2027 нема да бидат евтини на почеток:",
+                "bold": true
+              },
+              {
+                "text": " ако ChannelNews е во право за март, во европските продавници тие ќе стигнат во пролетта, со највисоки цени."
+              }
+            ],
+            [
+              {
+                "text": "Провери ја приватноста:",
+                "bold": true
+              },
+              {
+                "text": " ако новите функции користат сензори за присуство, побарај во менито каде се исклучуваат."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung поднел барања за заштитни знаци за TVi Core, TVi Pro и TVi Ultra."
+              }
+            ],
+            [
+              {
+                "text": "Според ChannelNews, тоа би биле трите нивоа на линијата за 2027, со продажба од март. Samsung не потврдил."
+              }
+            ],
+            [
+              {
+                "text": "The First Look е на 4 јануари 2027 во Лас Вегас, кај нас 5 јануари во 4 часот наутро."
+              }
+            ],
+            [
+              {
+                "text": "Функциите како автоматско паузирање кога ќе излезеш од собата се неофицијални."
+              }
+            ],
+            [
+              {
+                "text": "Уделот на Samsung во продажбата на телевизори според Counterpoint паднал од 17 % на 14 % во 2026."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "SmartHouse — Samsung Set For Major CES TV Relaunch As Losses Mount And Chinese Rivals Close In",
+                "href": "https://www.smarthouse.com.au/samsung-set-for-major-ces-tv-relaunch-as-losses-mount-and-chinese-rivals-close-in/"
+              }
+            ],
+            [
+              {
+                "text": "Android Headlines — Samsung Is Dropping Hints About Its 2027 AI TVs Before CES Even Starts",
+                "href": "https://www.androidheadlines.com/2026/12/samsung-2027-ai-tvs-teasers-before-ces.html"
+              }
+            ],
+            [
+              {
+                "text": "SamMobile — Samsung announces The First Look event for CES 2027",
+                "href": "https://www.sammobile.com/news/samsung-announces-the-first-look-event-ces-2027-new-tv-appliances/"
+              }
+            ],
+            [
+              {
+                "text": "FlatpanelsHD — Newsarchive (2 декември 2026: Samsung trademarks TVi Core, Pro & Ultra ahead of CES 2027)",
+                "href": "https://www.flatpanelshd.com/newsarchive.php"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung во Велика Британија поднел барања за заштитни знаци за три нови имиња: TVi Core, TVi Pro и TVi Ultra. Првите извештаи за тоа се појавија на 2 и 3 декември 2026, а австралискиот ChannelNews, повикувајќи се на свој извор, тврди дека тоа ќе бидат трите нивоа на новата линија телевизори што Samsung ќе ја претстави на CES 2027. Samsung засега ништо од ова не потврдил. Ако се покаже точно, тоа би била најголемата промена во имињата на Samsung телевизорите во последната деценија.",
+        "Потврдено е дека барањата за заштитни знаци постојат. Во нив нема имиња на модели, технологија на екранот ниту цени. Потврдено е и дека Samsung ги претставува новите производи на настанот The First Look, на 4 јануари 2027 во 19 часот по локално време, во хотелите Wynn и Encore во Лас Вегас. Кај нас тоа е 5 јануари во 4 часот наутро. Настанот ќе се пренесува во живо на Samsung Newsroom, на YouTube каналот на Samsung и на Samsung TV Plus.",
+        "Не е потврдено дека TVi ќе ги замени постојните имиња. Според ChannelNews, поделбата би била ваква:",
+        "Истиот извор наведува дека продажбата би почнала во март 2027. Не е јасно како во оваа шема би се вклопиле сегашните серии OLED, Neo QLED, Mini LED и Micro RGB. Тоа го признава и самиот ChannelNews.",
+        "На поканата за The First Look буквата „i“ во зборот „First“ свети, што повеќе сајтови го читаат како најава за повеќе вештачка интелигенција во телевизорите. Корејски медиуми и ChannelNews пишуваат за функции што Samsung наводно ги развива:",
+        "Ниту една од овие функции не е официјално најавена. Ако дојдат, најверојатно ќе бараат камера или сензор за присуство, па ќе вреди да провериш како се исклучуваат. За тоа што паметните телевизори веќе собираат за тебе, прочитај го текстот Твојот телевизор знае што гледаш.",
+        "Позадината е деловна. Според ChannelNews, одделенијата за телевизори и апарати за домаќинство на Samsung во третиот квартал од 2026 имале оперативна загуба од околу 200 милијарди вони, двојно повеќе од година порано. Уделот на Samsung во светската продажба на телевизори, мерено во број на уреди, според Counterpoint паднал од 17 % во првиот квартал на 14 % во третиот, а Hisense е само околу еден процентен поен зад него. Мерено според вредноста, Samsung сè уште е убедливо прв, со 29,5 %.",
+        "Неофицијално се зборува и дека Samsung постепено ќе ја напушти ознаката QLED. За тоа, како и за протечените OLED модели S7J и S8J, пишувавме во текстот Samsung OLED 2027.",
+        "Нови имиња не значат автоматски подобри телевизори. Технологијата ќе остане иста: LCD со Mini LED или Micro RGB и OLED. Ако TVi навистина дојде, внимавај што се крие зад секое ниво, бидејќи иста ознака може да покрива различни технологии на екранот. Тоа веќе се случуваше кај Samsung, на пример кога S90F од 2025 имаше различни панели во различни дијагонали.",
+        "Моделите за 2026 засега се добра купувачка. На пример, Samsung R95H од 65 инчи на 19 декември 2026 во Нептун чинеше 139.999 денари, со редовна цена од 194.999 денари. Повеќе за Micro RGB и останатите новитети на Samsung за 2026 во текстот Samsung во 2026: Micro RGB и мат екрани."
+      ]
+    },
+    {
+      "id": "sony-tcl-bravia-inc-2027",
+      "slug": "sony-tcl-bravia-inc-2027",
+      "title": "Sony и TCL: BRAVIA Inc. ги презема Sony телевизорите во 2027",
+      "excerpt": "Од април 2027 Sony телевизорите ги развива и продава BRAVIA Inc., во која TCL има 51 %. Што се менува за купувачите и сопствениците на Sony во Македонија.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-02",
+      "publishAt": "2027-01-02 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/sony-tcl-bravia-inc-2027.webp",
+      "imageCaption": "Sony BRAVIA телевизор и логото на TCL, двата партнери во новата компанија BRAVIA Inc. Фото: GSMArena",
+      "imageCandidates": [
+        "/images/novosti/sony-tcl-bravia-inc-2027.webp",
+        "/images/novosti/sony-tcl-bravia-inc-2027.jpg",
+        "/images/novosti/sony-tcl-bravia-inc-2027.jpeg",
+        "/images/novosti/sony-tcl-bravia-inc-2027.png",
+        "/images/novosti/sony-tcl-bravia-inc-2027.avif",
+        "/images/novosti/sony-tcl-bravia-inc-2027.svg",
+        "/images/novosti/sony-tcl-bravia-inc-2027.jpg.jpg",
+        "/images/novosti/sony-tcl-bravia-inc-2027.jpeg.jpeg",
+        "/images/novosti/sony-tcl-bravia-inc-2027.png.png",
+        "/images/novosti/sony-tcl-bravia-inc-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sony нема да биде на саемот CES 2027 во Лас Вегас, што е прв пат од 1967 година. Причината е делумно и во телевизорите: од април 2027 Sony BRAVIA телевизорите повеќе нема да ги развива и продава само Sony, туку новата компанија BRAVIA Inc., во која кинескиот TCL има 51 %, а Sony 49 %. Договорот е потпишан на 31 март 2026, а заедничката компанија треба да почне да работи во април 2027, по одобрувањата од регулаторите. Ако имаш Sony телевизор или размислуваш да купиш, ова е она што засега се знае."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што се договорија Sony и TCL"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sony ќе го пренесе целиот бизнис со домашна забава во своја нова подружница, а TCL ќе запише акции и ќе стане мнозински сопственик. Според соопштенијата и извештаите на GSMArena, CE Pro и StereoNET:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Сопственост:",
+                "bold": true
+              },
+              {
+                "text": " TCL 51 %, Sony 49 %. Местата во управниот одбор се поделени подеднакво."
+              }
+            ],
+            [
+              {
+                "text": "Вредност:",
+                "bold": true
+              },
+              {
+                "text": " бизнисот е проценет на околу 102,8 милијарди јени, а TCL плаќа околу 75,4 милијарди јени, приближно 474 милиони долари."
+              }
+            ],
+            [
+              {
+                "text": "Седиште:",
+                "bold": true
+              },
+              {
+                "text": " зградата на Sony во Осаки, Токио."
+              }
+            ],
+            [
+              {
+                "text": "Што опфаќа:",
+                "bold": true
+              },
+              {
+                "text": " телевизори, проектори, soundbar-и и звучници, професионални екрани и AV-ресивери."
+              }
+            ],
+            [
+              {
+                "text": "Почеток:",
+                "bold": true
+              },
+              {
+                "text": " април 2027, ако регулаторите го одобрат договорот."
+              }
+            ],
+            [
+              {
+                "text": "Фабрики:",
+                "bold": true
+              },
+              {
+                "text": " фабриката на Sony во Малезија преминува кај TCL, а разговорите за фабриката во Шангај продолжуваат."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "BRAVIA Inc. ќе се грижи за развојот, дизајнот, производството, продажбата, логистиката и поддршката на купувачите. Производите и понатаму ќе се продаваат под имињата Sony и BRAVIA. TCL паралелно продолжува да продава телевизори под своето име."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/sony-tcl-bravia-inc-2027-bravia-linija.webp",
+          "alt": "Sony BRAVIA линијата со телевизорите BRAVIA 7, 8 и 9, soundbar-и и проектори",
+          "caption": "Sony BRAVIA линијата: телевизори, soundbar-и и проектори, сите дел од договорот со TCL. Фото: Sony"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто Sony нема да биде на CES"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sony на 28 септември 2026 потврди дека ниту таа ниту нејзините поврзани компании нема да излагаат на CES 2027. Во изјавата за Bloomberg компанијата вели дека постојано ги преиспитува своите настани и дека се фокусира повеќе на забавата: игри, аниме, филмови и музика. Engadget пишува дека Sony се повлекува од дел од потрошувачката електроника, вклучително и телевизорите, по договорот со TCL. Каде и кога ќе ги претстави моделите за 2027, Sony не кажала."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто TCL"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sony продава мал дел од телевизорите во светот. Според eCoustics, Sony има околу 2 % од светската продажба во број на уреди, а TCL е втор со околу 16 %. TCL има сопствено производство на панели и искуство со Mini LED, за кое пишувавме во текстот за "
+            },
+            {
+              "text": "TCL SQD-Mini LED од 115 инчи на CES 2027",
+              "href": "/novosti/tcl-115-sqd-mini-led-ces-2027"
+            },
+            {
+              "text": ". Sony, од друга страна, донесува име, обработка на слика и звук и репутација. Sony Bravia 9 II на годинешниот HDTVTest Shootout беше прогласен за најдобар LCD телевизор, за што пишувавме во текстот за "
+            },
+            {
+              "text": "RGB LED телевизорите",
+              "href": "/novosti/rgb-led-televizori-2026-makedonija"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/sony-tcl-bravia-inc-2027-fabrika.webp",
+          "alt": "Графика со натпис BRAVIA Inc. и телевизор пред производна линија",
+          "caption": "BRAVIA Inc. ќе ги развива и произведува Sony телевизорите од април 2027. Фото: StereoNET"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во моментов ништо не се менува. Sony телевизорите кај нас се продаваат и сервисираат како досега, а моделите за 2026 се развиени од Sony, пред заедничката компанија да почне да работи. StereoNET оценува дека влијанието врз купувачите треба да биде минимално. Сепак, ниту Sony ниту TCL засега не објавиле детали за гаранциите, сервисот и ажурирањата на софтверот по април 2027."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "На 19 декември 2026 во нашите продавници можеше да се најдат, на пример:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Sony BRAVIA 6 OLED од 65 инчи",
+                "href": "/tv/sony/k65a65pb.cei"
+              },
+              {
+                "text": " во Сетек за 86.999 денари и во Анхоч за 88.990 денари. Повеќе за овој модел во текстот "
+              },
+              {
+                "text": "Sony BRAVIA 6 OLED 2026",
+                "href": "/novosti/sony-bravia-6-oled-2026-makedonija"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Sony K55XR55B, Mini LED од 55 инчи",
+                "href": "/tv/sony/k55xr55b.cei"
+              },
+              {
+                "text": ", во Сетек за 64.995 денари наместо 94.999."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Совети пред купување:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ако купуваш сега:",
+                "bold": true
+              },
+              {
+                "text": " гаранцијата ја дава продавницата и увозникот, па побарај ја на писмено, со точен рок и сервис."
+              }
+            ],
+            [
+              {
+                "text": "Не купувај од страв дека Sony „исчезнува“:",
+                "bold": true
+              },
+              {
+                "text": " името BRAVIA останува, а телевизорите веќе работат на Google TV, кој не зависи од тоа кој е сопственик."
+              }
+            ],
+            [
+              {
+                "text": "Ако чекаш модел за 2027:",
+                "bold": true
+              },
+              {
+                "text": " првите BRAVIA модели развиени под TCL најверојатно ќе стигнат дури по април 2027. Пред купување провери ги првите независни тестови."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Sony и TCL на 31 март 2026 го потпишаа договорот за BRAVIA Inc."
+              }
+            ],
+            [
+              {
+                "text": "TCL има 51 %, Sony 49 %. Компанијата треба да почне да работи во април 2027."
+              }
+            ],
+            [
+              {
+                "text": "Телевизорите, проекторите и звучниците и понатаму ќе се викаат Sony и BRAVIA."
+              }
+            ],
+            [
+              {
+                "text": "Sony нема да биде на CES 2027, за прв пат од 1967 година."
+              }
+            ],
+            [
+              {
+                "text": "За гаранциите и сервисот по април 2027 засега нема официјални информации."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Sony — соопштение за договорот со TCL (31 март 2026)",
+                "href": "https://www.sony.co.jp/en/news-release/202603/26-0331E/"
+              }
+            ],
+            [
+              {
+                "text": "GSMArena — Sony signs definitive agreement with TCL for Bravia TVs",
+                "href": "https://www.gsmarena.com/sony_signs_definitive_agreement_with_tcl_for_bravia_tvs-news-72185.php"
+              }
+            ],
+            [
+              {
+                "text": "CE Pro — Sony, TCL Establish BRAVIA Inc.",
+                "href": "https://www.cepro.com/news/sony-tcl-establish-bravia-inc-marking-major-shift-in-home-entertainment-market/626099/"
+              }
+            ],
+            [
+              {
+                "text": "StereoNET — Sony Locks In TCL Partnership as BRAVIA Joint Venture Moves Ahead",
+                "href": "https://www.stereonet.com/news/sony-locks-in-tcl-partnership-bravia-joint-venture-moves-ahead"
+              }
+            ],
+            [
+              {
+                "text": "eCoustics — It's Official! Sony + TCL = BRAVIA, Inc.",
+                "href": "https://www.ecoustics.com/news/official-sony-tcl-bravia-means/"
+              }
+            ],
+            [
+              {
+                "text": "Engadget — Sony is skipping CES in 2027",
+                "href": "https://www.engadget.com/2270734/sony-is-skipping-ces-in-2027-as-it-focuses-more-on-entertainment/"
+              }
+            ],
+            [
+              {
+                "text": "Gadget Review — Sony Is Skipping CES 2027 for the First Time Since 1967",
+                "href": "https://www.gadgetreview.com/sony-is-skipping-ces-2027-for-the-first-time-since-1967"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Sony нема да биде на саемот CES 2027 во Лас Вегас, што е прв пат од 1967 година. Причината е делумно и во телевизорите: од април 2027 Sony BRAVIA телевизорите повеќе нема да ги развива и продава само Sony, туку новата компанија BRAVIA Inc., во која кинескиот TCL има 51 %, а Sony 49 %. Договорот е потпишан на 31 март 2026, а заедничката компанија треба да почне да работи во април 2027, по одобрувањата од регулаторите. Ако имаш Sony телевизор или размислуваш да купиш, ова е она што засега се знае.",
+        "Sony ќе го пренесе целиот бизнис со домашна забава во своја нова подружница, а TCL ќе запише акции и ќе стане мнозински сопственик. Според соопштенијата и извештаите на GSMArena, CE Pro и StereoNET:",
+        "BRAVIA Inc. ќе се грижи за развојот, дизајнот, производството, продажбата, логистиката и поддршката на купувачите. Производите и понатаму ќе се продаваат под имињата Sony и BRAVIA. TCL паралелно продолжува да продава телевизори под своето име.",
+        "Sony на 28 септември 2026 потврди дека ниту таа ниту нејзините поврзани компании нема да излагаат на CES 2027. Во изјавата за Bloomberg компанијата вели дека постојано ги преиспитува своите настани и дека се фокусира повеќе на забавата: игри, аниме, филмови и музика. Engadget пишува дека Sony се повлекува од дел од потрошувачката електроника, вклучително и телевизорите, по договорот со TCL. Каде и кога ќе ги претстави моделите за 2027, Sony не кажала.",
+        "Sony продава мал дел од телевизорите во светот. Според eCoustics, Sony има околу 2 % од светската продажба во број на уреди, а TCL е втор со околу 16 %. TCL има сопствено производство на панели и искуство со Mini LED, за кое пишувавме во текстот за TCL SQD-Mini LED од 115 инчи на CES 2027. Sony, од друга страна, донесува име, обработка на слика и звук и репутација. Sony Bravia 9 II на годинешниот HDTVTest Shootout беше прогласен за најдобар LCD телевизор, за што пишувавме во текстот за RGB LED телевизорите.",
+        "Во моментов ништо не се менува. Sony телевизорите кај нас се продаваат и сервисираат како досега, а моделите за 2026 се развиени од Sony, пред заедничката компанија да почне да работи. StereoNET оценува дека влијанието врз купувачите треба да биде минимално. Сепак, ниту Sony ниту TCL засега не објавиле детали за гаранциите, сервисот и ажурирањата на софтверот по април 2027.",
+        "На 19 декември 2026 во нашите продавници можеше да се најдат, на пример:",
+        "Совети пред купување:"
+      ]
+    },
+    {
+      "id": "tcl-115-sqd-mini-led-ces-2027",
+      "slug": "tcl-115-sqd-mini-led-ces-2027",
+      "title": "TCL на CES 2027: SQD-Mini LED телевизор од 115 инчи",
+      "excerpt": "TCL на CES 2027 премиерно ќе покаже SQD-Mini LED телевизор од 115 инчи. Што е потврдено, што е само шпекулација и што значи тоа за купувачите кај нас.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-02",
+      "publishAt": "2027-01-02 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/tcl-115-sqd-mini-led-ces-2027.webp",
+      "imageCaption": "Официјалната најава на TCL за CES 2027, со SQD-Mini LED телевизор во прв план. Фото: TCL",
+      "imageCandidates": [
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.webp",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.jpg",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.jpeg",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.png",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.avif",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.svg",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.jpg.jpg",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.jpeg.jpeg",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.png.png",
+        "/images/novosti/tcl-115-sqd-mini-led-ces-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TCL на 15 декември 2026 објави дека на саемот CES 2027 во Лас Вегас светски премиерно ќе прикаже SQD-Mini LED телевизор од 115 инчи. Тоа е прв пат TCL да ја донесе својата најнова Mini LED генерација на толку голем екран. Покрај телевизорот, на штандот ќе има и монитор со истата технологија, кој TCL го претставува како прв SQD-Mini LED монитор во светот. Име на моделот, цена и датум на продажба засега не се објавени."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што точно најави TCL"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Соопштението на TCL е кратко и повеќе зборува за вештачката интелигенција отколку за самите екрани. Мотото на штандот е „AI for Real“. Потврдено е следново:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "SQD-Mini LED телевизор од 115 инчи",
+                "bold": true
+              },
+              {
+                "text": ", светска премиера на CES 2027."
+              }
+            ],
+            [
+              {
+                "text": "Прв SQD-Mini LED монитор",
+                "bold": true
+              },
+              {
+                "text": ", без објавена дијагонала."
+              }
+            ],
+            [
+              {
+                "text": "NXTPAPER",
+                "bold": true
+              },
+              {
+                "text": " таблети и телефони со екран што не рефлектира, како и RayNeo очила за проширена реалност."
+              }
+            ],
+            [
+              {
+                "text": "Каде и кога:",
+                "bold": true
+              },
+              {
+                "text": " Las Vegas Convention Center, Централна хала, штанд 25008, од 6 до 9 јануари 2027."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TCL за себе вели дека е бренд број еден во светот за Mini LED и за многу големи телевизори, што во фуснотата го дефинира како 85 инчи и повеќе. Тоа е тврдење на самиот производител, но објаснува зошто токму големата дијагонала е во центарот на најавата."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/tcl-115-sqd-mini-led-ces-2027-x11l.webp",
+          "alt": "TCL X11L SQD-Mini LED телевизор со шарена слика на штандот на TCL",
+          "caption": "TCL X11L, првиот модел од SQD-Mini LED генерацијата, на штандот на TCL. Фото: AVPasión"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е SQD-Mini LED"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "SQD-Mini LED е генерацијата Mini LED што TCL ја претстави на CES 2026 со флагманот X11L. Како и секој Mini LED, тоа е LCD телевизор со илјадници ситни диоди во позадинското светло, поделени на зони што се затемнуваат одделно. Целта е црната да биде поцрна, а светлите делови посветли, без цената и ризикот од изгорување кај OLED."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Колку добро функционира во пракса покажа годинешниот HDTVTest Shootout, каде X11L заврши втор меѓу сите LCD телевизори, веднаш зад Sony Bravia 9 II. Повеќе за тоа во текстот за "
+            },
+            {
+              "text": "RGB LED телевизорите во 2026",
+              "href": "/novosti/rgb-led-televizori-2026-makedonija"
+            },
+            {
+              "text": ", а за помалите модели од истата генерација, како C7L, во нашиот "
+            },
+            {
+              "text": "преглед на Mini LED телевизорите",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е шпекулација"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Шпанскиот сајт AVPasión на 15 декември објави подетални очекувања за телевизорот од 115 инчи: меѓу 20.000 и 30.000 зони за затемнување, максимална осветленост околу 10.000 нити и можно име X11M Max. Ниту една од овие бројки не е потврдена од TCL. Ги наведуваме само за да знаеш што ќе се пишува пред саемот. Држи се до официјалните спецификации, кои се очекуваат на CES."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "AVPasión претпоставува и дека новиот модел ќе го замени TCL X955 Max, досегашниот TCL од 115 инчи. И ова е нагаѓање, а не информација од TCL."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Телевизор од 115 инчи не е за секоја дневна соба. Дијагоналата е околу 2,9 метри, а за удобно гледање треба растојание од најмалку три и пол до четири метри. Пред да размислуваш за ваква големина, провери го нашиот водич "
+            },
+            {
+              "text": "колкав телевизор ти треба според растојанието",
+              "href": "/edu/kolkav-televizor-za-tvojata-soba"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во нашиот каталог веќе постои "
+            },
+            {
+              "text": "TCL 115X955",
+              "href": "/tv/tcl/115x955"
+            },
+            {
+              "text": ", Mini LED модел од 2024. Во моментот на пишување не го најдовме со активна понуда кај продавниците што ги следиме. За новиот SQD модел од 115 инчи нема информации дали и кога ќе стигне во Европа, а уште помалку кај нас. Моделите од CES обично стигнуваат во европските продавници во пролетта или летото, а најголемите дијагонали често доаѓаат последни и по нарачка."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/tcl-115-sqd-mini-led-ces-2027-x955.webp",
+          "alt": "TCL 115X955 Mini LED телевизор од 115 инчи, гледан однапред",
+          "caption": "TCL 115X955, Mini LED телевизор од 115 инчи од 2024 година. Фото: TCL / Сетек"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Совети пред купување"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ако ти треба голем телевизор сега:",
+                "bold": true
+              },
+              {
+                "text": " не чекај модел што можеби нема ни да стигне кај нас оваа година. Од истата SQD-Mini LED генерација кај нас веќе се продава "
+              },
+              {
+                "text": "TCL C7L од 98 инчи",
+                "href": "/tv/tcl/98%20c7l"
+              },
+              {
+                "text": ", кој на 19 декември 2026 во Нептун чинеше 149.999 денари."
+              }
+            ],
+            [
+              {
+                "text": "Провери го просторот и пристапот:",
+                "bold": true
+              },
+              {
+                "text": " телевизор од 115 инчи тешко минува низ стандардна врата и лифт. Побарај од продавницата димензии на пакувањето пред да нарачаш."
+              }
+            ],
+            [
+              {
+                "text": "Не купувај според нитите на кутијата:",
+                "bold": true
+              },
+              {
+                "text": " вредностите од соопштенијата се максимални, мерени на мал дел од екранот. Повеќе за тоа во текстот за "
+              },
+              {
+                "text": "триковите во спецификациите",
+                "href": "/edu/trikovi-vo-specifikaciite-na-televizorite"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Следи ги тестовите по CES:",
+                "bold": true
+              },
+              {
+                "text": " вистинската слика за еден телевизор ја даваат независните рецензии, а не демонстрациите на саемот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TCL на 15 декември 2026 најави SQD-Mini LED телевизор од 115 инчи за CES 2027."
+              }
+            ],
+            [
+              {
+                "text": "Штандот е во Централната хала на LVCC, од 6 до 9 јануари 2027."
+              }
+            ],
+            [
+              {
+                "text": "Име, цена, осветленост и број на зони официјално не се објавени."
+              }
+            ],
+            [
+              {
+                "text": "Бројките што кружат, како 10.000 нити, се шпекулации, не податоци од TCL."
+              }
+            ],
+            [
+              {
+                "text": "Достапност во Македонија засега не е позната."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TCL — TCL to Showcase \"AI for Real\" at CES 2027",
+                "href": "https://www.tcl.com/global/en/news/tcl-to-showcase-ai-for-real-at-ces-2027-expanding-the-frontiers-of-ai-through-display-innovation-and-an-evolving-intelligent-ecosystem"
+              }
+            ],
+            [
+              {
+                "text": "Residential Systems — TCL to Showcase \"AI for Real\" at CES 2027",
+                "href": "https://www.residentialsystems.com/events/ces/tcl-to-showcase-ai-for-real-at-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "AVPasión — TCL presentará el televisor SQD-Mini LED de 115 pulgadas en el CES 2027",
+                "href": "https://www.avpasion.com/tcl-televisor-sqd-mini-led-115-pulgadas-ces-2027/"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — TCL launches next-gen SQD mini-LED TV at CES 2026",
+                "href": "https://www.techradar.com/televisions/tcl-launches-next-gen-sqd-mini-led-tv-at-ces-the-best-tv-in-the-market-for-2026"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "TCL на 15 декември 2026 објави дека на саемот CES 2027 во Лас Вегас светски премиерно ќе прикаже SQD-Mini LED телевизор од 115 инчи. Тоа е прв пат TCL да ја донесе својата најнова Mini LED генерација на толку голем екран. Покрај телевизорот, на штандот ќе има и монитор со истата технологија, кој TCL го претставува како прв SQD-Mini LED монитор во светот. Име на моделот, цена и датум на продажба засега не се објавени.",
+        "Соопштението на TCL е кратко и повеќе зборува за вештачката интелигенција отколку за самите екрани. Мотото на штандот е „AI for Real“. Потврдено е следново:",
+        "TCL за себе вели дека е бренд број еден во светот за Mini LED и за многу големи телевизори, што во фуснотата го дефинира како 85 инчи и повеќе. Тоа е тврдење на самиот производител, но објаснува зошто токму големата дијагонала е во центарот на најавата.",
+        "SQD-Mini LED е генерацијата Mini LED што TCL ја претстави на CES 2026 со флагманот X11L. Како и секој Mini LED, тоа е LCD телевизор со илјадници ситни диоди во позадинското светло, поделени на зони што се затемнуваат одделно. Целта е црната да биде поцрна, а светлите делови посветли, без цената и ризикот од изгорување кај OLED.",
+        "Колку добро функционира во пракса покажа годинешниот HDTVTest Shootout, каде X11L заврши втор меѓу сите LCD телевизори, веднаш зад Sony Bravia 9 II. Повеќе за тоа во текстот за RGB LED телевизорите во 2026, а за помалите модели од истата генерација, како C7L, во нашиот преглед на Mini LED телевизорите.",
+        "Шпанскиот сајт AVPasión на 15 декември објави подетални очекувања за телевизорот од 115 инчи: меѓу 20.000 и 30.000 зони за затемнување, максимална осветленост околу 10.000 нити и можно име X11M Max. Ниту една од овие бројки не е потврдена од TCL. Ги наведуваме само за да знаеш што ќе се пишува пред саемот. Држи се до официјалните спецификации, кои се очекуваат на CES.",
+        "AVPasión претпоставува и дека новиот модел ќе го замени TCL X955 Max, досегашниот TCL од 115 инчи. И ова е нагаѓање, а не информација од TCL.",
+        "Телевизор од 115 инчи не е за секоја дневна соба. Дијагоналата е околу 2,9 метри, а за удобно гледање треба растојание од најмалку три и пол до четири метри. Пред да размислуваш за ваква големина, провери го нашиот водич колкав телевизор ти треба според растојанието.",
+        "Во нашиот каталог веќе постои TCL 115X955, Mini LED модел од 2024. Во моментот на пишување не го најдовме со активна понуда кај продавниците што ги следиме. За новиот SQD модел од 115 инчи нема информации дали и кога ќе стигне во Европа, а уште помалку кај нас. Моделите од CES обично стигнуваат во европските продавници во пролетта или летото, а најголемите дијагонали често доаѓаат последни и по нарачка."
+      ]
+    },
     {
       "id": "hisense-multi-primary-rgb-miniled-ces-2027",
       "slug": "hisense-multi-primary-rgb-miniled-ces-2027",
