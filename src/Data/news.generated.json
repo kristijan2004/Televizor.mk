@@ -1,9 +1,1557 @@
 {
-  "generatedAt": "2026-12-19T19:31:25.318Z",
+  "generatedAt": "2026-12-20T08:55:33.784Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "lg-b7-oled-2027-pomala-potrosuvacka",
+      "slug": "lg-b7-oled-2027-pomala-potrosuvacka",
+      "title": "LG B7 OLED 2027: етикета открива 27 % помала потрошувачка",
+      "excerpt": "Наследникот на најевтиниот LG OLED се појави во три бази за сертификати. Етикетата од Хонг Конг покажува 27 % помала потрошувачка од B6. Што тоа значи.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.webp",
+      "imageCaption": "LG B6 OLED, моделот од 2026 што B7 треба да го наследи. Фото: What Hi-Fi?",
+      "imageCandidates": [
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.webp",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.jpg",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.jpeg",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.png",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.avif",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.svg",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.jpg.jpg",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.jpeg.jpeg",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.png.png",
+        "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG B7, наследникот на најпристапната LG OLED серија, уште не е најавен, но веќе се појави во бази за сертификати во Јужна Кореја, Хонг Конг и Сингапур. Најинтересна е енергетската етикета од Хонг Конг: моделот од 83 инчи троши 141 kWh годишно, наспроти 194 kWh кај B6 со иста дијагонала. Тоа е околу 27 % помалку. Според сите што пишуваа за ова, најверојатната причина е нов тип OLED панел. LG тоа официјално не го потврдил."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што покажуваат пријавите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Податоците доаѓаат од три различни места:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Јужна Кореја (Safety Korea):",
+                "bold": true
+              },
+              {
+                "text": " пет модели, 48OLEDB7, 55OLEDB7, 65OLEDB7, 77OLEDB7 и 83OLEDB7, значи истите дијагонали од 48 до 83 инчи како кај B6. Пријавите ги објави Gadget Review во ноември 2026."
+              }
+            ],
+            [
+              {
+                "text": "Хонг Конг:",
+                "bold": true
+              },
+              {
+                "text": " енергетската етикета за моделот од 83 инчи покажува 141 kWh годишно и највисока оценка 1. B6 од 83 инчи има 194 kWh и оценка 2."
+              }
+            ],
+            [
+              {
+                "text": "Сингапур:",
+                "bold": true
+              },
+              {
+                "text": " моделот од 77 инчи троши 9 % помалку од претходникот. За моделот од 48 инчи изворите се разидуваат, но се согласуваат дека таму разлика нема."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Податоците од Хонг Конг и Сингапур први ги забележаа корисници на форумот AVSForum, а ги пренесоа FlatpanelsHD, What Hi-Fi?, HDTVTest и Notebookcheck на 3 и 5 декември 2026."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто ова не е трик со осветленоста"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Потрошувачката може вештачки да се намали ако производителот ја намали стандардната осветленост. HDTVTest и Notebookcheck објаснуваат дека правилата во Хонг Конг тоа го спречуваат. Во режимот во кој се мери потрошувачката, телевизорот мора да има најмалку 65 % од својата максимална осветленост. Според нив, ниту помала осветленост не би можела да објасни разлика од 27 %."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka-dnevna-soba.webp",
+          "alt": "LG OLED телевизор на ногарки во светла дневна соба со поглед кон градот",
+          "caption": "LG OLED телевизор во дневна соба. LG ќе ги претстави моделите за 2027 на почетокот на јануари. Фото: LG"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Новиот панел со два слоја"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Летото 2026 LG Display, фабриката што ги прави OLED панелите за LG, но и за други брендови, покажа нов WOLED панел со два емисиони слоја наместо три. Сегашниот панел со три слоја, наречен OLED SE, се користи во LG B6, Sony BRAVIA 6, Philips OLED761 и Samsung S85H. За него пишувавме во текстот "
+            },
+            {
+              "text": "OLED станува посветол и поевтин",
+              "href": "/novosti/oled-se-poevtini-oled-televizori"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според LG Display и HDTVTest, новиот панел носи:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Помала потрошувачка,",
+                "bold": true
+              },
+              {
+                "text": " затоа што работи на понизок напон."
+              }
+            ],
+            [
+              {
+                "text": "Пошироки бои:",
+                "bold": true
+              },
+              {
+                "text": " 82,5 % од стандардот BT.2020, наспроти 76,5 % кај OLED SE."
+              }
+            ],
+            [
+              {
+                "text": "Малку поголема осветленост,",
+                "bold": true
+              },
+              {
+                "text": " без објавена бројка во нити."
+              }
+            ],
+            [
+              {
+                "text": "Поевтино производство,",
+                "bold": true
+              },
+              {
+                "text": " бидејќи еден слој помалку значи помалку материјал и поедноставна изработка."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кој тип OLED панел што нуди, објаснивме во водичот "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што уште не знаеме"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG не потврдил дека B7 го користи новиот панел. Сите извори тоа го наведуваат како најверојатно објаснување, не како факт. Нема ни податоци за осветленоста, освежувањето и цената. Поевтиното производство не мора да значи пониска цена. Меморијата за телевизорите поскапе, а Бек Сун-пил од LG во интервју за T3 изјавил дека кризата со RAM меморијата би можела да заврши дури кон крајот на 2027 или на почетокот на 2028."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG ги претставува новитетите на настанот The Preview во Лас Вегас, од 4 до 8 јануари 2027. Таму ќе биде и "
+            },
+            {
+              "text": "LG OLED evo W7 од 97 инчи",
+              "href": "/novosti/lg-oled-evo-w7-97-inchi-ces-2027"
+            },
+            {
+              "text": ". Дали B7, C7 и G7 ќе бидат прикажани таму, LG не кажал."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-b7-oled-2027-pomala-potrosuvacka-merenje.webp",
+          "alt": "LG B6 OLED телевизор на маса за тестирање со мерен инструмент пред екранот",
+          "caption": "LG B6 при мерење на бои и осветленост. Сегашниот модел има панел OLED SE со три слоја. Фото: TechRadar"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "B6 се продава кај нас во повеќе дијагонали, на пример "
+            },
+            {
+              "text": "LG B6 од 65 инчи",
+              "href": "/tv/lg/65b62la"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "LG B6 од 55 инчи",
+              "href": "/tv/lg/55%20b6%20elc"
+            },
+            {
+              "text": ". Целата линија за 2026 ја објаснивме во текстот "
+            },
+            {
+              "text": "LG OLED 2026: B6, C6, G6 и W6",
+              "href": "/novosti/lg-oled-2026-b6-c6-g6-w6"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Разликата во струја е мала во денари.",
+                "bold": true
+              },
+              {
+                "text": " Кај моделот од 83 инчи заштедата е околу 53 kWh годишно. Тоа е фин бонус, но не е причина да чекаш половина година."
+              }
+            ],
+            [
+              {
+                "text": "Бојата е поважна од струјата.",
+                "bold": true
+              },
+              {
+                "text": " Поширокиот опсег на бои е вистинското подобрување, особено за HDR филмови."
+              }
+            ],
+            [
+              {
+                "text": "Ако купуваш сега:",
+                "bold": true
+              },
+              {
+                "text": " B6 е и понатаму добар избор, а цените на моделите од 2026 обично паѓаат кога ќе се најават наследниците."
+              }
+            ],
+            [
+              {
+                "text": "Ако не брзаш:",
+                "bold": true
+              },
+              {
+                "text": " почекај ги официјалните спецификации и првите независни тестови на B7."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG B7 се појави во бази за сертификати во Кореја, Хонг Конг и Сингапур, во пет дијагонали од 48 до 83 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Моделот од 83 инчи троши 141 kWh годишно, наспроти 194 kWh кај B6, или околу 27 % помалку."
+              }
+            ],
+            [
+              {
+                "text": "Најверојатната причина е новиот WOLED панел со два слоја, со 82,5 % BT.2020."
+              }
+            ],
+            [
+              {
+                "text": "LG ништо не потврдил. Новитетите се претставуваат од 4 јануари 2027."
+              }
+            ],
+            [
+              {
+                "text": "B6 се продава кај нас и останува добар избор додека B7 не стигне."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HDTVTest — LG's upcoming B7 TV could be the first to feature its new two-stack OLED panel",
+                "href": "https://www.hdtvtest.co.uk/news/lg-s-upcoming-b7-tv-could-be-the-first-to-feature-its-new-two-stack-oled-panel"
+              }
+            ],
+            [
+              {
+                "text": "What Hi-Fi? — LG's budget OLED TV series could be getting a significant panel upgrade for 2027",
+                "href": "https://www.whathifi.com/tv-home-cinema/televisions/lgs-budget-oled-tv-series-could-be-getting-a-significant-panel-upgrade-for-2027-according-to-this-early-listing"
+              }
+            ],
+            [
+              {
+                "text": "Notebookcheck — LG B7 OLED 2027 leaks hint at efficient 2-layer panel",
+                "href": "https://www.notebookcheck.net/LG-B7-OLED-2027-leaks-hint-at-efficient-2-layer-panel.1467057.0.html"
+              }
+            ],
+            [
+              {
+                "text": "Gadget Review — LG's 2027 OLED lineup begins to take shape with five new OLED smart TVs",
+                "href": "https://www.gadgetreview.com/lgs-2027-oled-lineup-begins-to-take-shape-with-five-new-oled-smart-tvs"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — LG's next cheaper OLED TV looks like it'll have a big screen upgrade",
+                "href": "https://www.techradar.com/televisions/lgs-next-cheaper-oled-tv-looks-like-itll-have-a-big-screen-upgrade-a-regulation-label-for-the-lg-b7-suggests-it-could-have-a-new-2-layer-panel-and-that-might-be-great-news-for-its-price"
+              }
+            ],
+            [
+              {
+                "text": "T3 — RAM crisis could be over \"end of next year or early 2028\": LG talks OLED TV tech plans",
+                "href": "https://www.t3.com/tech/tvs/ramageddon-crisis-could-soon-be-over-says-lg-2026"
+              }
+            ],
+            [
+              {
+                "text": "ChannelNews — LG's affordable OLED TVs tipped for big efficiency boost in 2027",
+                "href": "https://www.channelnews.com.au/lgs-affordable-oled-tvs-tipped-for-big-efficiency-boost-in-2027/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "LG B7, наследникот на најпристапната LG OLED серија, уште не е најавен, но веќе се појави во бази за сертификати во Јужна Кореја, Хонг Конг и Сингапур. Најинтересна е енергетската етикета од Хонг Конг: моделот од 83 инчи троши 141 kWh годишно, наспроти 194 kWh кај B6 со иста дијагонала. Тоа е околу 27 % помалку. Според сите што пишуваа за ова, најверојатната причина е нов тип OLED панел. LG тоа официјално не го потврдил.",
+        "Податоците доаѓаат од три различни места:",
+        "Податоците од Хонг Конг и Сингапур први ги забележаа корисници на форумот AVSForum, а ги пренесоа FlatpanelsHD, What Hi-Fi?, HDTVTest и Notebookcheck на 3 и 5 декември 2026.",
+        "Потрошувачката може вештачки да се намали ако производителот ја намали стандардната осветленост. HDTVTest и Notebookcheck објаснуваат дека правилата во Хонг Конг тоа го спречуваат. Во режимот во кој се мери потрошувачката, телевизорот мора да има најмалку 65 % од својата максимална осветленост. Според нив, ниту помала осветленост не би можела да објасни разлика од 27 %.",
+        "Летото 2026 LG Display, фабриката што ги прави OLED панелите за LG, но и за други брендови, покажа нов WOLED панел со два емисиони слоја наместо три. Сегашниот панел со три слоја, наречен OLED SE, се користи во LG B6, Sony BRAVIA 6, Philips OLED761 и Samsung S85H. За него пишувавме во текстот OLED станува посветол и поевтин.",
+        "Според LG Display и HDTVTest, новиот панел носи:",
+        "Кој тип OLED панел што нуди, објаснивме во водичот QD-OLED наспроти WOLED.",
+        "LG не потврдил дека B7 го користи новиот панел. Сите извори тоа го наведуваат како најверојатно објаснување, не како факт. Нема ни податоци за осветленоста, освежувањето и цената. Поевтиното производство не мора да значи пониска цена. Меморијата за телевизорите поскапе, а Бек Сун-пил од LG во интервју за T3 изјавил дека кризата со RAM меморијата би можела да заврши дури кон крајот на 2027 или на почетокот на 2028.",
+        "LG ги претставува новитетите на настанот The Preview во Лас Вегас, од 4 до 8 јануари 2027. Таму ќе биде и LG OLED evo W7 од 97 инчи. Дали B7, C7 и G7 ќе бидат прикажани таму, LG не кажал.",
+        "B6 се продава кај нас во повеќе дијагонали, на пример LG B6 од 65 инчи и LG B6 од 55 инчи. Целата линија за 2026 ја објаснивме во текстот LG OLED 2026: B6, C6, G6 и W6."
+      ]
+    },
+    {
+      "id": "nvidia-shield-tv-2-android-16",
+      "slug": "nvidia-shield-tv-2-android-16",
+      "title": "Nvidia Shield TV 2: код открива Android 16 и 4 GB RAM",
+      "excerpt": "Во кодот на YouTube и Android се појави нов Nvidia Shield со Android 16, 4 GB RAM и Dolby Vision. Што е потврдено и што значи за твојот телевизор.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 11:00",
+      "readTime": 4,
+      "image": "/images/novosti/nvidia-shield-tv-2-android-16.webp",
+      "imageCaption": "Nvidia Shield TV Pro од 2019 со далечинскиот управувач. Наследникот засега е познат само од кодот. Фото: Nvidia / Notebookcheck",
+      "imageCandidates": [
+        "/images/novosti/nvidia-shield-tv-2-android-16.webp",
+        "/images/novosti/nvidia-shield-tv-2-android-16.jpg",
+        "/images/novosti/nvidia-shield-tv-2-android-16.jpeg",
+        "/images/novosti/nvidia-shield-tv-2-android-16.png",
+        "/images/novosti/nvidia-shield-tv-2-android-16.avif",
+        "/images/novosti/nvidia-shield-tv-2-android-16.svg",
+        "/images/novosti/nvidia-shield-tv-2-android-16.jpg.jpg",
+        "/images/novosti/nvidia-shield-tv-2-android-16.jpeg.jpeg",
+        "/images/novosti/nvidia-shield-tv-2-android-16.png.png",
+        "/images/novosti/nvidia-shield-tv-2-android-16.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Nvidia Shield TV, уредот што многумина го сметаат за најдобриот Android TV плеер, не доби нов модел од 2019, но тоа би можело да се смени. На 15 декември 2026 Android Authority објави дека во изворниот код на апликацијата YouTube и на системот Android се појавува нов Shield со кодно име darcy_nova, со Android 16 и 4 GB RAM. Nvidia уредот официјално не го најавила, нема цена, датум ниту име."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде се појави"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Првата трага е во отворениот код на Cobalt, делот од YouTube што се користи на телевизори и ТВ уреди. Во една измена, отворена на 30 октомври и прифатена на 1 ноември 2026, инженер на YouTube пишува дека новиот фирмвер на Shield, „darcy_nova / Shield 2, Android 16“, се претставува со името „NVIDIA Android TV“, а не SHIELD како досега. Во подоцнежен коментар се наведува дека тестирањето на darcy_nova е услов за објавување."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Втората трага ја оставиле самите инженери на Nvidia. Тие во Android (AOSP) испратиле измена за тоа како системот ја обработува Dolby Vision сликата, со белешка дека е проверена на darcy_nova. Друга измена во кодот на YouTube уредот го опишува како Shield со 4K интерфејс, 4 GB RAM и Android 16."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кодните имиња одговараат на историјата. Shield TV од 2017 се викаше darcy, а моделите од 2019 mdarcy. Наставката nova укажува на нова генерација, но „Shield 2“ е само името што го користи инженерот на YouTube, не официјален назив."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/nvidia-shield-tv-2-android-16-dva-modeli.webp",
+          "alt": "Двата Nvidia Shield TV модели од 2019, цилиндричниот и Pro, со далечинските управувачи",
+          "caption": "Nvidia Shield TV и Shield TV Pro од 2019, последните модели што Nvidia ги објави. Фото: Nvidia / Wccftech"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што би било ново"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако кодот е точен, разликите во однос на сегашните модели се големи:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Android 16 наместо Android 11.",
+                "bold": true
+              },
+              {
+                "text": " Постоечките Shield уреди стигнаа до Android 11 со ажурирање во декември 2021. Подоцнежните ажурирања носат безбедносни закрпи и поправки, но не нова верзија на системот."
+              }
+            ],
+            [
+              {
+                "text": "4 GB RAM.",
+                "bold": true
+              },
+              {
+                "text": " Shield TV Pro има 3 GB, а цилиндричниот Shield TV 2 GB. Повеќе меморија значи помалку рестартирање на апликациите и побрзо префрлање меѓу нив."
+              }
+            ],
+            [
+              {
+                "text": "Dolby Vision.",
+                "bold": true
+              },
+              {
+                "text": " Сегашните модели веќе го поддржуваат, а измената на Nvidia покажува дека новиот уред поминува низ сертификацијата на Dolby."
+              }
+            ],
+            [
+              {
+                "text": "AV1, можеби.",
+                "bold": true
+              },
+              {
+                "text": " Тестовите на Dolby вклучуваат и Dolby Vision видео кодирано во AV1, современ формат што YouTube и Netflix го користат за поквалитетна слика со помалку податоци. Android Authority и Android Headlines нагласуваат дека тоа не потврдува поддршка за AV1. Сегашниот чип Tegra X1+ е постар од овој формат."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Изворите не се целосно усогласени: YouTube кодот го спомнува Android 16, а измената на Nvidia е за гранката на Android 17. Можно е уредот да тргне со Android 16 и подоцна да добие надградба, но тоа засега е претпоставка."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто е ова важно"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Shield е популарен затоа што ја поддржува речиси секоја апликација и формат, а Nvidia години наназад го ажурира. Првиот модел излезе во мај 2015 со чипот Tegra X1, освежен е во 2017, а моделите од 2019 добија Tegra X1+. Според Wikipedia, последното ажурирање, Shield Experience 9.2.4, излезе на 25 февруари 2026. Тоа е редок пример за ТВ уред што добива поправки повеќе од десет години по првата верзија."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Добар плеер има смисла и кога телевизорот е паметен. Многу телевизори кај нас користат системи со помалку апликации од Google TV, на пример VIDAA кај дел од "
+            },
+            {
+              "text": "Hisense моделите, како 65UR8S",
+              "href": "/tv/hisense/65ur8s"
+            },
+            {
+              "text": ", или Titan OS, на кој Philips ги префрли и своите OLED модели, за што пишувавме во текстот "
+            },
+            {
+              "text": "Philips OLED811 (2026): без Google TV",
+              "href": "/novosti/philips-oled811-2026-titan-os"
+            },
+            {
+              "text": ". Надворешен уред ти дава иста листа апликации без разлика на телевизорот."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/nvidia-shield-tv-2-android-16-shield-2019.webp",
+          "alt": "Цилиндричниот Nvidia Shield TV од 2019 исправен до далечинскиот управувач",
+          "caption": "Цилиндричниот Nvidia Shield TV од 2019 со 2 GB RAM. Фото: Android Authority"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за тебе"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Nvidia нема објавено цена, датум ниту пазари, па засега не е познато дали и кога новиот модел би стигнал до македонските продавачи."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ако имаш Shield од 2019:",
+                "bold": true
+              },
+              {
+                "text": " нема причина за брзање. Уредот и понатаму добива безбедносни поправки и работи со најважните апликации."
+              }
+            ],
+            [
+              {
+                "text": "Ако сега купуваш ТВ уред:",
+                "bold": true
+              },
+              {
+                "text": " не плаќај премногу за модел од 2019 само поради името. Кодот покажува дека наследник е во тестирање, иако Nvidia не кажала кога ќе излезе."
+              }
+            ],
+            [
+              {
+                "text": "Ако гледаш во Dolby Vision:",
+                "bold": true
+              },
+              {
+                "text": " провери дали телевизорот го поддржува форматот. Разликите меѓу HDR форматите ги објаснивме во текстот "
+              },
+              {
+                "text": "HDR10, HDR10+ и Dolby Vision",
+                "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Во кодот на YouTube и Android се појави нов Nvidia Shield со кодно име darcy_nova."
+              }
+            ],
+            [
+              {
+                "text": "Според кодот: Android 16, 4 GB RAM, 4K интерфејс и Dolby Vision."
+              }
+            ],
+            [
+              {
+                "text": "Поддршката за AV1 не е потврдена."
+              }
+            ],
+            [
+              {
+                "text": "Nvidia официјално ништо не најавила, нема цена ниту датум."
+              }
+            ],
+            [
+              {
+                "text": "Сегашните модели се од 2019 и работат на Android 11."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Android Authority — NVIDIA's long-awaited Shield TV successor appears in YouTube code with Android 16",
+                "href": "https://www.androidauthority.com/nvidia-shield-2-youtube-code-android-16-3746432/"
+              }
+            ],
+            [
+              {
+                "text": "Android Authority — NVIDIA and Google code now points to the next Shield TV with 4GB RAM and Dolby Vision",
+                "href": "https://www.androidauthority.com/nvidia-shield-tv-darcy-nova-dolby-vision-aosp-3746459/"
+              }
+            ],
+            [
+              {
+                "text": "Android Headlines — New NVIDIA Shield TV spotted in code",
+                "href": "https://www.androidheadlines.com/2026/12/new-nvidia-shield-tv-darcy-nova-code.html"
+              }
+            ],
+            [
+              {
+                "text": "Notebookcheck — Nvidia Shield TV 2 could launch soon with RAM upgrade, AV1 and Android 16",
+                "href": "https://www.notebookcheck.net/Nvidia-Shield-TV-2-could-launch-soon-with-RAM-upgrade-AV1-and-Android-16.1479730.0.html"
+              }
+            ],
+            [
+              {
+                "text": "Wikipedia — Nvidia Shield TV",
+                "href": "https://en.wikipedia.org/wiki/Nvidia_Shield_TV"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Nvidia Shield TV, уредот што многумина го сметаат за најдобриот Android TV плеер, не доби нов модел од 2019, но тоа би можело да се смени. На 15 декември 2026 Android Authority објави дека во изворниот код на апликацијата YouTube и на системот Android се појавува нов Shield со кодно име darcy_nova, со Android 16 и 4 GB RAM. Nvidia уредот официјално не го најавила, нема цена, датум ниту име.",
+        "Првата трага е во отворениот код на Cobalt, делот од YouTube што се користи на телевизори и ТВ уреди. Во една измена, отворена на 30 октомври и прифатена на 1 ноември 2026, инженер на YouTube пишува дека новиот фирмвер на Shield, „darcy_nova / Shield 2, Android 16“, се претставува со името „NVIDIA Android TV“, а не SHIELD како досега. Во подоцнежен коментар се наведува дека тестирањето на darcy_nova е услов за објавување.",
+        "Втората трага ја оставиле самите инженери на Nvidia. Тие во Android (AOSP) испратиле измена за тоа како системот ја обработува Dolby Vision сликата, со белешка дека е проверена на darcy_nova. Друга измена во кодот на YouTube уредот го опишува како Shield со 4K интерфејс, 4 GB RAM и Android 16.",
+        "Кодните имиња одговараат на историјата. Shield TV од 2017 се викаше darcy, а моделите од 2019 mdarcy. Наставката nova укажува на нова генерација, но „Shield 2“ е само името што го користи инженерот на YouTube, не официјален назив.",
+        "Ако кодот е точен, разликите во однос на сегашните модели се големи:",
+        "Изворите не се целосно усогласени: YouTube кодот го спомнува Android 16, а измената на Nvidia е за гранката на Android 17. Можно е уредот да тргне со Android 16 и подоцна да добие надградба, но тоа засега е претпоставка.",
+        "Shield е популарен затоа што ја поддржува речиси секоја апликација и формат, а Nvidia години наназад го ажурира. Првиот модел излезе во мај 2015 со чипот Tegra X1, освежен е во 2017, а моделите од 2019 добија Tegra X1+. Според Wikipedia, последното ажурирање, Shield Experience 9.2.4, излезе на 25 февруари 2026. Тоа е редок пример за ТВ уред што добива поправки повеќе од десет години по првата верзија.",
+        "Добар плеер има смисла и кога телевизорот е паметен. Многу телевизори кај нас користат системи со помалку апликации од Google TV, на пример VIDAA кај дел од Hisense моделите, како 65UR8S, или Titan OS, на кој Philips ги префрли и своите OLED модели, за што пишувавме во текстот Philips OLED811 (2026): без Google TV. Надворешен уред ти дава иста листа апликации без разлика на телевизорот.",
+        "Nvidia нема објавено цена, датум ниту пазари, па засега не е познато дали и кога новиот модел би стигнал до македонските продавачи."
+      ]
+    },
+    {
+      "id": "samsung-ai-sports-mode-8-sportovi-2027",
+      "slug": "samsung-ai-sports-mode-8-sportovi-2027",
+      "title": "Samsung AI Sports Mode: телевизорите 2027 препознаваат 8 спортови",
+      "excerpt": "Samsung го проширува спортскиот режим од фудбал на осум спортови. Како ги менува сликата и звукот, каде има ограничувања и кои модели го добиваат.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.webp",
+      "imageCaption": "Двајца гледачи навиваат пред Samsung телевизор со тениски натпревар на екранот. Фото: Samsung Electronics",
+      "imageCandidates": [
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.webp",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.jpg",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.jpeg",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.png",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.avif",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.svg",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.jpg.jpg",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.jpeg.jpeg",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.png.png",
+        "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung на 15 декември 2026 најави дека телевизорите за 2027 ќе добијат AI Sports Mode, спортски режим што сам препознава осум спортови и за секој посебно ги наместува сликата и звукот. Досегашниот AI Soccer Mode, воведен на моделите за 2026, работеше само за фудбал. Новиот режим ќе биде прикажан на настанот The First Look на 4 јануари 2027 во Лас Вегас. Samsung засега не кажал кои модели ќе го имаат."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кои спортови"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Покрај фудбалот, режимот ги препознава:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "кошарка"
+              }
+            ],
+            [
+              {
+                "text": "тенис"
+              }
+            ],
+            [
+              {
+                "text": "голф"
+              }
+            ],
+            [
+              {
+                "text": "бејзбол"
+              }
+            ],
+            [
+              {
+                "text": "крикет"
+              }
+            ],
+            [
+              {
+                "text": "хокеј на мраз"
+              }
+            ],
+            [
+              {
+                "text": "американски фудбал"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ракометот и одбојката, кои кај нас се гледаат многу, не се на листата. Повеќето од новите спортови се попопуларни во Америка и Азија отколку во Европа, па за македонскиот гледач фудбалот, кошарката и тенисот остануваат најважни."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што прави режимот"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Samsung, алгоритмите се направени врз основа на анализа на тоа како луѓето гледаат спорт на големи телевизори. За секој спорт телевизорот истакнува други детали во сликата и звукот:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Фудбал:",
+                "bold": true
+              },
+              {
+                "text": " појасни шари на тревата од косењето, кои помагаат да се процени офсајд линијата, и посилен звук од ударот на топката."
+              }
+            ],
+            [
+              {
+                "text": "Тенис:",
+                "bold": true
+              },
+              {
+                "text": " појасни траги од топката на теренот."
+              }
+            ],
+            [
+              {
+                "text": "Голф:",
+                "bold": true
+              },
+              {
+                "text": " посилен звук на ударот со стапот и поизразени облини и бои на зеленилото."
+              }
+            ],
+            [
+              {
+                "text": "Бејзбол:",
+                "bold": true
+              },
+              {
+                "text": " засилен звук на ударот со палката и на топката што влегува во ракавицата."
+              }
+            ],
+            [
+              {
+                "text": "Крикет:",
+                "bold": true
+              },
+              {
+                "text": " појасен звук на паѓањето на стаповите на вратата."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Телевизорот сам препознава спортски пренос и на екранот прашува дали сакаш да го вклучиш соодветниот режим. Посебна функција, Sound Controller, овозможува одделно да ја наместиш гласноста на коментаторот и на звукот од стадионот. Ова е корисно ако коментарот ти пречи или, обратно, ако не го слушаш од навивањето."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ли Хеон, потпретседател во одделот за телевизори на Samsung, изјавил за корејските медиуми дека целта е да се доловат деталите на кои навивачите внимаваат, и на екранот и во звукот."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-ai-sports-mode-8-sportovi-2027-fudbal.webp",
+          "alt": "Двајца фудбалери во борба за топката, прикажани како да излегуваат од екранот на Samsung телевизор",
+          "caption": "Промотивна слика на Samsung за AI Sports Mode на телевизорите за 2027. Фото: Samsung Electronics"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Ограничувањето што вреди да се знае"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "HDTVTest пишува дека звучните подобрувања на режимот не работат кога звукот оди преку надворешен soundbar. Samsung не објаснил зошто. Тоа значи дека засилениот удар на топката и одделната контрола на коментарот функционираат само со звучниците на самиот телевизор. Авторот на HDTVTest претпоставува дека ова би можело да се поправи со ажурирање, но Samsung тоа не го ветил."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако имаш soundbar, ќе ги добиеш само промените во сликата. Зошто вградените звучници често звучат слабо, објаснивме во текстот "
+            },
+            {
+              "text": "Зошто новиот телевизор звучи полошо од стариот",
+              "href": "/edu/zosto-noviot-televizor-zvuci-polosho"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кои телевизори ќе го имаат"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung не објавил листа на модели. HDTVTest наведува дека фудбалскиот режим во 2026 беше резервиран за премиум моделите, OLED и Micro RGB. Кај нас од Micro RGB серијата се продава, на пример, "
+            },
+            {
+              "text": "Samsung R95H од 65 инчи",
+              "href": "/tv/samsung/mre65r95hatxxh"
+            },
+            {
+              "text": ". Samsung не кажал ни дали постоечките модели ќе го добијат проширениот режим со ажурирање."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Целата понуда за 2027 Samsung ја претставува на 4 јануари 2027, кај нас 5 јануари во 4 часот наутро. Што се знае за новите модели, прочитај во текстовите "
+            },
+            {
+              "text": "Samsung Micro RGB 2027: два нови модели сертифицирани во Кореја",
+              "href": "/novosti/samsung-micro-rgb-2027-korea-sertifikacija"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "Samsung TVi Core, Pro и Ultra",
+              "href": "/novosti/samsung-tvi-core-pro-ultra-ces-2027"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Спортските режими постојат одамна, а кај повеќето телевизори значат само посветла и позаситена слика. Пристапот на Samsung е поинаков, бидејќи телевизорот сам го препознава спортот. Сепак, пред да платиш повеќе за ваква функција, имај ги предвид основите."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "За спорт најважно е движењето.",
+                "bold": true
+              },
+              {
+                "text": " Панел со 100 или 120 Hz и добра обработка на брзи сцени значат повеќе од кој било AI режим."
+              }
+            ],
+            [
+              {
+                "text": "Провери што добива твојот модел.",
+                "bold": true
+              },
+              {
+                "text": " Режимот најверојатно ќе биде на поскапите серии, па не очекувај го кај влезните модели."
+              }
+            ],
+            [
+              {
+                "text": "Ако имаш soundbar,",
+                "bold": true
+              },
+              {
+                "text": " звучниот дел засега не работи, па не плаќај дополнително само поради него."
+              }
+            ],
+            [
+              {
+                "text": "Пробај го во продавница.",
+                "bold": true
+              },
+              {
+                "text": " Кога моделите за 2027 ќе стигнат кај нас, побарај пренос од натпревар и спореди со и без режимот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung на 15 декември 2026 го најави AI Sports Mode за телевизорите за 2027."
+              }
+            ],
+            [
+              {
+                "text": "Режимот препознава осум спортови, меѓу нив фудбал, кошарка и тенис."
+              }
+            ],
+            [
+              {
+                "text": "Сликата и звукот се наместуваат посебно за секој спорт, а коментарот и стадионот имаат одделна гласност."
+              }
+            ],
+            [
+              {
+                "text": "Според HDTVTest, звучниот дел не работи со надворешен soundbar."
+              }
+            ],
+            [
+              {
+                "text": "Модели и датум на продажба Samsung засега не објавил."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HDTVTest — Samsung's 2027 TVs will get an expanded AI Sports Mode",
+                "href": "https://www.hdtvtest.co.uk/news/samsung-s-2027-t-vs-will-get-an-expanded-ai-sports-mode"
+              }
+            ],
+            [
+              {
+                "text": "SamMobile — Samsung's 2027 TVs can tailor audio and video to the sport you're watching",
+                "href": "https://www.sammobile.com/news/samsungs-2027-tvs-can-tailor-audio-and-video-to-the-sport-youre-watching/"
+              }
+            ],
+            [
+              {
+                "text": "Digital Today — Samsung AI TV expands sports mode to 8 sports",
+                "href": "https://www.digitaltoday.co.kr/en/view/139261/samsung-ai-tv-expands-sports-mode-to-8-sports"
+              }
+            ],
+            [
+              {
+                "text": "Money Today — Samsung expands AI Sports Mode",
+                "href": "https://www.mt.co.kr/en/industry/2026/12/15/2026121510210890016"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung на 15 декември 2026 најави дека телевизорите за 2027 ќе добијат AI Sports Mode, спортски режим што сам препознава осум спортови и за секој посебно ги наместува сликата и звукот. Досегашниот AI Soccer Mode, воведен на моделите за 2026, работеше само за фудбал. Новиот режим ќе биде прикажан на настанот The First Look на 4 јануари 2027 во Лас Вегас. Samsung засега не кажал кои модели ќе го имаат.",
+        "Покрај фудбалот, режимот ги препознава:",
+        "Ракометот и одбојката, кои кај нас се гледаат многу, не се на листата. Повеќето од новите спортови се попопуларни во Америка и Азија отколку во Европа, па за македонскиот гледач фудбалот, кошарката и тенисот остануваат најважни.",
+        "Според Samsung, алгоритмите се направени врз основа на анализа на тоа како луѓето гледаат спорт на големи телевизори. За секој спорт телевизорот истакнува други детали во сликата и звукот:",
+        "Телевизорот сам препознава спортски пренос и на екранот прашува дали сакаш да го вклучиш соодветниот режим. Посебна функција, Sound Controller, овозможува одделно да ја наместиш гласноста на коментаторот и на звукот од стадионот. Ова е корисно ако коментарот ти пречи или, обратно, ако не го слушаш од навивањето.",
+        "Ли Хеон, потпретседател во одделот за телевизори на Samsung, изјавил за корејските медиуми дека целта е да се доловат деталите на кои навивачите внимаваат, и на екранот и во звукот.",
+        "HDTVTest пишува дека звучните подобрувања на режимот не работат кога звукот оди преку надворешен soundbar. Samsung не објаснил зошто. Тоа значи дека засилениот удар на топката и одделната контрола на коментарот функционираат само со звучниците на самиот телевизор. Авторот на HDTVTest претпоставува дека ова би можело да се поправи со ажурирање, но Samsung тоа не го ветил.",
+        "Ако имаш soundbar, ќе ги добиеш само промените во сликата. Зошто вградените звучници често звучат слабо, објаснивме во текстот Зошто новиот телевизор звучи полошо од стариот.",
+        "Samsung не објавил листа на модели. HDTVTest наведува дека фудбалскиот режим во 2026 беше резервиран за премиум моделите, OLED и Micro RGB. Кај нас од Micro RGB серијата се продава, на пример, Samsung R95H од 65 инчи. Samsung не кажал ни дали постоечките модели ќе го добијат проширениот режим со ажурирање.",
+        "Целата понуда за 2027 Samsung ја претставува на 4 јануари 2027, кај нас 5 јануари во 4 часот наутро. Што се знае за новите модели, прочитај во текстовите Samsung Micro RGB 2027: два нови модели сертифицирани во Кореја и Samsung TVi Core, Pro и Ultra.",
+        "Спортските режими постојат одамна, а кај повеќето телевизори значат само посветла и позаситена слика. Пристапот на Samsung е поинаков, бидејќи телевизорот сам го препознава спортот. Сепак, пред да платиш повеќе за ваква функција, имај ги предвид основите."
+      ]
+    },
+    {
+      "id": "samsung-micro-rgb-2027-korea-sertifikacija",
+      "slug": "samsung-micro-rgb-2027-korea-sertifikacija",
+      "title": "Samsung Micro RGB 2027: два нови модели сертифицирани во Кореја",
+      "excerpt": "Два нови Samsung Micro RGB телевизори од 65 и 75 инчи се појавија во корејска база за сертификати. Што откриваат ознаките, а што уште не е познато.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.webp",
+      "imageCaption": "Samsung Micro RGB телевизор од линијата за 2026 со фудбалски натпревар на екранот. Фото: Samsung / Notebookcheck",
+      "imageCandidates": [
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.webp",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.jpg",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.jpeg",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.png",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.avif",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.svg",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.jpg.jpg",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.jpeg.jpeg",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.png.png",
+        "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung ќе ги претстави телевизорите за 2027 на 4 јануари во Лас Вегас, но првите Micro RGB модели од новата генерација веќе се видени. Во базата на корејската Национална агенција за радиоистражување (NRRA) се појавија две нови ознаки, KMR65RJ8AAF и KMR75RJ8AAF, кои според ознаката припаѓаат на моделите од 65 и 75 инчи. Пријавите ги забележа сајтот DisplaySpecifications, а за нив на 14 и 15 декември 2026 пишуваа Notebookcheck и HDTVTest. Samsung официјално не ги коментирал."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што пишува во пријавата"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пријавата открива многу малку. NRRA е корејското регулаторно тело за уреди што емитуваат радиобранови. Секој телевизор со Wi-Fi или Bluetooth мора да помине низ нејзината проверка пред да се продава во Кореја. Затоа пријавата открива само ознака на моделот и опис „Micro RGB TV“, без резолуција, осветленост, освежување и цена."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според DisplaySpecifications, двете ознаки најверојатно се ист модел во две дијагонали. Тоа е вообичаено, бидејќи Samsung ретко пријавува цела серија одеднаш."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што откриваат буквите и бројките"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најинтересна е буквата J. Samsung секоја година ја менува буквата што ја означува генерацијата. Моделите за 2026 носат H: OLED телевизорите S95H и S90H, како и Micro RGB сериите R95H, R85H и R80H. Според HDTVTest, Samsung ја прескокнува буквата I и од H преминува директно на J, што значи дека станува збор за модели за 2027."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Истата логика се гледа и кај моделите што се продаваат кај нас. Европскиот "
+            },
+            {
+              "text": "Samsung R85H од 65 инчи",
+              "href": "/tv/samsung/mre65r85hauxxh"
+            },
+            {
+              "text": " има ознака MRE65R85HAUXXH, каде MR е Micro RGB, 65 е дијагоналата, а H е генерацијата. Во новите корејски ознаки на истото место стои J."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Бројката 8 укажува на наследник на средната Micro RGB серија. HDTVTest пишува дека не е јасно дали ќе замени R85H или R80H. Notebookcheck во насловот го спомнува името R80J или R85J, а во текстот R80J или R95J, па засега и тие не се сигурни. Името ќе стане јасно дури на официјалното претставување."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija-2026-soba.webp",
+          "alt": "Samsung Micro RGB телевизор во светла дневна соба со слика на ѕвездено небо над пустина",
+          "caption": "Samsung Micro RGB телевизор од линијата за 2026. Новите модели ќе бидат официјално претставени на 4 јануари 2027. Фото: Samsung / Notebookcheck"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е Micro RGB, накратко"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Micro RGB е LCD телевизор со позадинско светло од ситни црвени, зелени и сини LED диоди, наместо од сини или бели. Секоја зона може да ја контролира и бојата, не само осветленоста. Резултатот е поширок опсег на бои и попрецизно затемнување. Samsung ја воведе технологијата во масовната понуда во 2026, а детално ја објаснивме во текстот "
+            },
+            {
+              "text": "Samsung во 2026: Micro RGB, нови OLED модели и мат екран",
+              "href": "/novosti/samsung-2026-micro-rgb-matni-ekrani"
+            },
+            {
+              "text": ". Како се споредува со другите RGB LED телевизори кај нас, прочитај во прегледот "
+            },
+            {
+              "text": "RGB LED телевизори 2026",
+              "href": "/novosti/rgb-led-televizori-2026-makedonija"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Notebookcheck очекува новите модели да ги задржат функциите од 2026: варијабилно освежување (VRR) и FreeSync за игри, Gaming Hub, HDR10+ и систем Tizen. Тоа се очекувања на авторите, не податоци од пријавата."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-micro-rgb-2027-korea-sertifikacija-r95h-prikluchoci.webp",
+          "alt": "Задната страна на Samsung Micro RGB R95H со означени HDMI, USB, мрежни и антенски приклучоци",
+          "caption": "Приклучоци на Samsung Micro RGB R95H од 2026: четири HDMI влеза, од кои еден со eARC. Фото: Samsung / Notebookcheck"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Како се вклопува во линијата за 2027"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ова не е единственото протекување за Samsung телевизорите за 2027 во декември. Корејската агенција за енергија на 10 и 17 декември ги внесе OLED моделите SJ8A и SJ7A, за кои пишувавме во текстот "
+            },
+            {
+              "text": "Samsung OLED 2027: протечени S7J и S8J",
+              "href": "/novosti/samsung-oled-2027-s7j-s8j-protekuvanje"
+            },
+            {
+              "text": ". Паралелно, Samsung пријави заштитни знаци за имиња како TVi Core, TVi Pro и TVi Ultra, кои би можеле да ја заменат ознаката QLED. Повеќе во текстот "
+            },
+            {
+              "text": "Samsung TVi Core, Pro и Ultra",
+              "href": "/novosti/samsung-tvi-core-pro-ultra-ces-2027"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung сè ќе покаже на настанот The First Look, на 4 јануари 2027 во Лас Вегас, кај нас 5 јануари во 4 часот наутро. Тоа е два дена пред отворањето на саемот CES (6 до 9 јануари)."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Моделите за 2026 се продаваат кај нас. Според нашиот преглед, R85H го има кај Нептун и Сетек во повеќе дијагонали, а врвниот "
+            },
+            {
+              "text": "Samsung R95H од 75 инчи",
+              "href": "/tv/samsung/mre75r95hatxxh"
+            },
+            {
+              "text": " кај Сетек. Новите модели, според искуството од претходните години, во Европа стигнуваат најрано во пролет, а кај македонските продавачи често и подоцна. Samsung нема објавено европски датум ниту цена."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ако планираш Micro RGB во следните месеци:",
+                "bold": true
+              },
+              {
+                "text": " почекај ја презентацијата на 4 јануари. Кога ќе се појават новите модели, цените на R85H и R95H обично паѓаат."
+              }
+            ],
+            [
+              {
+                "text": "Ако ти треба телевизор сега:",
+                "bold": true
+              },
+              {
+                "text": " моделите од 2026 не стануваат полоши затоа што доаѓа наследник. Провери ги тестовите и спореди ги со добар Mini LED, кој е поевтин."
+              }
+            ],
+            [
+              {
+                "text": "Не купувај според името:",
+                "bold": true
+              },
+              {
+                "text": " додека Samsung не ги објави спецификациите, не е јасно дали новата серија со бројката 8 е подобрување или поевтина верзија."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Во корејската база NRRA се појавија Samsung KMR65RJ8AAF и KMR75RJ8AAF, опишани како Micro RGB TV."
+              }
+            ],
+            [
+              {
+                "text": "Буквата J означува модели за 2027, а бројката 8 средна серија, наследник на R85H или R80H."
+              }
+            ],
+            [
+              {
+                "text": "Пријавата не открива спецификации. Сè друго се очекувања."
+              }
+            ],
+            [
+              {
+                "text": "Samsung ја претставува понудата за 2027 на 4 јануари во Лас Вегас."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се продаваат R85H и R95H од 2026. За новите модели нема европски датум."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HDTVTest — More details emerge about Samsung's upcoming 2027 Micro RGB TVs",
+                "href": "https://www.hdtvtest.co.uk/news/more-clues-emerge-about-samsung-s-2027-micro-rgb-t-vs"
+              }
+            ],
+            [
+              {
+                "text": "Notebookcheck — New Samsung Micro RGB TVs spotted ahead of 2027 release",
+                "href": "https://www.notebookcheck.net/New-Samsung-Micro-RGB-TVs-spotted-ahead-of-2027-release.1478764.0.html"
+              }
+            ],
+            [
+              {
+                "text": "DisplaySpecifications — вест за корејските пријави",
+                "href": "https://www.displayspecifications.com/en/news/7ce31109"
+              }
+            ],
+            [
+              {
+                "text": "NRRA — база на сертифицирани уреди",
+                "href": "https://ccac.rra.go.kr/en/view/sub201020.jsp"
+              }
+            ],
+            [
+              {
+                "text": "Le Bon Écran — TV 2027 : ce qu'on sait avant le CES",
+                "href": "https://lebonecran.fr/nouvelles-tv-ces/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung ќе ги претстави телевизорите за 2027 на 4 јануари во Лас Вегас, но првите Micro RGB модели од новата генерација веќе се видени. Во базата на корејската Национална агенција за радиоистражување (NRRA) се појавија две нови ознаки, KMR65RJ8AAF и KMR75RJ8AAF, кои според ознаката припаѓаат на моделите од 65 и 75 инчи. Пријавите ги забележа сајтот DisplaySpecifications, а за нив на 14 и 15 декември 2026 пишуваа Notebookcheck и HDTVTest. Samsung официјално не ги коментирал.",
+        "Пријавата открива многу малку. NRRA е корејското регулаторно тело за уреди што емитуваат радиобранови. Секој телевизор со Wi-Fi или Bluetooth мора да помине низ нејзината проверка пред да се продава во Кореја. Затоа пријавата открива само ознака на моделот и опис „Micro RGB TV“, без резолуција, осветленост, освежување и цена.",
+        "Според DisplaySpecifications, двете ознаки најверојатно се ист модел во две дијагонали. Тоа е вообичаено, бидејќи Samsung ретко пријавува цела серија одеднаш.",
+        "Најинтересна е буквата J. Samsung секоја година ја менува буквата што ја означува генерацијата. Моделите за 2026 носат H: OLED телевизорите S95H и S90H, како и Micro RGB сериите R95H, R85H и R80H. Според HDTVTest, Samsung ја прескокнува буквата I и од H преминува директно на J, што значи дека станува збор за модели за 2027.",
+        "Истата логика се гледа и кај моделите што се продаваат кај нас. Европскиот Samsung R85H од 65 инчи има ознака MRE65R85HAUXXH, каде MR е Micro RGB, 65 е дијагоналата, а H е генерацијата. Во новите корејски ознаки на истото место стои J.",
+        "Бројката 8 укажува на наследник на средната Micro RGB серија. HDTVTest пишува дека не е јасно дали ќе замени R85H или R80H. Notebookcheck во насловот го спомнува името R80J или R85J, а во текстот R80J или R95J, па засега и тие не се сигурни. Името ќе стане јасно дури на официјалното претставување.",
+        "Micro RGB е LCD телевизор со позадинско светло од ситни црвени, зелени и сини LED диоди, наместо од сини или бели. Секоја зона може да ја контролира и бојата, не само осветленоста. Резултатот е поширок опсег на бои и попрецизно затемнување. Samsung ја воведе технологијата во масовната понуда во 2026, а детално ја објаснивме во текстот Samsung во 2026: Micro RGB, нови OLED модели и мат екран. Како се споредува со другите RGB LED телевизори кај нас, прочитај во прегледот RGB LED телевизори 2026.",
+        "Notebookcheck очекува новите модели да ги задржат функциите од 2026: варијабилно освежување (VRR) и FreeSync за игри, Gaming Hub, HDR10+ и систем Tizen. Тоа се очекувања на авторите, не податоци од пријавата.",
+        "Ова не е единственото протекување за Samsung телевизорите за 2027 во декември. Корејската агенција за енергија на 10 и 17 декември ги внесе OLED моделите SJ8A и SJ7A, за кои пишувавме во текстот Samsung OLED 2027: протечени S7J и S8J. Паралелно, Samsung пријави заштитни знаци за имиња како TVi Core, TVi Pro и TVi Ultra, кои би можеле да ја заменат ознаката QLED. Повеќе во текстот Samsung TVi Core, Pro и Ultra.",
+        "Samsung сè ќе покаже на настанот The First Look, на 4 јануари 2027 во Лас Вегас, кај нас 5 јануари во 4 часот наутро. Тоа е два дена пред отворањето на саемот CES (6 до 9 јануари).",
+        "Моделите за 2026 се продаваат кај нас. Според нашиот преглед, R85H го има кај Нептун и Сетек во повеќе дијагонали, а врвниот Samsung R95H од 75 инчи кај Сетек. Новите модели, според искуството од претходните години, во Европа стигнуваат најрано во пролет, а кај македонските продавачи често и подоцна. Samsung нема објавено европски датум ниту цена."
+      ]
+    },
     {
       "id": "lg-oled-evo-w7-97-inchi-ces-2027",
       "slug": "lg-oled-evo-w7-97-inchi-ces-2027",

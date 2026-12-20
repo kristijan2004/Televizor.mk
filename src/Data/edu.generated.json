@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:31:25.335Z",
+  "generatedAt": "2026-12-20T08:55:33.798Z",
   "categories": [
     "Совети"
   ],
@@ -2296,6 +2296,354 @@
         "Ако не си сигурен што има во ѕидот, ангажирај мајстор. Поправка на ѕид е поевтина од нов телевизор.",
         "Каблите се причината поради која многу ѕидни монтажи изгледаат неуредно.",
         "Тенките телевизори, како Samsung The Frame, доаѓаат со посебен носач за прилепување до ѕидот. За нив прочитај го текстот Samsung The Frame 2026."
+      ]
+    },
+    {
+      "id": "google-tv-tizen-webos-koj-sistem",
+      "slug": "google-tv-tizen-webos-koj-sistem",
+      "title": "Google TV, Tizen или webOS: кој паметен систем е најдобар за тебе",
+      "excerpt": "Google TV, Tizen и webOS се разликуваат по апликации, далечински и години ажурирања. Што нуди секој систем и на што да внимаваш пред купување.",
+      "category": "Совети",
+      "author": "",
+      "date": "2027-01-03",
+      "publishAt": "2027-01-03 14:00",
+      "readTime": 4,
+      "image": "/images/edu/google-tv-tizen-webos-koj-sistem.webp",
+      "imageCaption": "Почетниот екран на Google TV со препораки и редот апликации. Фото: HomeCineSolutions",
+      "imageCandidates": [
+        "/images/edu/google-tv-tizen-webos-koj-sistem.webp",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.jpg",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.jpeg",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.png",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.avif",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.svg",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.jpg.jpg",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.jpeg.jpeg",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.png.png",
+        "/images/edu/google-tv-tizen-webos-koj-sistem.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кога избираш телевизор, гледаш екран, дијагонала и цена, а системот често го забораваш. А тој одлучува кои апликации ќе ги имаш, колку брзо ќе се движиш низ менијата и колку години телевизорот ќе добива ажурирања. Кај нас доминираат три системи: Google TV кај Sony, TCL и дел од Hisense, Tizen кај Samsung и webOS кај LG. Од 562 модели во каталогот на display.mk кон крајот на декември 2026, 179 работат на Google TV или постариот Android TV, 121 на Tizen, а 76 на webOS."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Google TV: најмногу апликации"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Google TV е наследник на Android TV и ја има најголемата продавница со апликации, Google Play. Тоа е најголемата предност: ако некоја апликација постои за телевизор, речиси сигурно постои за Google TV. Тоа важи и за помалку познати плеери, како Kodi или апликации на домашни IPTV оператори."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Почетниот екран е свртен кон препораки. Наместо листа апликации, прво гледаш филмови и серии од сервисите што ги користиш, што на некои им одговара, а на други им пречи. Google Cast е вграден, па видео од телефон пушташ со едно допирање."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Слабата точка е ажурирањето. Google не пропишува колку години производителот мора да го ажурира телевизорот. Секој бренд одлучува сам, а TCL на својата страница за безбедност наведува дека обично дава безбедносни поправки најмалку две години по почетокот на продажбата. Sony објавува датуми за секој модел посебно. Пред купување вреди да провериш што пишува за конкретниот модел, на пример за "
+            },
+            {
+              "text": "Sony BRAVIA OLED од 65 инчи (K65XR8APB)",
+              "href": "/tv/sony/k65xr8apb.cei"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Tizen: најдолга ветена поддршка"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung од 2024 ветува седум години ажурирања на системот Tizen за сите телевизори од 2024 наваму и за дел од моделите од 2023. Телевизор купен во 2026 би требало да добива нови верзии до 2033. Тоа е најдолгата поддршка меѓу големите брендови."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Tizen е брз и прегледен, со лента со апликации на дното од екранот. Ги има сите големи сервиси, Netflix, YouTube, Disney+, HBO Max и Prime Video, но изборот на помали апликации е потесен од Google Play. Поддржува AirPlay за iPhone, а од април 2026 Samsung додава и Google Cast на нови и постари модели. Samsung нуди и SmartThings за управување со паметни уреди дома и Gaming Hub за облачни игри. Пример е "
+            },
+            {
+              "text": "Samsung QN80H од 65 инчи",
+              "href": "/tv/samsung/qe65qn80hauxxh"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/google-tv-tizen-webos-koj-sistem-tizen.webp",
+          "alt": "Samsung телевизор со Tizen интерфејс и препорака за серија покрај сликата",
+          "caption": "Tizen на Samsung телевизор, со препораки во страничен панел. Фото: Samsung / Engadget"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "webOS: најлесен за користење"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG го прави webOS, а неговиот главен адут е далечинскиот управувач Magic Remote. Го насочуваш кон екранот како глушец, па пишувањето и бирањето во менијата е побрзо отколку со стрелки. Интерфејсот е организиран во картички, а поддржува AirPlay, а новите модели и Google Cast."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Со програмата Re:New, LG ветува до четири надградби на системот во пет години, за телевизори од 2022 наваму. Како изгледа тоа во пракса, видовме кај "
+            },
+            {
+              "text": "webOS 26",
+              "href": "/novosti/webos-26-lg-televizori-azuriranje"
+            },
+            {
+              "text": ", кој стигнува и на постарите модели, но во бранови и со доцнење. Апликациите ги има сите главни, а изборот е сличен на Tizen. Пример е "
+            },
+            {
+              "text": "LG C6 од 65 инчи",
+              "href": "/tv/lg/65c61la"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/google-tv-tizen-webos-koj-sistem-webos-azuriranje.webp",
+          "alt": "LG телевизор со webOS и отворено мени за ажурирање на софтверот",
+          "caption": "Менито за ажурирање на софтверот во webOS, со вклучено автоматско ажурирање. Фото: LG USA Support / SlashGear"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Другите: VIDAA и Titan OS"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Не работат сите телевизори кај нас на овие три системи. Во каталогот имаме 60 модели со Titan OS, најмногу Philips, и 48 со VIDAA, системот на Hisense. Hisense од 2025 ветува до осум години ажурирања за VIDAA, а Philips за Titan OS не наведува рок. И двата системи имаат помалку апликации од Google TV. Philips ги префрли и своите OLED модели од Google TV на Titan OS, за што пишувавме во текстот "
+            },
+            {
+              "text": "Philips OLED811 (2026): без Google TV",
+              "href": "/novosti/philips-oled811-2026-titan-os"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Совети пред купување"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Направи листа на апликации.",
+                "bold": true
+              },
+              {
+                "text": " Запиши што гледаш секој ден, вклучително и апликацијата на твојот IPTV оператор, и провери дали ја има за системот. Ова е најважниот чекор."
+              }
+            ],
+            [
+              {
+                "text": "Провери ја поддршката.",
+                "bold": true
+              },
+              {
+                "text": " Седум години кај Samsung и пет кај LG се писмени ветувања. Кај Google TV прашај за конкретниот модел."
+              }
+            ],
+            [
+              {
+                "text": "Пробај го далечинскиот.",
+                "bold": true
+              },
+              {
+                "text": " Во продавница побарај да ги отвориш менијата и да напишеш нешто. Разликата во брзината се чувствува веднаш."
+              }
+            ],
+            [
+              {
+                "text": "Не грижи се премногу.",
+                "bold": true
+              },
+              {
+                "text": " Ако системот ти пречи, ТВ уред како Chromecast или Fire TV Stick го заменува за мал дел од цената на телевизорот."
+              }
+            ],
+            [
+              {
+                "text": "Исклучи го следењето.",
+                "bold": true
+              },
+              {
+                "text": " Сите три системи собираат податоци за тоа што гледаш. Како да го спречиш тоа, објаснивме во текстот "
+              },
+              {
+                "text": "Твојот телевизор знае што гледаш",
+                "href": "/edu/televizorot-znae-sto-gledas-acr"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Google TV има најмногу апликации, но поддршката зависи од производителот."
+              }
+            ],
+            [
+              {
+                "text": "Tizen на Samsung има ветени седум години ажурирања за моделите од 2024 наваму."
+              }
+            ],
+            [
+              {
+                "text": "webOS на LG е најлесен за користење и има до четири надградби во пет години."
+              }
+            ],
+            [
+              {
+                "text": "VIDAA и Titan OS имаат помалку апликации, па провери ги пред купување."
+              }
+            ],
+            [
+              {
+                "text": "Најважно е твоите апликации да ги има на системот што го избираш."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Engadget — Which smart TV brands offer the longest software support?",
+                "href": "https://www.engadget.com/2282502/smart-tv-brands-offer-longest-software-support/"
+              }
+            ],
+            [
+              {
+                "text": "What Hi-Fi? — Samsung commits to supporting its TVs with seven years of software updates",
+                "href": "https://www.whathifi.com/news/samsung-commits-to-supporting-its-tvs-with-seven-years-of-software-updates-but-only-its-latest-models"
+              }
+            ],
+            [
+              {
+                "text": "SlashGear — How many years of software updates do LG smart TVs typically get?",
+                "href": "https://www.slashgear.com/2273258/lg-smart-tvs-software-updates-how-long/"
+              }
+            ],
+            [
+              {
+                "text": "HomeCineSolutions — Smart TV 2026: Google TV, webOS, Tizen or Fire TV?",
+                "href": "https://en.homecinesolutions.fr/blog/posts/1336-smart-tv-2026-google-tv-webos-tizen-or-fire-tv-which-interface-should-you-choose"
+              }
+            ],
+            [
+              {
+                "text": "9to5Google — Google Cast support rolling out to Samsung TVs",
+                "href": "https://9to5google.com/2026/04/02/google-cast-support-rolling-out-to-samsung-tvs-and-not-just-the-newest-ones/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Кога избираш телевизор, гледаш екран, дијагонала и цена, а системот често го забораваш. А тој одлучува кои апликации ќе ги имаш, колку брзо ќе се движиш низ менијата и колку години телевизорот ќе добива ажурирања. Кај нас доминираат три системи: Google TV кај Sony, TCL и дел од Hisense, Tizen кај Samsung и webOS кај LG. Од 562 модели во каталогот на display.mk кон крајот на декември 2026, 179 работат на Google TV или постариот Android TV, 121 на Tizen, а 76 на webOS.",
+        "Google TV е наследник на Android TV и ја има најголемата продавница со апликации, Google Play. Тоа е најголемата предност: ако некоја апликација постои за телевизор, речиси сигурно постои за Google TV. Тоа важи и за помалку познати плеери, како Kodi или апликации на домашни IPTV оператори.",
+        "Почетниот екран е свртен кон препораки. Наместо листа апликации, прво гледаш филмови и серии од сервисите што ги користиш, што на некои им одговара, а на други им пречи. Google Cast е вграден, па видео од телефон пушташ со едно допирање.",
+        "Слабата точка е ажурирањето. Google не пропишува колку години производителот мора да го ажурира телевизорот. Секој бренд одлучува сам, а TCL на својата страница за безбедност наведува дека обично дава безбедносни поправки најмалку две години по почетокот на продажбата. Sony објавува датуми за секој модел посебно. Пред купување вреди да провериш што пишува за конкретниот модел, на пример за Sony BRAVIA OLED од 65 инчи (K65XR8APB).",
+        "Samsung од 2024 ветува седум години ажурирања на системот Tizen за сите телевизори од 2024 наваму и за дел од моделите од 2023. Телевизор купен во 2026 би требало да добива нови верзии до 2033. Тоа е најдолгата поддршка меѓу големите брендови.",
+        "Tizen е брз и прегледен, со лента со апликации на дното од екранот. Ги има сите големи сервиси, Netflix, YouTube, Disney+, HBO Max и Prime Video, но изборот на помали апликации е потесен од Google Play. Поддржува AirPlay за iPhone, а од април 2026 Samsung додава и Google Cast на нови и постари модели. Samsung нуди и SmartThings за управување со паметни уреди дома и Gaming Hub за облачни игри. Пример е Samsung QN80H од 65 инчи.",
+        "LG го прави webOS, а неговиот главен адут е далечинскиот управувач Magic Remote. Го насочуваш кон екранот како глушец, па пишувањето и бирањето во менијата е побрзо отколку со стрелки. Интерфејсот е организиран во картички, а поддржува AirPlay, а новите модели и Google Cast.",
+        "Со програмата Re:New, LG ветува до четири надградби на системот во пет години, за телевизори од 2022 наваму. Како изгледа тоа во пракса, видовме кај webOS 26, кој стигнува и на постарите модели, но во бранови и со доцнење. Апликациите ги има сите главни, а изборот е сличен на Tizen. Пример е LG C6 од 65 инчи.",
+        "Не работат сите телевизори кај нас на овие три системи. Во каталогот имаме 60 модели со Titan OS, најмногу Philips, и 48 со VIDAA, системот на Hisense. Hisense од 2025 ветува до осум години ажурирања за VIDAA, а Philips за Titan OS не наведува рок. И двата системи имаат помалку апликации од Google TV. Philips ги префрли и своите OLED модели од Google TV на Titan OS, за што пишувавме во текстот Philips OLED811 (2026): без Google TV."
       ]
     },
     {
