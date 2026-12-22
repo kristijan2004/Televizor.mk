@@ -1,9 +1,1777 @@
 {
-  "generatedAt": "2026-12-21T08:54:59.762Z",
+  "generatedAt": "2026-12-22T09:00:02.002Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "lg-display-97-oled-panel-ces-2027",
+      "slug": "lg-display-97-oled-panel-ces-2027",
+      "title": "LG Display на CES 2027: 97-инчен OLED панел, 140 % посветол",
+      "excerpt": "LG Display го покажува новиот OLED панел од 97 инчи: 140 % посветол од претходникот и поевтин за производство. Што значи тоа за големите OLED телевизори.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-07",
+      "publishAt": "2027-01-07 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/lg-display-97-oled-panel-ces-2027.webp",
+      "imageCaption": "Два нови OLED панели од 97 инчи на LG Display поставени еден до друг. Фото: LG Display",
+      "imageCandidates": [
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.webp",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.jpg",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.jpeg",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.png",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.avif",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.svg",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.jpg.jpg",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.jpeg.jpeg",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.png.png",
+        "/images/novosti/lg-display-97-oled-panel-ces-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG Display на 21 декември 2026 објави дека на CES 2027 во Лас Вегас, од 6 до 9 јануари, ќе го покаже новиот OLED панел за телевизори од 97 инчи. Според компанијата, тој е за 140 % посветол од досегашниот панел со иста големина и е поевтин за производство. LG Display е единствениот производител што масовно прави OLED панели од 97 инчи, па оваа промена ги засега сите најголеми OLED телевизори на пазарот, без разлика на брендот на кутијата."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што точно објави LG Display"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Соопштението е кратко и без многу технички бројки. Ова е она што е потврдено:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Големина:",
+                "bold": true
+              },
+              {
+                "text": " 97 инчи, најголемиот OLED панел за телевизори што се произведува масовно."
+              }
+            ],
+            [
+              {
+                "text": "Осветленост:",
+                "bold": true
+              },
+              {
+                "text": " 140 % подобрување во однос на претходникот. Тоа значи околу 2,4 пати повеќе светлина, но LG Display не наведува максимална осветленост во нитови ниту на која површина од екранот е мерено."
+              }
+            ],
+            [
+              {
+                "text": "Производство:",
+                "bold": true
+              },
+              {
+                "text": " компанијата користи симулации со вештачка интелигенција уште од почетокот на дизајнот на панелот. Така ги проверува сложените кола и жици во екранот пред да тргне производството. Според LG Display, тоа носи помалку дефекти, повеќе исправни панели од една серија и пониски трошоци."
+              }
+            ],
+            [
+              {
+                "text": "Каде:",
+                "bold": true
+              },
+              {
+                "text": " панелот се прикажува на штанд само за деловни партнери, во хотелот Fontainebleau во Лас Вегас. Обичните посетители на саемот нема да го видат."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Стапката на освежување, резолуцијата и цените не се дел од соопштението. Не се наведени ни брендовите што ќе го користат панелот."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-display-97-oled-panel-ces-2027-panel.webp",
+          "alt": "Вработен во LG Display покажува кон OLED панел од 97 инчи со слика од планински пејзаж",
+          "caption": "Новиот OLED панел од 97 инчи на LG Display. Фото: LG Display"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто е важно што панелот е посветол"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Досега 97-инчните OLED телевизори заостануваа зад помалите модели од истата серија. LG, на пример, во 2026 година во големините до 83 инчи ја користи новата генерација панели со повеќе слоеви што светат, позната како Primary RGB Tandem. Моделот од 97 инчи, според HDTVTest, сè уште користеше панел што LG го употребува од 2022 година. Купувачот на најголемиот и најскап модел добиваше потемна слика од оној што зел 77 или 83 инчи."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Посветол панел го решава токму тој проблем. Тоа е важно за HDR содржини, кај кои светлите делови на сликата треба да блескаат, и за дневни соби со многу дневна светлина. За разликата меѓу двата главни типа OLED екрани пишувавме во текстот "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кој телевизор прв ќе го користи"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG Display не наведува купувачи, но првиот кандидат е познат. LG Electronics пред CES 2027 го најави Wallpaper телевизорот "
+            },
+            {
+              "text": "LG OLED evo W7 од 97 инчи",
+              "href": "/novosti/lg-oled-evo-w7-97-inchi-ces-2027"
+            },
+            {
+              "text": ", за кој наведува до 4.000 нити, 83 % покриеност на просторот на бои BT.2020 и рефлексија од 1,1 %. TechRadar и HDTVTest ги поврзуваат тие бројки со надградениот 97-инчен панел. Официјално LG Display тоа не го потврдил."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Освен LG, OLED панели од LG Display користат и други брендови, на пример Panasonic и Philips. Дали некој од нив ќе понуди 97-инчен модел со новиот панел во 2027 година, засега не е објавено."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-display-97-oled-panel-ces-2027-dva-paneli.webp",
+          "alt": "Два OLED панели од 97 инчи споени еден до друг со ноќна слика од фонтани во Лас Вегас",
+          "caption": "Двата 97-инчни панели споени во еден широк екран за домашно кино. Фото: LG Display"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Поевтино производство, но не и евтин телевизор"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пониските трошоци се добра вест, но не очекувај 97-инчниот OLED да стане телевизор за секој дом. Таквите модели и понатаму ќе бидат во највисоката класа. Seoul Economic Daily пишува дека целта на LG Display е да ја намали цената на панелот и така да ја спушти бариерата за ултра големите OLED телевизори. Колку од тоа ќе стигне до крајната цена, ќе одлучат производителите на телевизори."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Добро е да се знае и дека 97-инчните панели и понатаму ќе се прават на постојните линии од генерацијата 8.5. Според OLED-Info, LG Display претходно се откажал од планот за нова, поголема фабричка линија за OLED телевизори. Затоа поголеми скокови во големината и цената не се очекуваат брзо."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за тебе во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во нашиот каталог во моментов нема OLED телевизор од 97 инчи. Најголемите OLED модели што ги нудат македонските продавачи се од 83 инчи, како "
+            },
+            {
+              "text": "LG OLED G6 од 83 инчи",
+              "href": "/tv/lg/83%20g61%20lw"
+            },
+            {
+              "text": ". Нов 97-инчен OLED кај нас засега не е најавен."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако размислуваш за огромен екран во следните месеци:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Не купувај 97-инчен OLED од минатата генерација без проверка.",
+                "bold": true
+              },
+              {
+                "text": " Прашај кој панел е вграден. Разликата во осветленоста меѓу старата и новата генерација е голема."
+              }
+            ],
+            [
+              {
+                "text": "Спореди со Mini LED.",
+                "bold": true
+              },
+              {
+                "text": " За големи екрани во светла соба, Mini LED телевизорите често се посветли и поевтини. Предностите и маните ги објаснивме во водичот "
+              },
+              {
+                "text": "OLED или Mini LED",
+                "href": "/edu/oled-ili-mini-led-sto-da-izberes"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Провери го растојанието од каучот.",
+                "bold": true
+              },
+              {
+                "text": " 97 инчи бараат многу простор. Колкав екран навистина ти треба, пресметај со нашиот водич "
+              },
+              {
+                "text": "Колкав телевизор за твојата соба",
+                "href": "/edu/kolkav-televizor-za-tvojata-soba"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG Display на 21 декември 2026 најави нов OLED панел од 97 инчи за CES 2027."
+              }
+            ],
+            [
+              {
+                "text": "Панелот е 140 % посветол од претходникот, но нитови не се објавени."
+              }
+            ],
+            [
+              {
+                "text": "Симулации со вештачка интелигенција треба да ги намалат дефектите и трошоците за производство."
+              }
+            ],
+            [
+              {
+                "text": "Првиот телевизор со него најверојатно е LG OLED evo W7, но тоа официјално не е потврдено."
+              }
+            ],
+            [
+              {
+                "text": "Во Македонија 97-инчен OLED засега не се продава."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG Display — соопштение преку PR Newswire (StockTitan)",
+                "href": "https://www.stocktitan.net/news/LPL/lg-display-to-unveil-world-s-largest-97-inch-oled-tv-panel-with-dm0x1yxv7ou7.html"
+              }
+            ],
+            [
+              {
+                "text": "OLED-Info — LG Display to unveil a brighter, lower-cost 97-inch OLED TV panel at CES 2027",
+                "href": "https://www.oled-info.com/lg-display-unveil-brighter-lower-cost-97-inch-oled-tv-panel-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "Seoul Economic Daily — LG Display Unveils 97-Inch OLED TV Panel With Lower Costs",
+                "href": "https://en.sedaily.com/business/2026/12/22/lg-display-unveils-97-inch-oled-tv-panel-with-lower-costs"
+              }
+            ],
+            [
+              {
+                "text": "Hardware Busters — LG Display 97-Inch OLED TV Panel at CES 2027",
+                "href": "https://hwbusters.com/news/lg-display-97-inch-oled-tv-panel-ces-2027/"
+              }
+            ],
+            [
+              {
+                "text": "HDTVTest — Report: LG bringing Primary RGB Tandem tech to 97-inch OLED TVs",
+                "href": "https://www.hdtvtest.co.uk/news/report-lg-bringing-primary-rgb-tandem-tech-to-97-inch-oled-t-vs"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — LG's 97-inch OLED TV panels are finally being upgraded",
+                "href": "https://techradar.com/televisions/lgs-97-inch-oled-tv-panels-are-finally-being-upgraded-to-4-000-nits-of-brightness-and-165hz-and-the-new-screen-is-debuting-in-a-bigger-version-of-lgs-awesome-wallpaper-wireless-tv"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "LG Display на 21 декември 2026 објави дека на CES 2027 во Лас Вегас, од 6 до 9 јануари, ќе го покаже новиот OLED панел за телевизори од 97 инчи. Според компанијата, тој е за 140 % посветол од досегашниот панел со иста големина и е поевтин за производство. LG Display е единствениот производител што масовно прави OLED панели од 97 инчи, па оваа промена ги засега сите најголеми OLED телевизори на пазарот, без разлика на брендот на кутијата.",
+        "Соопштението е кратко и без многу технички бројки. Ова е она што е потврдено:",
+        "Стапката на освежување, резолуцијата и цените не се дел од соопштението. Не се наведени ни брендовите што ќе го користат панелот.",
+        "Досега 97-инчните OLED телевизори заостануваа зад помалите модели од истата серија. LG, на пример, во 2026 година во големините до 83 инчи ја користи новата генерација панели со повеќе слоеви што светат, позната како Primary RGB Tandem. Моделот од 97 инчи, според HDTVTest, сè уште користеше панел што LG го употребува од 2022 година. Купувачот на најголемиот и најскап модел добиваше потемна слика од оној што зел 77 или 83 инчи.",
+        "Посветол панел го решава токму тој проблем. Тоа е важно за HDR содржини, кај кои светлите делови на сликата треба да блескаат, и за дневни соби со многу дневна светлина. За разликата меѓу двата главни типа OLED екрани пишувавме во текстот QD-OLED наспроти WOLED.",
+        "LG Display не наведува купувачи, но првиот кандидат е познат. LG Electronics пред CES 2027 го најави Wallpaper телевизорот LG OLED evo W7 од 97 инчи, за кој наведува до 4.000 нити, 83 % покриеност на просторот на бои BT.2020 и рефлексија од 1,1 %. TechRadar и HDTVTest ги поврзуваат тие бројки со надградениот 97-инчен панел. Официјално LG Display тоа не го потврдил.",
+        "Освен LG, OLED панели од LG Display користат и други брендови, на пример Panasonic и Philips. Дали некој од нив ќе понуди 97-инчен модел со новиот панел во 2027 година, засега не е објавено.",
+        "Пониските трошоци се добра вест, но не очекувај 97-инчниот OLED да стане телевизор за секој дом. Таквите модели и понатаму ќе бидат во највисоката класа. Seoul Economic Daily пишува дека целта на LG Display е да ја намали цената на панелот и така да ја спушти бариерата за ултра големите OLED телевизори. Колку од тоа ќе стигне до крајната цена, ќе одлучат производителите на телевизори.",
+        "Добро е да се знае и дека 97-инчните панели и понатаму ќе се прават на постојните линии од генерацијата 8.5. Според OLED-Info, LG Display претходно се откажал од планот за нова, поголема фабричка линија за OLED телевизори. Затоа поголеми скокови во големината и цената не се очекуваат брзо.",
+        "Во нашиот каталог во моментов нема OLED телевизор од 97 инчи. Најголемите OLED модели што ги нудат македонските продавачи се од 83 инчи, како LG OLED G6 од 83 инчи. Нов 97-инчен OLED кај нас засега не е најавен.",
+        "Ако размислуваш за огромен екран во следните месеци:"
+      ]
+    },
+    {
+      "id": "lg-qned-2026-makedonija",
+      "slug": "lg-qned-2026-makedonija",
+      "title": "LG QNED 2026 во Македонија: разликите меѓу QNED70 и QNED87",
+      "excerpt": "LG QNED 2026 се продава во десетина серии со слични имиња. Кои модели имаат 120 Hz, Dolby Vision и посилен процесор и што да провериш пред купување.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-07",
+      "publishAt": "2027-01-07 11:00",
+      "readTime": 4,
+      "image": "/images/novosti/lg-qned-2026-makedonija.webp",
+      "imageCaption": "LG QNED evo Mini LED телевизор од линијата за 2026 година во дневна соба. Фото: LG Electronics",
+      "imageCandidates": [
+        "/images/novosti/lg-qned-2026-makedonija.webp",
+        "/images/novosti/lg-qned-2026-makedonija.jpg",
+        "/images/novosti/lg-qned-2026-makedonija.jpeg",
+        "/images/novosti/lg-qned-2026-makedonija.png",
+        "/images/novosti/lg-qned-2026-makedonija.avif",
+        "/images/novosti/lg-qned-2026-makedonija.svg",
+        "/images/novosti/lg-qned-2026-makedonija.jpg.jpg",
+        "/images/novosti/lg-qned-2026-makedonija.jpeg.jpeg",
+        "/images/novosti/lg-qned-2026-makedonija.png.png",
+        "/images/novosti/lg-qned-2026-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG ја претстави линијата QNED evo Mini LED за 2026 година на 3 април 2026, а во македонските продавници денес има десетина QNED серии: QNED70, QNED71, QNED72, QNED81, QNED83, QNED87 и уште неколку. Имињата се слични, но телевизорите не се. Најголемата разлика е меѓу моделите со екран од 60 Hz и оние со 120 Hz, а таа не се гледа од самото име. Еве како се поделени и на што да внимаваш."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е QNED"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "QNED е име што LG го користи за своите LED телевизори со подобрен филтер за бои. Тоа не е OLED: сликата и понатаму ја дава LCD екран со позадинско осветлување. Во 2026 година LG ги нарекува речиси сите QNED модели „evo Mini LED“, што значи дека позадинското светло е составено од многу мали LED диоди поделени во зони. Колку се зоните и колку се прецизно контролирани, зависи од серијата."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG за поголемиот дел од линијата наведува и технологија за бои наречена Dynamic QNED Color Pro, со „100 % волумен на бојата“ потврден од Intertek. QNED70 не е на таа листа. Што всушност значат квантните точки и сличните филтри за боја, објаснивме во водичот "
+            },
+            {
+              "text": "Quantum Dot објаснет",
+              "href": "/edu/kvantni-tocki-qled-objasnet"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-qned-2026-makedonija-dnevna.webp",
+          "alt": "LG QNED evo Mini LED телевизор на ѕид во светла дневна соба со шарена апстрактна слика",
+          "caption": "QNED evo е LG-овата линија LED телевизори под OLED моделите. Фото: LG Electronics"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Официјалната линија на LG"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во соопштението LG ги наведува овие серии, од највисоката кон најниската: QNED90, QNED85, QNED82, QNED8M, QNED80 и QNED70. Клучните разлики според LG:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "QNED90:",
+                "bold": true
+              },
+              {
+                "text": " само во 115 инчи. Единствениот модел со VRR до 165 Hz и режим Motion Booster до 330 Hz за игри."
+              }
+            ],
+            [
+              {
+                "text": "QNED85 и QNED82:",
+                "bold": true
+              },
+              {
+                "text": " процесор Alpha 8 AI Gen3. Чешката страница на LG за 65QNED85 наведува екран од 120 Hz, VRR до 144 Hz, Dolby Vision и четири HDMI влеза со 4K на 120 Hz."
+              }
+            ],
+            [
+              {
+                "text": "QNED8M:",
+                "bold": true
+              },
+              {
+                "text": " Mini LED, Dynamic QNED Color Pro и AMD FreeSync Premium."
+              }
+            ],
+            [
+              {
+                "text": "QNED80:",
+                "bold": true
+              },
+              {
+                "text": " според чешката страница за 85QNED80, екран од 60 Hz, процесор Alpha 7 AI Gen9 и HDR10 и HLG, без Dolby Vision."
+              }
+            ],
+            [
+              {
+                "text": "QNED70:",
+                "bold": true
+              },
+              {
+                "text": " најосновната серија, без Dynamic QNED Color Pro."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Сите модели работат на webOS 26. За моделот QNED80 LG ветува до пет години надградби на системот преку програмата webOS Re:New. Што донесува webOS 26, пишувавме во текстот "
+            },
+            {
+              "text": "webOS 26 на LG телевизори",
+              "href": "/novosti/webos-26-lg-televizori-azuriranje"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што се продава кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај македонските продавачи, пред сè во Нептун, најчесто ќе најдеш модели со ознака B3 на крајот, како 55QNED87B3A или 55QNED70B3C. Тие не се наведени во главното соопштение на LG. Ваквите ознаки обично означуваат варијанти наменети за одредени пазари или продавници, со спецификации блиски до некоја од основните серии, но не секогаш идентични."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според спецификациите во нашиот каталог, моделите се делат во две групи:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "120 Hz и Alpha 8 Gen3:",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "LG 55QNED87B3A",
+                "href": "/tv/lg/55qned87b3a"
+              },
+              {
+                "text": " и "
+              },
+              {
+                "text": "LG 65QNED83B3A",
+                "href": "/tv/lg/65qned83b3a"
+              },
+              {
+                "text": ". Кај QNED87 се наведува и Dolby Vision. Тука спаѓа и "
+              },
+              {
+                "text": "LG 55QNED8MB6C",
+                "href": "/tv/lg/55qned8mb6c"
+              },
+              {
+                "text": ", кој е од официјалната серија QNED8M."
+              }
+            ],
+            [
+              {
+                "text": "60 Hz и Alpha 7 Gen9 или послаб процесор:",
+                "bold": true
+              },
+              {
+                "text": " серии како QNED70, QNED71, QNED72 и QNED81, на пример "
+              },
+              {
+                "text": "LG 55QNED70B3C",
+                "href": "/tv/lg/55qned70b3c"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Податоците на продавачите за ова се често непотполни и меѓусебно различни. Кај исти серии во различни големини еден модел е означен како Mini LED, а друг како обичен LED. Затоа пред купување провери ја точната ознака на страницата на LG, а не само името на серијата."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "За кого е која група"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Модели со 120 Hz",
+              "bold": true
+            },
+            {
+              "text": " (QNED83, QNED87, QNED85, QNED8M) имаат смисла ако играш на PS5 или Xbox Series X, гледаш многу спорт или сакаш Dolby Vision. 120 Hz дава помазно движење, а VRR и ALLM ја прилагодуваат сликата на конзолата. Поставките за конзоли ги објаснивме во водичот "
+            },
+            {
+              "text": "PS5 на телевизор",
+              "href": "/edu/ps5-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Модели со 60 Hz",
+              "bold": true
+            },
+            {
+              "text": " (QNED70 до QNED81) се за ТВ канали, YouTube и Netflix, без многу игри. За таа намена 60 Hz е доволно, а штедиш во однос на поскапите серии."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако се двоумиш меѓу QNED и конкурентите со Mini LED, нашиот "
+            },
+            {
+              "text": "преглед на Mini LED телевизорите 2026",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": " ги става во ист ред моделите на Samsung, TCL и Hisense."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што да провериш пред купување"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Стапката на освежување на самиот екран.",
+                "bold": true
+              },
+              {
+                "text": " Ознаки како „Motion Booster 120“ не значат екран од 120 Hz. Барај „native 120 Hz“ во спецификацијата."
+              }
+            ],
+            [
+              {
+                "text": "Процесорот.",
+                "bold": true
+              },
+              {
+                "text": " Alpha 8 Gen3 е во повисоките серии, Alpha 7 Gen9 во пониските."
+              }
+            ],
+            [
+              {
+                "text": "HDR форматите.",
+                "bold": true
+              },
+              {
+                "text": " Dolby Vision го имаат само дел од моделите. Разликата меѓу форматите е објаснета во водичот "
+              },
+              {
+                "text": "HDR10, HDR10+ и Dolby Vision",
+                "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Типот на екранот.",
+                "bold": true
+              },
+              {
+                "text": " LG во спецификациите често не наведува дали екранот е VA или IPS, а од тоа зависи колку е длабока црната боја. Прашај го продавачот и прочитај зошто е тоа важно во текстот "
+              },
+              {
+                "text": "VA или IPS",
+                "href": "/edu/va-ili-ips-panel-televizor"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG ја претстави линијата QNED evo Mini LED за 2026 на 3 април 2026, од QNED70 до QNED90."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас најчесто се продаваат варијанти со ознака B3, кои ги нема во главното соопштение на LG."
+              }
+            ],
+            [
+              {
+                "text": "Најважната разлика е меѓу моделите со 60 Hz и со 120 Hz."
+              }
+            ],
+            [
+              {
+                "text": "QNED83 и QNED87 со Alpha 8 Gen3 се подобар избор за игри и спорт."
+              }
+            ],
+            [
+              {
+                "text": "Пред купување провери ја точната ознака на моделот кај LG."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG Newsroom — LG Electronics launches 2026 QNED evo Mini LED TV lineup",
+                "href": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-launches-2026-qned-evo-mini-led-tv-lineup-headlined-by-ultra-large-115-inch-model/"
+              }
+            ],
+            [
+              {
+                "text": "LG Чешка — 65QNED85B6B, спецификации",
+                "href": "https://www.lg.com/cz/tv-a-soundbars/qned-evo/65qned85b6b/"
+              }
+            ],
+            [
+              {
+                "text": "LG Чешка — 85QNED80B6A, спецификации",
+                "href": "https://www.lg.com/cz/tv-a-soundbars/qned-evo/85qned80b6a/"
+              }
+            ],
+            [
+              {
+                "text": "Mezha — LG QNED evo Mini LED 2026 with 330 Hz",
+                "href": "https://mezha.ua/en/news/lg-qned-evo-mini-led-2026-330-hz-310066/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "LG ја претстави линијата QNED evo Mini LED за 2026 година на 3 април 2026, а во македонските продавници денес има десетина QNED серии: QNED70, QNED71, QNED72, QNED81, QNED83, QNED87 и уште неколку. Имињата се слични, но телевизорите не се. Најголемата разлика е меѓу моделите со екран од 60 Hz и оние со 120 Hz, а таа не се гледа од самото име. Еве како се поделени и на што да внимаваш.",
+        "QNED е име што LG го користи за своите LED телевизори со подобрен филтер за бои. Тоа не е OLED: сликата и понатаму ја дава LCD екран со позадинско осветлување. Во 2026 година LG ги нарекува речиси сите QNED модели „evo Mini LED“, што значи дека позадинското светло е составено од многу мали LED диоди поделени во зони. Колку се зоните и колку се прецизно контролирани, зависи од серијата.",
+        "LG за поголемиот дел од линијата наведува и технологија за бои наречена Dynamic QNED Color Pro, со „100 % волумен на бојата“ потврден од Intertek. QNED70 не е на таа листа. Што всушност значат квантните точки и сличните филтри за боја, објаснивме во водичот Quantum Dot објаснет.",
+        "Во соопштението LG ги наведува овие серии, од највисоката кон најниската: QNED90, QNED85, QNED82, QNED8M, QNED80 и QNED70. Клучните разлики според LG:",
+        "Сите модели работат на webOS 26. За моделот QNED80 LG ветува до пет години надградби на системот преку програмата webOS Re:New. Што донесува webOS 26, пишувавме во текстот webOS 26 на LG телевизори.",
+        "Кај македонските продавачи, пред сè во Нептун, најчесто ќе најдеш модели со ознака B3 на крајот, како 55QNED87B3A или 55QNED70B3C. Тие не се наведени во главното соопштение на LG. Ваквите ознаки обично означуваат варијанти наменети за одредени пазари или продавници, со спецификации блиски до некоја од основните серии, но не секогаш идентични.",
+        "Според спецификациите во нашиот каталог, моделите се делат во две групи:",
+        "Податоците на продавачите за ова се често непотполни и меѓусебно различни. Кај исти серии во различни големини еден модел е означен како Mini LED, а друг како обичен LED. Затоа пред купување провери ја точната ознака на страницата на LG, а не само името на серијата.",
+        "Модели со 120 Hz (QNED83, QNED87, QNED85, QNED8M) имаат смисла ако играш на PS5 или Xbox Series X, гледаш многу спорт или сакаш Dolby Vision. 120 Hz дава помазно движење, а VRR и ALLM ја прилагодуваат сликата на конзолата. Поставките за конзоли ги објаснивме во водичот PS5 на телевизор.",
+        "Модели со 60 Hz (QNED70 до QNED81) се за ТВ канали, YouTube и Netflix, без многу игри. За таа намена 60 Hz е доволно, а штедиш во однос на поскапите серии.",
+        "Ако се двоумиш меѓу QNED и конкурентите со Mini LED, нашиот преглед на Mini LED телевизорите 2026 ги става во ист ред моделите на Samsung, TCL и Hisense."
+      ]
+    },
+    {
+      "id": "samsung-qn80h-neo-qled-makedonija",
+      "slug": "samsung-qn80h-neo-qled-makedonija",
+      "title": "Samsung QN80H во Македонија: Mini LED со 144 Hz во средна класа",
+      "excerpt": "Samsung QN80H е Neo QLED со Mini LED, 144 Hz и седум години ажурирања. Кај нас се продава во 55, 65 и 75 инчи. Кога се исплати, а кога не.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-07",
+      "publishAt": "2027-01-07 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-qn80h-neo-qled-makedonija.webp",
+      "imageCaption": "Samsung QN80H Neo QLED од линијата за 2026 година. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.webp",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.jpg",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.jpeg",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.png",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.avif",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.svg",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.jpg.jpg",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.jpeg.jpeg",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.png.png",
+        "/images/novosti/samsung-qn80h-neo-qled-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung QN80H е Neo QLED телевизорот од средната класа за 2026 година и еден од ретките Samsung модели со Mini LED осветлување што кај нас се продаваат во повеќе големини. Samsung го претстави на 24 март 2026, а во македонските продавници е достапен во 55, 65 и 75 инчи. Нуди екран до 144 Hz, четири HDMI 2.1 влеза и седум години ажурирања на системот. Има и две слабости што вреди да ги знаеш пред купување: релативно мал број зони за затемнување и без Dolby Vision."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е QN80H"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Neo QLED е името што Samsung го користи за LED телевизорите со Mini LED позадинско осветлување и слој со квантни точки. Позадинското светло е составено од многу мали LED диоди зад целиот екран, поделени во зони што можат одделно да се затемнуваат. Тоа дава подлабока црна боја од обичните LED телевизори, каде светлото доаѓа од рабовите или од неколку поголеми диоди."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Samsung, QN80H ги има овие клучни карактеристики:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Осветлување:",
+                "bold": true
+              },
+              {
+                "text": " Quantum Mini LED низ целиот екран (Full Array)."
+              }
+            ],
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " NQ4 AI Gen2."
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " Motion Xcelerator до 144 Hz. Samsung наведува дека 4K на 144 Hz работи само со компјутер и игри што го поддржуваат, не со конзоли."
+              }
+            ],
+            [
+              {
+                "text": "Игри:",
+                "bold": true
+              },
+              {
+                "text": " VRR и AMD FreeSync Premium Pro."
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " Dolby Atmos и Object Tracking Sound Lite, кој симулира звук одозгора."
+              }
+            ],
+            [
+              {
+                "text": "Систем:",
+                "bold": true
+              },
+              {
+                "text": " Tizen, со до седум години ажурирања за моделите од 2026 година."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-qn80h-neo-qled-makedonija-front.webp",
+          "alt": "Samsung QN80H Neo QLED телевизор гледан од напред со натпис Neo QLED на екранот",
+          "caption": "Samsung QN80H има тенки рамки и централна ногарка. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што покажа тестот"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Порталот choose.tv го тестираше моделот од 65 инчи во јуни и јули 2026 и му даде оценка 7,3 од 10. Најважните наоди:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "VA екран.",
+                "bold": true
+              },
+              {
+                "text": " VA екраните имаат подобар контраст и подлабока црна од IPS, но сликата бледнее кога гледаш странично. Разликата ја објаснивме во водичот "
+              },
+              {
+                "text": "VA или IPS",
+                "href": "/edu/va-ili-ips-panel-televizor"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "110 зони за затемнување",
+                "bold": true
+              },
+              {
+                "text": " кај 65-инчниот модел (10 по 11). Тоа е мал број за Mini LED. Околу светли објекти на темна позадина може да се забележи ореол."
+              }
+            ],
+            [
+              {
+                "text": "Осветленост:",
+                "bold": true
+              },
+              {
+                "text": " во синтетички тестови над 1.000 нити, а во вистински HDR сцени од филмови светлите делови беа меѓу 307 и 703 нити."
+              }
+            ],
+            [
+              {
+                "text": "Четири HDMI 2.1 влеза",
+                "bold": true
+              },
+              {
+                "text": " и многу мало доцнење на сликата, што е одлично за игри."
+              }
+            ],
+            [
+              {
+                "text": "Просечно сузбивање на рефлексиите.",
+                "bold": true
+              },
+              {
+                "text": " Во многу светла соба одблесоците се видливи."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-qn80h-neo-qled-makedonija-prikluchoci.webp",
+          "alt": "Задната страна на Samsung QN80H со четири HDMI влеза, LAN, USB и оптички излез",
+          "caption": "Четирите HDMI влеза на QN80H, од кои HDMI 3 е eARC за soundbar. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "HDR10+ да, Dolby Vision не"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung и во 2026 година не го поддржува Dolby Vision. QN80H ги чита HDR10, HDR10+ и HLG. Тоа не е голем проблем за YouTube и за дел од стриминг сервисите, но Netflix и Disney+ многу наслови ги нудат во Dolby Vision. На Samsung телевизор тие се пуштаат во HDR10 или во HDR10+, ако сервисот го нуди. Што губиш со тоа, објаснивме во водичот "
+            },
+            {
+              "text": "HDR10, HDR10+ и Dolby Vision",
+              "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде се продава кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во нашиот каталог QN80H е достапен во три големини:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung QE55QN80HAUXXH (55 инчи)",
+                "href": "/tv/samsung/qe55qn80hauxxh"
+              },
+              {
+                "text": ", кај Нептун;"
+              }
+            ],
+            [
+              {
+                "text": "Samsung QE65QN80HAUXXH (65 инчи)",
+                "href": "/tv/samsung/qe65qn80hauxxh"
+              },
+              {
+                "text": ", кај Сетек и Нептун;"
+              }
+            ],
+            [
+              {
+                "text": "Samsung QE75QN80HAUXXH (75 инчи)",
+                "href": "/tv/samsung/qe75qn80hauxxh"
+              },
+              {
+                "text": ", кај Сетек."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Моделите од 85 и 100 инчи, кои Samsung ги нуди на други пазари, засега ги нема во нашиот каталог. Цената е во средната класа, повисока од основните QLED модели и пониска од OLED телевизорите на Samsung."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "За кого е QN80H"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "QN80H е добар избор ако играш многу. Четирите HDMI 2.1 влеза, 144 Hz и малото доцнење се ретка комбинација во оваа класа. Добар е и за дневна соба со умерена светлина, каде Mini LED осветленоста помага повеќе отколку кај OLED. Поставките за Xbox ги објаснивме во водичот "
+            },
+            {
+              "text": "Xbox Series X и S на телевизор",
+              "href": "/edu/xbox-series-x-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако гледаш многу филмови навечер во темна соба, размисли за OLED. Таму нема ореоли, а црната боја е совршена. Предностите на двете технологии ги споредивме во текстот "
+            },
+            {
+              "text": "OLED или Mini LED",
+              "href": "/edu/oled-ili-mini-led-sto-da-izberes"
+            },
+            {
+              "text": ". Како QN80H стои во однос на моделите на TCL, Hisense и LG, види во "
+            },
+            {
+              "text": "прегледот на Mini LED телевизорите 2026",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Пред да купиш"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Провери ја ознаката.",
+                "bold": true
+              },
+              {
+                "text": " Европските модели завршуваат на AUXXH. Американските спецификации на Samsung не важат секогаш за европските модели."
+              }
+            ],
+            [
+              {
+                "text": "Не очекувај Dolby Vision.",
+                "bold": true
+              },
+              {
+                "text": " Ако ти е важен, барај LG, TCL или Hisense."
+              }
+            ],
+            [
+              {
+                "text": "Види го екранот во продавница со темна слика.",
+                "bold": true
+              },
+              {
+                "text": " Така ќе забележиш дали ореолите околу светлите објекти ти пречат."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung QN80H е Neo QLED со Mini LED, NQ4 AI Gen2 и до 144 Hz."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се продава во 55, 65 и 75 инчи кај Нептун и Сетек."
+              }
+            ],
+            [
+              {
+                "text": "Тестот на choose.tv: VA екран, 110 зони кај 65 инчи и над 1.000 нити во синтетички тестови."
+              }
+            ],
+            [
+              {
+                "text": "Поддржува HDR10+, но не Dolby Vision."
+              }
+            ],
+            [
+              {
+                "text": "Најдобар е за игри и за дневни соби со умерена светлина."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Newsroom — Samsung expands 2026 TV lineup with refreshed Neo QLED series",
+                "href": "https://news.samsung.com/us/samsung-expands-2026-tv-lineup-with-refreshed-neo-qled-series-and-all-new-mini-led-tvs/"
+              }
+            ],
+            [
+              {
+                "text": "Samsung — 55\" Neo QLED 4K QN80H",
+                "href": "https://www.samsung.com/us/tvs/neo-qled/55-inch-neo-qled-4k-qn80h-sku-qn55qn80hafxza/"
+              }
+            ],
+            [
+              {
+                "text": "choose.tv — Samsung QN80H Review",
+                "href": "https://www.choose.tv/uk/tv/reviews/samsung/samsung-qn80h_AIW/65"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — Samsung reveals its cheaper mini-LED TVs for 2026",
+                "href": "https://www.techradar.com/televisions/samsung-reveals-its-cheaper-mini-led-tvs-for-2026-and-its-dropping-qled-on-some-of-them-i-kid-you-not"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung QN80H е Neo QLED телевизорот од средната класа за 2026 година и еден од ретките Samsung модели со Mini LED осветлување што кај нас се продаваат во повеќе големини. Samsung го претстави на 24 март 2026, а во македонските продавници е достапен во 55, 65 и 75 инчи. Нуди екран до 144 Hz, четири HDMI 2.1 влеза и седум години ажурирања на системот. Има и две слабости што вреди да ги знаеш пред купување: релативно мал број зони за затемнување и без Dolby Vision.",
+        "Neo QLED е името што Samsung го користи за LED телевизорите со Mini LED позадинско осветлување и слој со квантни точки. Позадинското светло е составено од многу мали LED диоди зад целиот екран, поделени во зони што можат одделно да се затемнуваат. Тоа дава подлабока црна боја од обичните LED телевизори, каде светлото доаѓа од рабовите или од неколку поголеми диоди.",
+        "Според Samsung, QN80H ги има овие клучни карактеристики:",
+        "Порталот choose.tv го тестираше моделот од 65 инчи во јуни и јули 2026 и му даде оценка 7,3 од 10. Најважните наоди:",
+        "Samsung и во 2026 година не го поддржува Dolby Vision. QN80H ги чита HDR10, HDR10+ и HLG. Тоа не е голем проблем за YouTube и за дел од стриминг сервисите, но Netflix и Disney+ многу наслови ги нудат во Dolby Vision. На Samsung телевизор тие се пуштаат во HDR10 или во HDR10+, ако сервисот го нуди. Што губиш со тоа, објаснивме во водичот HDR10, HDR10+ и Dolby Vision.",
+        "Во нашиот каталог QN80H е достапен во три големини:",
+        "Моделите од 85 и 100 инчи, кои Samsung ги нуди на други пазари, засега ги нема во нашиот каталог. Цената е во средната класа, повисока од основните QLED модели и пониска од OLED телевизорите на Samsung.",
+        "QN80H е добар избор ако играш многу. Четирите HDMI 2.1 влеза, 144 Hz и малото доцнење се ретка комбинација во оваа класа. Добар е и за дневна соба со умерена светлина, каде Mini LED осветленоста помага повеќе отколку кај OLED. Поставките за Xbox ги објаснивме во водичот Xbox Series X и S на телевизор.",
+        "Ако гледаш многу филмови навечер во темна соба, размисли за OLED. Таму нема ореоли, а црната боја е совршена. Предностите на двете технологии ги споредивме во текстот OLED или Mini LED. Како QN80H стои во однос на моделите на TCL, Hisense и LG, види во прегледот на Mini LED телевизорите 2026."
+      ]
+    },
+    {
+      "id": "tcl-p8l-mini-led-makedonija",
+      "slug": "tcl-p8l-mini-led-makedonija",
+      "title": "TCL P8L во Македонија: QD-Mini LED со 144 Hz и Dolby Vision",
+      "excerpt": "TCL P8L е Mini LED телевизор од средната класа со 144 Hz, Dolby Vision и Onkyo звук. Кај нас се продава како P89L и P8L во 65, 75 и 85 инчи.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-07",
+      "publishAt": "2027-01-07 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/tcl-p8l-mini-led-makedonija.webp",
+      "imageCaption": "TCL P8L, Mini LED телевизор од линијата за 2026 година, во големини од 55 до 85 инчи. Фото: TCL",
+      "imageCandidates": [
+        "/images/novosti/tcl-p8l-mini-led-makedonija.webp",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.jpg",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.jpeg",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.png",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.avif",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.svg",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.jpg.jpg",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.jpeg.jpeg",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.png.png",
+        "/images/novosti/tcl-p8l-mini-led-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TCL P8L е Mini LED телевизорот што TCL во 2026 година го постави меѓу поевтините QLED модели и сериите C. Нуди екран од 144 Hz, Dolby Vision, HDR10+, четири HDMI 2.1 влеза и Google TV. Кај македонските продавачи се појавува под две ознаки, P89L и P8L, во 65, 75 и 85 инчи. Тоа е сериозна понуда за игри и спорт, но со една важна разлика меѓу големините: TCL го наведува бројот на зони за затемнување само за моделот од 85 инчи."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е P8L"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TCL ја претстави серијата во април 2026 година како дополнување на линијата за 2026. Ознаката QD-Mini LED значи два слоја технологија: позадинско осветлување од многу мали LED диоди поделени во зони и слој со квантни точки за почисти бои. Што прават квантните точки, објаснивме во водичот "
+            },
+            {
+              "text": "Quantum Dot објаснет",
+              "href": "/edu/kvantni-tocki-qled-objasnet"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Клучните спецификации според британската страница на TCL:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Големини:",
+                "bold": true
+              },
+              {
+                "text": " 55, 65, 75 и 85 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Екран:",
+                "bold": true
+              },
+              {
+                "text": " HVA, тип на VA екран, со природен контраст 6.000:1 кај 55, 65 и 75 инчи и 6.500:1 кај 85 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " 144 Hz природно. Со компатибилен извор, преку HDMI 1 и HDMI 2, режимот Game Accelerator оди до 288 Hz."
+              }
+            ],
+            [
+              {
+                "text": "Бои:",
+                "bold": true
+              },
+              {
+                "text": " 93 % од просторот DCI-P3."
+              }
+            ],
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " AiPQ."
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " Onkyo 2.1 со Dolby Atmos кај 65, 75 и 85 инчи. Моделот од 55 инчи има звучници 2.0."
+              }
+            ],
+            [
+              {
+                "text": "Систем:",
+                "bold": true
+              },
+              {
+                "text": " Google TV."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/tcl-p8l-mini-led-makedonija-qd-mini-led.webp",
+          "alt": "Слоевите на TCL QD-Mini LED екранот: позадинско осветлување, квантни точки и слика",
+          "caption": "Mini LED осветлувањето и слојот со квантни точки во TCL P8L. Фото: TCL"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зоните за затемнување: внимавај на големината"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TCL наведува 112 зони за затемнување само кај моделот од 85 инчи. За 55, 65 и 75 инчи бројот не е објавен. Тоа е важно, бидејќи од бројот на зони зависи колку добро телевизорот ги држи темните делови темни покрај светлите. Помалку зони значат поголем ореол околу титлови и светли објекти на темна позадина."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За споредба, тестираниот Samsung QN80H од 65 инчи има 110 зони, за што пишувавме во текстот "
+            },
+            {
+              "text": "Samsung QN80H во Македонија",
+              "href": "/novosti/samsung-qn80h-neo-qled-makedonija"
+            },
+            {
+              "text": ". Двата модели се во слична класа, со слични слабости кај многу темни сцени."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "144 Hz или 120 Hz"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TCL на својата страница пишува дека екранот е 144 Hz природно. Британскиот продавач Currys, за моделот од 65 инчи, наведува „120 Hz (до 144 Hz)“. Разликата веројатно е во начинот на кој се пишуваат спецификациите, но покажува колку е лесно да се збуни купувачот. За конзоли како PS5 и Xbox Series X ова не е важно, бидејќи тие работат до 120 Hz. Повеќе за маркетиншките бројки во спецификациите прочитај во текстот "
+            },
+            {
+              "text": "Трикови во спецификациите на телевизорите",
+              "href": "/edu/trikovi-vo-specifikaciite-na-televizorite"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Режимот од 288 Hz е наменет за компјутер со силна графичка картичка и игри што можат да дадат толку слики во секунда. За ТВ канали и стриминг нема никакво значење."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/tcl-p8l-mini-led-makedonija-dimenzii.webp",
+          "alt": "Димензии на TCL P8L од 65 инчи со далечински управувач",
+          "caption": "Моделот од 65 инчи е широк 1.444 мм, а ногарките се на 1.130 мм една од друга. Фото: TCL"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде се продава кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во нашиот каталог моделите се наведени вака:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TCL 65P89L",
+                "href": "/tv/tcl/65p89l"
+              },
+              {
+                "text": " и "
+              },
+              {
+                "text": "TCL 75P89L",
+                "href": "/tv/tcl/75p89l"
+              },
+              {
+                "text": ", кај Нептун;"
+              }
+            ],
+            [
+              {
+                "text": "TCL 85 P8L 144Hz",
+                "href": "/tv/tcl/85%20p8l%20144hz"
+              },
+              {
+                "text": ", кај Нептун."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Спецификациите на P89L во нашиот каталог се совпаѓаат со P8L: Mini LED, 144 Hz, AiPQ процесор, Dolby Vision и HDR10+. TCL не ја објаснува разликата во ознаката. Најверојатно станува збор за регионална варијанта, но пред купување провери кај продавачот дали спецификациите се исти. Моделот од 55 инчи засега го нема во нашиот каталог."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што уште треба да знаеш"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Currys, моделот од 65 инчи има 40 W звук, тежи 15,8 кг без ногарки и прима ѕиден носач VESA 400 x 300. Енергетската класа е E за SDR со потрошувачка од 85 W, а G за HDR со 180 W. HDR сликата троши значително повеќе струја, што е вообичаено за светлите Mini LED телевизори."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако се двоумиш меѓу P8L и поскапата серија, види го текстот за "
+            },
+            {
+              "text": "TCL C6K Pro",
+              "href": "/edu/tcl-c6k-pro"
+            },
+            {
+              "text": ". Пошироката споредба со Samsung, LG и Hisense е во "
+            },
+            {
+              "text": "прегледот на Mini LED телевизорите 2026",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Пред да купиш"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Провери ја точната ознака",
+                "bold": true
+              },
+              {
+                "text": " (P89L или P8L) и спореди ги спецификациите кај продавачот."
+              }
+            ],
+            [
+              {
+                "text": "Ако гледаш многу филмови во темна соба",
+                "bold": true
+              },
+              {
+                "text": ", погледни го телевизорот со темна сцена во продавница. Бројот на зони кај 65 и 75 инчи не е објавен."
+              }
+            ],
+            [
+              {
+                "text": "За игри",
+                "bold": true
+              },
+              {
+                "text": ", користи HDMI 1 или HDMI 2. Само тие го поддржуваат највисокиот режим за игри."
+              }
+            ],
+            [
+              {
+                "text": "За звук",
+                "bold": true
+              },
+              {
+                "text": ", 55-инчниот модел има послаби звучници од поголемите."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TCL P8L е QD-Mini LED телевизор со HVA екран, 144 Hz, Dolby Vision и HDR10+."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се продава како P89L (65 и 75 инчи) и P8L (85 инчи) кај Нептун."
+              }
+            ],
+            [
+              {
+                "text": "TCL наведува 112 зони за затемнување само за 85 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Onkyo 2.1 звук имаат моделите од 65 инчи нагоре."
+              }
+            ],
+            [
+              {
+                "text": "Добар избор за игри и спорт во средната класа."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TCL UK — 65P8L",
+                "href": "https://www.tcl.com/uk/en/tvs/65p8l"
+              }
+            ],
+            [
+              {
+                "text": "TCL Global — P8L",
+                "href": "https://www.tcl.com/global/en/tvs/p8l"
+              }
+            ],
+            [
+              {
+                "text": "Currys — TCL P8L 65\" QD-Mini LED",
+                "href": "https://www.currys.co.uk/products/tcl-p8l-65-qdmini-led-4k-hdr-smart-google-tv-2026-65p8luk-10303773.html"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — TCL is adding three more new mini-LED and QLED models to its 2026 TV lineup",
+                "href": "https://www.techradar.com/televisions/tcl-is-adding-three-more-new-mini-led-and-qled-models-to-its-2026-tv-lineup-and-one-of-my-favourite-budget-models-i-tested-last-year-is-continuing"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "TCL P8L е Mini LED телевизорот што TCL во 2026 година го постави меѓу поевтините QLED модели и сериите C. Нуди екран од 144 Hz, Dolby Vision, HDR10+, четири HDMI 2.1 влеза и Google TV. Кај македонските продавачи се појавува под две ознаки, P89L и P8L, во 65, 75 и 85 инчи. Тоа е сериозна понуда за игри и спорт, но со една важна разлика меѓу големините: TCL го наведува бројот на зони за затемнување само за моделот од 85 инчи.",
+        "TCL ја претстави серијата во април 2026 година како дополнување на линијата за 2026. Ознаката QD-Mini LED значи два слоја технологија: позадинско осветлување од многу мали LED диоди поделени во зони и слој со квантни точки за почисти бои. Што прават квантните точки, објаснивме во водичот Quantum Dot објаснет.",
+        "Клучните спецификации според британската страница на TCL:",
+        "TCL наведува 112 зони за затемнување само кај моделот од 85 инчи. За 55, 65 и 75 инчи бројот не е објавен. Тоа е важно, бидејќи од бројот на зони зависи колку добро телевизорот ги држи темните делови темни покрај светлите. Помалку зони значат поголем ореол околу титлови и светли објекти на темна позадина.",
+        "За споредба, тестираниот Samsung QN80H од 65 инчи има 110 зони, за што пишувавме во текстот Samsung QN80H во Македонија. Двата модели се во слична класа, со слични слабости кај многу темни сцени.",
+        "TCL на својата страница пишува дека екранот е 144 Hz природно. Британскиот продавач Currys, за моделот од 65 инчи, наведува „120 Hz (до 144 Hz)“. Разликата веројатно е во начинот на кој се пишуваат спецификациите, но покажува колку е лесно да се збуни купувачот. За конзоли како PS5 и Xbox Series X ова не е важно, бидејќи тие работат до 120 Hz. Повеќе за маркетиншките бројки во спецификациите прочитај во текстот Трикови во спецификациите на телевизорите.",
+        "Режимот од 288 Hz е наменет за компјутер со силна графичка картичка и игри што можат да дадат толку слики во секунда. За ТВ канали и стриминг нема никакво значење.",
+        "Во нашиот каталог моделите се наведени вака:",
+        "Спецификациите на P89L во нашиот каталог се совпаѓаат со P8L: Mini LED, 144 Hz, AiPQ процесор, Dolby Vision и HDR10+. TCL не ја објаснува разликата во ознаката. Најверојатно станува збор за регионална варијанта, но пред купување провери кај продавачот дали спецификациите се исти. Моделот од 55 инчи засега го нема во нашиот каталог.",
+        "Според Currys, моделот од 65 инчи има 40 W звук, тежи 15,8 кг без ногарки и прима ѕиден носач VESA 400 x 300. Енергетската класа е E за SDR со потрошувачка од 85 W, а G за HDR со 180 W. HDR сликата троши значително повеќе струја, што е вообичаено за светлите Mini LED телевизори.",
+        "Ако се двоумиш меѓу P8L и поскапата серија, види го текстот за TCL C6K Pro. Пошироката споредба со Samsung, LG и Hisense е во прегледот на Mini LED телевизорите 2026."
+      ]
+    },
     {
       "id": "lg-sound-suite-h5-w5-flexconnect",
       "slug": "lg-sound-suite-h5-w5-flexconnect",
