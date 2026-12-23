@@ -1,9 +1,1811 @@
 {
-  "generatedAt": "2026-12-22T09:00:02.002Z",
+  "generatedAt": "2026-12-23T08:57:31.685Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "hisense-e7s-pro-makedonija",
+      "slug": "hisense-e7s-pro-makedonija",
+      "title": "Hisense E7S PRO во Македонија: QLED со 144 Hz, без затемнување",
+      "excerpt": "Hisense E7S PRO нуди 144 Hz, Dolby Vision и FreeSync Premium во средна класа, но нема локално затемнување. Кај нас се продава од 55 до 100 инчи.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-08",
+      "publishAt": "2027-01-08 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/hisense-e7s-pro-makedonija.webp",
+      "imageCaption": "Hisense E7S PRO со системот VIDAA во дневна соба. Фото: Hisense",
+      "imageCandidates": [
+        "/images/novosti/hisense-e7s-pro-makedonija.webp",
+        "/images/novosti/hisense-e7s-pro-makedonija.jpg",
+        "/images/novosti/hisense-e7s-pro-makedonija.jpeg",
+        "/images/novosti/hisense-e7s-pro-makedonija.png",
+        "/images/novosti/hisense-e7s-pro-makedonija.avif",
+        "/images/novosti/hisense-e7s-pro-makedonija.svg",
+        "/images/novosti/hisense-e7s-pro-makedonija.jpg.jpg",
+        "/images/novosti/hisense-e7s-pro-makedonija.jpeg.jpeg",
+        "/images/novosti/hisense-e7s-pro-makedonija.png.png",
+        "/images/novosti/hisense-e7s-pro-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Hisense E7S PRO е QLED телевизорот со кој Hisense во 2026 година цели на играчите со помал буџет. Нуди природни 144 Hz, Dolby Vision, HDR10+ и AMD FreeSync Premium, а кај Нептун и Сетек се продава во 55, 65, 75, 85 и 100 инчи. Тоа е многу за неговата класа, но има и една голема мана што ретко се гледа на кутијата: нема локално затемнување. Еве што значи тоа и за кого е овој модел."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што нуди E7S PRO"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Податоците се од официјалниот технички лист на Hisense Шпанија за серијата E7S Pro и од страницата на Hisense Чешка за моделот од 43 инчи:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Големини:",
+                "bold": true
+              },
+              {
+                "text": " Hisense ги наведува 43, 50, 55, 65, 75 и 85 инчи, а постои и модел од 100 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Екран:",
+                "bold": true
+              },
+              {
+                "text": " QLED со квантни точки. Моделите од 43, 50 и 55 инчи имаат VA екран, а 65, 75 и 85 инчи имаат ADS екран."
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " природни 144 Hz, со VRR и AMD FreeSync Premium."
+              }
+            ],
+            [
+              {
+                "text": "HDR:",
+                "bold": true
+              },
+              {
+                "text": " Dolby Vision, Dolby Vision IQ, HDR10+, HDR10 и HLG."
+              }
+            ],
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " MediaTek MT9618, познат и како Pentonic 700."
+              }
+            ],
+            [
+              {
+                "text": "Осветленост:",
+                "bold": true
+              },
+              {
+                "text": " вообичаени 350 нити кај 50, 55, 65 и 75 инчи, 300 нити кај 43 и 400 нити кај 85 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " 2 x 10 W, со DTS:X."
+              }
+            ],
+            [
+              {
+                "text": "Систем:",
+                "bold": true
+              },
+              {
+                "text": " VIDAA, сопствениот систем на Hisense."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Hisense ја наведува „вообичаената“ осветленост, а не максималната. Тоа е искрена бројка, но 350 нити е малку за HDR. Светлите делови од сликата нема да блескаат како кај Mini LED телевизорите."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/hisense-e7s-pro-makedonija-prednina.webp",
+          "alt": "Hisense E7S PRO гледан однапред, на две ногарки",
+          "caption": "Hisense E7S PRO, QLED телевизор од линијата за 2026. Фото: Hisense"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Без локално затемнување: што губиш"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во техничкиот лист на Hisense пишува „Local Dimming: No“ за сите големини. Тоа значи дека позадинското осветлување свети рамномерно по целиот екран и не може да ги затемни само темните делови од сликата. Како резултат, во темна соба црната боја изгледа сиво-темна, особено кај филмови со многу ноќни сцени. Зошто е ова важно, објаснивме во водичот "
+            },
+            {
+              "text": "OLED или Mini LED",
+              "href": "/edu/oled-ili-mini-led-sto-da-izberes"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тука е важна и разликата меѓу екраните. VA екраните кај 55 инчи природно имаат подобар контраст, а Hisense за моделот од 43 инчи наведува 4.000:1. ADS екраните кај 65 и 75 инчи имаат подобри агли на гледање, но послаб контраст: Hisense за 75 инчи наведува 1.000:1. Значи моделот од 55 инчи може да изгледа подобро во темна соба од поголемите. Разликата меѓу двата типа екрани ја објаснивме во "
+            },
+            {
+              "text": "VA или IPS панел",
+              "href": "/edu/va-ili-ips-panel-televizor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде е силен: игри и спорт"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Природните 144 Hz се ретки во оваа класа. За PS5 и Xbox Series X, кои работат до 120 Hz, тоа значи целосна поддршка за режимите од 120 слики во секунда. Hisense за моделот од 43 инчи наведува доцнење од 7 ms на 4K 120 Hz. VRR и FreeSync Premium го намалуваат кинењето на сликата кога бројот на слики во играта се менува."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Внимавај на влезовите. Кај моделот од 43 инчи VRR работи само на HDMI 2 и HDMI 3. Техничкиот лист за 75 инчи наведува VRR на HDMI 3 и HDMI 4. Конзолата приклучи ја на еден од тие влезови. Најдобрите поставки за конзолите ги собравме во текстовите "
+            },
+            {
+              "text": "PS5 на телевизор",
+              "href": "/edu/ps5-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "Xbox Series X на телевизор",
+              "href": "/edu/xbox-series-x-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/hisense-e7s-pro-makedonija-144hz.webp",
+          "alt": "Графика на Hisense за режимот од 144 Hz со спортски автомобил во движење",
+          "caption": "Hisense го истакнува природниот режим од 144 Hz кај E7S PRO. Фото: Hisense"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Потрошувачка"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За моделот од 75 инчи Hisense и британскиот продавач Currys наведуваат енергетска класа E за SDR, со 107 W, и класа G за HDR, со 180 W. HDR сликата троши речиси двојно повеќе струја, што е вообичаено."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде се продава кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во нашиот каталог E7S PRO е достапен вака:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Hisense 55E7S PRO",
+                "href": "/tv/hisense/55e7s%20pro"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "65E7S PRO",
+                "href": "/tv/hisense/65e7s%20pro"
+              },
+              {
+                "text": " и "
+              },
+              {
+                "text": "75E7S PRO",
+                "href": "/tv/hisense/75e7s%20pro"
+              },
+              {
+                "text": ", кај Нептун и Сетек;"
+              }
+            ],
+            [
+              {
+                "text": "Hisense 85E7S PRO",
+                "href": "/tv/hisense/85e7s%20pro"
+              },
+              {
+                "text": ", кај Сетек;"
+              }
+            ],
+            [
+              {
+                "text": "Hisense 100E7S PRO",
+                "href": "/tv/hisense/100e7s%20pro"
+              },
+              {
+                "text": ", кај Нептун и Сетек."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Продавачите нудат и модели без ознаката PRO, на пример "
+            },
+            {
+              "text": "Hisense 55E7S",
+              "href": "/tv/hisense/55e7s"
+            },
+            {
+              "text": ". Hisense на страниците што ги проверивме не ја објаснува разликата меѓу E7S и E7S PRO, а според податоците на продавачите E7S има 120 Hz наместо 144 Hz. Пред купување спореди ги спецификациите на двата модели кај продавачот."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Пред да купиш"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "За игри и спорт во светла соба",
+                "bold": true
+              },
+              {
+                "text": " E7S PRO е добар избор во средната класа."
+              }
+            ],
+            [
+              {
+                "text": "За филмови во темна соба",
+                "bold": true
+              },
+              {
+                "text": " побарај модел со локално затемнување, на пример Mini LED."
+              }
+            ],
+            [
+              {
+                "text": "Ако се двоумиш меѓу 55 и 65 инчи",
+                "bold": true
+              },
+              {
+                "text": ", знај дека 55-инчниот има VA екран со подобар контраст."
+              }
+            ],
+            [
+              {
+                "text": "Приклучи ја конзолата",
+                "bold": true
+              },
+              {
+                "text": " на HDMI влезот што поддржува VRR."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Hisense E7S PRO е QLED телевизор со природни 144 Hz, Dolby Vision, HDR10+ и FreeSync Premium."
+              }
+            ],
+            [
+              {
+                "text": "Нема локално затемнување, а вообичаената осветленост е околу 350 нити."
+              }
+            ],
+            [
+              {
+                "text": "До 55 инчи има VA екран, од 65 инчи ADS екран со послаб контраст."
+              }
+            ],
+            [
+              {
+                "text": "Кај Нептун и Сетек се продава од 55 до 100 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Најдобар е за игри и спорт, послаб за филмови во темна соба."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Hisense Шпанија — технички лист E7S Pro (PDF)",
+                "href": "https://www.hisense.es/wp-content/uploads/2026/03/Ficha-Tecnica-TV-Hisense-E7S-Pro-ES-1.pdf"
+              }
+            ],
+            [
+              {
+                "text": "Hisense Чешка — 43E7S PRO",
+                "href": "https://cz.hisense.com/produkty/tv/hi-qled-tv/TV-SET-43E7S-PRO-HSN/p/000000000020018520"
+              }
+            ],
+            [
+              {
+                "text": "Currys — Hisense E7S PRO 75\" QLED",
+                "href": "https://www.currys.co.uk/products/hisense-e7s-pro-75-qled-4k-hdr-smart-tv-with-freely-75e7stuk-pro-10300886.html"
+              }
+            ],
+            [
+              {
+                "text": "Testberichte.de — Hisense 75E7S PRO",
+                "href": "https://www.testberichte.de/p/hisense-tests/75e7s-pro-testbericht.html"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Hisense E7S PRO е QLED телевизорот со кој Hisense во 2026 година цели на играчите со помал буџет. Нуди природни 144 Hz, Dolby Vision, HDR10+ и AMD FreeSync Premium, а кај Нептун и Сетек се продава во 55, 65, 75, 85 и 100 инчи. Тоа е многу за неговата класа, но има и една голема мана што ретко се гледа на кутијата: нема локално затемнување. Еве што значи тоа и за кого е овој модел.",
+        "Податоците се од официјалниот технички лист на Hisense Шпанија за серијата E7S Pro и од страницата на Hisense Чешка за моделот од 43 инчи:",
+        "Hisense ја наведува „вообичаената“ осветленост, а не максималната. Тоа е искрена бројка, но 350 нити е малку за HDR. Светлите делови од сликата нема да блескаат како кај Mini LED телевизорите.",
+        "Во техничкиот лист на Hisense пишува „Local Dimming: No“ за сите големини. Тоа значи дека позадинското осветлување свети рамномерно по целиот екран и не може да ги затемни само темните делови од сликата. Како резултат, во темна соба црната боја изгледа сиво-темна, особено кај филмови со многу ноќни сцени. Зошто е ова важно, објаснивме во водичот OLED или Mini LED.",
+        "Тука е важна и разликата меѓу екраните. VA екраните кај 55 инчи природно имаат подобар контраст, а Hisense за моделот од 43 инчи наведува 4.000:1. ADS екраните кај 65 и 75 инчи имаат подобри агли на гледање, но послаб контраст: Hisense за 75 инчи наведува 1.000:1. Значи моделот од 55 инчи може да изгледа подобро во темна соба од поголемите. Разликата меѓу двата типа екрани ја објаснивме во VA или IPS панел.",
+        "Природните 144 Hz се ретки во оваа класа. За PS5 и Xbox Series X, кои работат до 120 Hz, тоа значи целосна поддршка за режимите од 120 слики во секунда. Hisense за моделот од 43 инчи наведува доцнење од 7 ms на 4K 120 Hz. VRR и FreeSync Premium го намалуваат кинењето на сликата кога бројот на слики во играта се менува.",
+        "Внимавај на влезовите. Кај моделот од 43 инчи VRR работи само на HDMI 2 и HDMI 3. Техничкиот лист за 75 инчи наведува VRR на HDMI 3 и HDMI 4. Конзолата приклучи ја на еден од тие влезови. Најдобрите поставки за конзолите ги собравме во текстовите PS5 на телевизор и Xbox Series X на телевизор.",
+        "За моделот од 75 инчи Hisense и британскиот продавач Currys наведуваат енергетска класа E за SDR, со 107 W, и класа G за HDR, со 180 W. HDR сликата троши речиси двојно повеќе струја, што е вообичаено.",
+        "Во нашиот каталог E7S PRO е достапен вака:",
+        "Продавачите нудат и модели без ознаката PRO, на пример Hisense 55E7S. Hisense на страниците што ги проверивме не ја објаснува разликата меѓу E7S и E7S PRO, а според податоците на продавачите E7S има 120 Hz наместо 144 Hz. Пред купување спореди ги спецификациите на двата модели кај продавачот."
+      ]
+    },
+    {
+      "id": "samsung-display-qd-oled-5200-nita-83-inchi",
+      "slug": "samsung-display-qd-oled-5200-nita-83-inchi",
+      "title": "Samsung Display: QD-OLED од 5.200 нити и прв 83-инчен панел",
+      "excerpt": "Новиот QD-OLED панел на Samsung Display достигнува 5.200 нити и доаѓа и во 83 инчи. Телевизорите со него се очекуваат во првата половина на 2027.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-08",
+      "publishAt": "2027-01-08 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.webp",
+      "imageCaption": "Првиот 83-инчен QD-OLED панел за телевизори на Samsung Display, најавен за CES 2027. Фото: Samsung Display",
+      "imageCandidates": [
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.webp",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.jpg",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.jpeg",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.png",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.avif",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.svg",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.jpg.jpg",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.jpeg.jpeg",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.png.png",
+        "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung Display на 23 декември 2026 го најави новиот QD-OLED панел за телевизори со максимална осветленост од 5.200 нити. Тоа е околу 16 % повеќе од панелот за 2026 година, кој стигнуваше до 4.500 нити. Со новата генерација доаѓа и големина што досега ја немаше: прв QD-OLED панел од 83 инчи. Масовното производство почнува во јануари 2027, а телевизорите со новите панели се очекуваат во првата половина од годината. Панелот се прикажува на CES 2027 во Лас Вегас."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е QD-OLED, накратко"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "QD-OLED е еден од двата главни типа OLED екрани. Секој пиксел сам свети, па црната боја е вистински црна, но светлината доаѓа од син OLED слој, а црвената и зелената се добиваат преку слој со квантни точки. Другиот тип, WOLED, го прави LG Display и користи бел OLED слој со филтри за бои. Разликите меѓу двата пристапа ги објаснивме во водичот "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung Display ги произведува QD-OLED панелите, а на нив се градат телевизори од повеќе брендови. Компанијата во ова соопштение не наведува кои производители ќе го користат новиот панел."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е новото: Nano Gap"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Клучната промена Samsung Display ја нарекува "
+            },
+            {
+              "text": "Nano Gap",
+              "bold": true
+            },
+            {
+              "text": ". Тоа е постапка во производството со која растојанието меѓу синиот OLED слој и слојот со квантни точки се сведува на минимум. Колку е помал тој простор, толку помалку светлина се губи на патот од едниот до другиот слој."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според компанијата, ова носи:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "До 20 % подобра светлосна ефикасност",
+                "bold": true
+              },
+              {
+                "text": ", односно повеќе светлина за иста потрошувачка на енергија."
+              }
+            ],
+            [
+              {
+                "text": "5.200 нити",
+                "bold": true
+              },
+              {
+                "text": " максимална осветленост, наспроти 4.500 нити кај панелот за 2026."
+              }
+            ],
+            [
+              {
+                "text": "Едно непрекинато производство.",
+                "bold": true
+              },
+              {
+                "text": " OLED делот и делот со квантни точки досега се правеа во одвоени чекори, а сега се спојуваат во еден процес."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Новата постапка се надоврзува на технологијата Penta Tandem, што Samsung Display ја претстави во февруари 2026. Таа користи пет слоја што светат еден врз друг, за поголема ефикасност."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi-83-panel.webp",
+          "alt": "Двајца вработени во Samsung Display покрај 83-инчен QD-OLED телевизор со слика од поларна светлина",
+          "caption": "Новиот 83-инчен QD-OLED панел со максимална осветленост од 5.200 нити. Фото: Samsung Display"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Четири големини наместо три"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Досега QD-OLED телевизорите доаѓаа во 55, 65 и 77 инчи. Од 2027 се додава и "
+            },
+            {
+              "text": "83 инчи",
+              "bold": true
+            },
+            {
+              "text": ", како одговор на побарувачката за поголеми екрани. Тоа е важно затоа што во оваа големина OLED телевизорите досега беа само со WOLED панели. Купувачот што сака OLED од 83 инчи првпат ќе може да бира и меѓу двете технологии, а не само меѓу брендовите."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "На саемот Samsung Display на 83-инчниот панел прикажува видео-уметност на медиумскиот уметник Roman De Giuli, наменета токму за да ги покаже боите и осветленоста."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значат 5.200 нити во пракса"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Бројката е максимална осветленост на панелот, обично мерена на мал дел од екранот. Готовиот телевизор ретко ја достигнува таа вредност, бидејќи производителот го ограничува панелот поради топлина, потрошувачка и век на траење. Колку светол ќе биде одреден модел, ќе покажат дури мерењата по излегувањето."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Сепак, поефикасен панел е добра вест на два начина. Прво, светлите делови во HDR сликата, на пример сонце или рефлексии, можат да бидат посилни без губење детали. Второ, ако панелот дава повеќе светлина за иста енергија, работи поладно, а тоа е добро за трајноста. За пошироката трка во осветленоста пишувавме и во текстот за "
+            },
+            {
+              "text": "новиот 97-инчен OLED панел на LG Display",
+              "href": "/novosti/lg-display-97-oled-panel-ces-2027"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-display-qd-oled-5200-nita-83-inchi-umetnost.webp",
+          "alt": "83-инчен QD-OLED телевизор со зимска слика и ирваси, покрај вработени во Samsung Display",
+          "caption": "Samsung Display го покажува 83-инчниот панел со видео-уметност на CES 2027. Фото: Samsung Display"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Телевизори со новиот панел се очекуваат во првата половина на 2027, но ниту еден модел засега не е официјално најавен со него. Во моментот на пишување, 23 декември 2026, нема информација кога и дали тие ќе стигнат кај македонските продавачи."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако денес бираш QD-OLED, кај нас се продаваат моделите од 2026, на пример "
+            },
+            {
+              "text": "Samsung S95H од 65 инчи",
+              "href": "/tv/samsung/qe65s95hftxxh"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "S95H од 77 инчи",
+              "href": "/tv/samsung/qe77s95hftxxh"
+            },
+            {
+              "text": ". Нивните предности и разликите меѓу сериите ги објаснивме во текстот "
+            },
+            {
+              "text": "Samsung OLED 2026 во Македонија",
+              "href": "/novosti/samsung-oled-2026-s95h-s90h-s85h"
+            },
+            {
+              "text": ". За протечените планови на Samsung за 2027 пишувавме во "
+            },
+            {
+              "text": "Samsung OLED 2027: S7J и S8J",
+              "href": "/novosti/samsung-oled-2027-s7j-s8j-protekuvanje"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Практични совети:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ако ти треба телевизор сега",
+                "bold": true
+              },
+              {
+                "text": ", моделите од 2026 не стануваат лоши со најавата. Разликата во осветленоста е важна главно во многу светли соби и за HDR содржини."
+              }
+            ],
+            [
+              {
+                "text": "Ако сакаш 83 инчи и можеш да почекаш",
+                "bold": true
+              },
+              {
+                "text": ", вреди да видиш дали ќе има QD-OLED модел во таа големина пред да одлучиш."
+              }
+            ],
+            [
+              {
+                "text": "Не суди според бројката 5.200 нити.",
+                "bold": true
+              },
+              {
+                "text": " Чекај мерења на готовиот телевизор."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Display на 23 декември 2026 најави QD-OLED панел од 5.200 нити, околу 16 % посветол од панелот за 2026."
+              }
+            ],
+            [
+              {
+                "text": "Технологијата Nano Gap го намалува растојанието меѓу слоевите и ја подобрува ефикасноста до 20 %."
+              }
+            ],
+            [
+              {
+                "text": "Се додава големина од 83 инчи, покрај 55, 65 и 77 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Масовното производство почнува во јануари 2027, телевизорите се очекуваат во првата половина од годината."
+              }
+            ],
+            [
+              {
+                "text": "Во Македонија засега нема најавен модел со новиот панел."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "The Korea Times — Samsung Display to unveil 5,200-nit QD-OLED panel at CES 2027",
+                "href": "https://www.koreatimes.co.kr/business/companies/20261223/samsung-display-to-unveil-5200-nit-qd-oled-panel-at-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "LEDinside — Samsung Display to Unveil 5,200-Nit QD-OLED for TVs at CES 2027",
+                "href": "https://www.ledinside.com/news/2026/12/2026_12_23_07"
+              }
+            ],
+            [
+              {
+                "text": "Wccftech — Samsung Preps A 5200-Nit QD-OLED Panel Featuring Its Next-Gen \"Nano Gap\" Technology",
+                "href": "https://wccftech.com/samsung-5200-nit-qd-oled-panel-with-next-gen-nano-gap-tech-83-inch-designs/"
+              }
+            ],
+            [
+              {
+                "text": "Notebookcheck — Samsung Display announces its brightest OLED TV panel technology yet",
+                "href": "https://www.notebookcheck.net/Samsung-Display-announces-its-brightest-OLED-TV-panel-technology-yet.1486907.0.html"
+              }
+            ],
+            [
+              {
+                "text": "Tom's Guide — Samsung's first 83-inch QD-OLED TV panel hits 5,200 nits",
+                "href": "https://www.tomsguide.com/tvs/samsungs-first-83-inch-qd-oled-tv-panel-hits-a-blinding-5-200-nits-with-new-nano-gap-tech-heres-your-first-look"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung Display на 23 декември 2026 го најави новиот QD-OLED панел за телевизори со максимална осветленост од 5.200 нити. Тоа е околу 16 % повеќе од панелот за 2026 година, кој стигнуваше до 4.500 нити. Со новата генерација доаѓа и големина што досега ја немаше: прв QD-OLED панел од 83 инчи. Масовното производство почнува во јануари 2027, а телевизорите со новите панели се очекуваат во првата половина од годината. Панелот се прикажува на CES 2027 во Лас Вегас.",
+        "QD-OLED е еден од двата главни типа OLED екрани. Секој пиксел сам свети, па црната боја е вистински црна, но светлината доаѓа од син OLED слој, а црвената и зелената се добиваат преку слој со квантни точки. Другиот тип, WOLED, го прави LG Display и користи бел OLED слој со филтри за бои. Разликите меѓу двата пристапа ги објаснивме во водичот QD-OLED наспроти WOLED.",
+        "Samsung Display ги произведува QD-OLED панелите, а на нив се градат телевизори од повеќе брендови. Компанијата во ова соопштение не наведува кои производители ќе го користат новиот панел.",
+        "Клучната промена Samsung Display ја нарекува Nano Gap. Тоа е постапка во производството со која растојанието меѓу синиот OLED слој и слојот со квантни точки се сведува на минимум. Колку е помал тој простор, толку помалку светлина се губи на патот од едниот до другиот слој.",
+        "Според компанијата, ова носи:",
+        "Новата постапка се надоврзува на технологијата Penta Tandem, што Samsung Display ја претстави во февруари 2026. Таа користи пет слоја што светат еден врз друг, за поголема ефикасност.",
+        "Досега QD-OLED телевизорите доаѓаа во 55, 65 и 77 инчи. Од 2027 се додава и 83 инчи, како одговор на побарувачката за поголеми екрани. Тоа е важно затоа што во оваа големина OLED телевизорите досега беа само со WOLED панели. Купувачот што сака OLED од 83 инчи првпат ќе може да бира и меѓу двете технологии, а не само меѓу брендовите.",
+        "На саемот Samsung Display на 83-инчниот панел прикажува видео-уметност на медиумскиот уметник Roman De Giuli, наменета токму за да ги покаже боите и осветленоста.",
+        "Бројката е максимална осветленост на панелот, обично мерена на мал дел од екранот. Готовиот телевизор ретко ја достигнува таа вредност, бидејќи производителот го ограничува панелот поради топлина, потрошувачка и век на траење. Колку светол ќе биде одреден модел, ќе покажат дури мерењата по излегувањето.",
+        "Сепак, поефикасен панел е добра вест на два начина. Прво, светлите делови во HDR сликата, на пример сонце или рефлексии, можат да бидат посилни без губење детали. Второ, ако панелот дава повеќе светлина за иста енергија, работи поладно, а тоа е добро за трајноста. За пошироката трка во осветленоста пишувавме и во текстот за новиот 97-инчен OLED панел на LG Display.",
+        "Телевизори со новиот панел се очекуваат во првата половина на 2027, но ниту еден модел засега не е официјално најавен со него. Во моментот на пишување, 23 декември 2026, нема информација кога и дали тие ќе стигнат кај македонските продавачи.",
+        "Ако денес бираш QD-OLED, кај нас се продаваат моделите од 2026, на пример Samsung S95H од 65 инчи и S95H од 77 инчи. Нивните предности и разликите меѓу сериите ги објаснивме во текстот Samsung OLED 2026 во Македонија. За протечените планови на Samsung за 2027 пишувавме во Samsung OLED 2027: S7J и S8J.",
+        "Практични совети:"
+      ]
+    },
+    {
+      "id": "samsung-u8000h-crystal-uhd-makedonija",
+      "slug": "samsung-u8000h-crystal-uhd-makedonija",
+      "title": "Samsung U8000H во Македонија: основниот 4K модел за 2026",
+      "excerpt": "Samsung U8000H е основниот 4K телевизор на Samsung за 2026, со HDR10+ и 7 години надградби на Tizen. Кај нас се продава како U8072H и U8092H.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-08",
+      "publishAt": "2027-01-08 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.webp",
+      "imageCaption": "Samsung Crystal UHD U8000H, основниот 4K телевизор на Samsung за 2026. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.webp",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.jpg",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.jpeg",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.png",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.avif",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.svg",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.jpg.jpg",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.jpeg.jpeg",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.png.png",
+        "/images/novosti/samsung-u8000h-crystal-uhd-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung U8000H е најосновниот 4K телевизор во линијата на Samsung за 2026 година. Нема квантни точки, Mini LED ниту локално затемнување, но има HDR10+, Filmmaker Mode, три HDMI влеза и паметниот систем Tizen со ветени седум години надградби. Кај македонските продавачи се појавува под две ознаки: U8072H кај Нептун и U8092H кај Сетек, во големини од 43 до 85 инчи. Ова е телевизор за секојдневно гледање на ТВ и стриминг, а не за филмски вечери во темна соба."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што нуди U8000H"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Спецификациите се од официјалната страница на Samsung Ирска за моделот од 65 инчи и од техничкиот лист на Samsung Австралија:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Екран:",
+                "bold": true
+              },
+              {
+                "text": " обичен LED екран со 4K резолуција, без квантни точки."
+              }
+            ],
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " Crystal Processor 4K, со 4K upscaling, односно доведување на сликата од пониска резолуција до 4K."
+              }
+            ],
+            [
+              {
+                "text": "HDR:",
+                "bold": true
+              },
+              {
+                "text": " HDR10 и HDR10+. Dolby Vision нема."
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " 60 Hz, со обработка за движење Motion Xcelerator. Сите три HDMI влеза примаат најмногу 4K 60 Hz."
+              }
+            ],
+            [
+              {
+                "text": "Игри:",
+                "bold": true
+              },
+              {
+                "text": " ALLM, автоматски режим за игри, и VRR."
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " 20 W, два канала, со OTS Lite и Q-Symphony за заедничка работа со soundbar на Samsung."
+              }
+            ],
+            [
+              {
+                "text": "Врски:",
+                "bold": true
+              },
+              {
+                "text": " три HDMI влеза, едниот со eARC, Wi-Fi 5 и Bluetooth 5.3."
+              }
+            ],
+            [
+              {
+                "text": "Енергетска класа:",
+                "bold": true
+              },
+              {
+                "text": " F, според Samsung Ирска за 65 инчи."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung во европските спецификации го наведува освежувањето како 50 Hz, а во американските како 60 Hz. Тоа е разлика во начинот на означување според регионот. Екранот не е побрз од 60 Hz."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-u8000h-crystal-uhd-makedonija-prikluchoci.webp",
+          "alt": "Мерки на Samsung U8000H од 65 инчи и список на приклучоци и опрема во кутијата",
+          "caption": "Samsung U8000H од 65 инчи: мерки, приклучоци и опрема во кутијата. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Седум години надградби"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најголемата предност на U8000H е долгата софтверска поддршка. Samsung за моделите од 2026 ветува седум години надградби на системот Tizen, сметано од 2026, и безбедносни ажурирања најмалку до 31 декември 2031. Компанијата наведува дека надградбите не ги покриваат функциите што зависат од хардверот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За основен телевизор тоа е важно. Евтините модели често престануваат да добиваат нови верзии на апликациите по неколку години. Што значи кога поддршката ќе престане, покажа примерот со "
+            },
+            {
+              "text": "Xbox Cloud Gaming на постарите Samsung телевизори",
+              "href": "/novosti/xbox-cloud-gaming-samsung-2020-televizori"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде U8000H е слаб"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Без локално затемнување и без квантни точки, HDR сликата не може да биде многу посветла ниту поконтрастна од обичната. Поддршката за HDR10+ значи дека телевизорот ја разбира HDR содржината, но не и дека ја прикажува со полн ефект. Во темна соба црната боја ќе изгледа сивкаво."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За игри U8000H е доволен за секојдневни игри на 60 слики во секунда. PS5 и Xbox Series X во режимите од 120 Hz не можат да го искористат. Ако купуваш телевизор за конзола, погледни ги моделите со 120 или 144 Hz."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-u8000h-crystal-uhd-makedonija-golemini.webp",
+          "alt": "Samsung U8000H во големини од 43 до 85 инчи, поредени еден до друг",
+          "caption": "Samsung U8000H доаѓа во големини од 43 до 85 инчи. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде се продава кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung во Македонија го нуди U8000H под две ознаки, секоја кај друг продавач:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "U8072H",
+                "bold": true
+              },
+              {
+                "text": " кај Нептун: "
+              },
+              {
+                "text": "43",
+                "href": "/tv/samsung/ue43u8072huxxh"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "50",
+                "href": "/tv/samsung/ue50u8072huxxh"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "55",
+                "href": "/tv/samsung/ue55u8072huxxh"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "65",
+                "href": "/tv/samsung/ue65u8072huxxh"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "75",
+                "href": "/tv/samsung/ue75u8072huxxh"
+              },
+              {
+                "text": " и "
+              },
+              {
+                "text": "85 инчи",
+                "href": "/tv/samsung/ue85u8072huxxh"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "U8092H",
+                "bold": true
+              },
+              {
+                "text": " кај Сетек: "
+              },
+              {
+                "text": "43",
+                "href": "/tv/samsung/ue43u8092huxxh"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "50",
+                "href": "/tv/samsung/ue50u8092huxxh"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "55",
+                "href": "/tv/samsung/ue55u8092huxxh"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "65",
+                "href": "/tv/samsung/ue65u8092huxxh"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "75",
+                "href": "/tv/samsung/ue75u8092huxxh"
+              },
+              {
+                "text": " и "
+              },
+              {
+                "text": "85 инчи",
+                "href": "/tv/samsung/ue85u8092huxxh"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung не ја објаснува разликата меѓу двете ознаки. Главните спецификации во нашиот каталог се исти: Crystal Processor 4K, три HDMI влеза, 20 W звук, VRR и ALLM. Ваквите ознаки обично означуваат варијанта наменета за одреден продавач. Пред купување побарај од продавачот целосни спецификации."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "За кого е U8000H"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако бираш меѓу U8000H и подобрите модели на Samsung, разликата е во екранот. Samsung M80H е вистински Mini LED со до 144 Hz, а M70H е меѓу нив, за што пишувавме во "
+            },
+            {
+              "text": "прегледот на Mini LED телевизорите 2026",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "U8000H има смисла ако:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "гледаш главно ТВ канали, YouTube и Netflix во светла соба;"
+              }
+            ],
+            [
+              {
+                "text": "ти треба голем екран во основната класа;"
+              }
+            ],
+            [
+              {
+                "text": "сакаш долга софтверска поддршка."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да одлучиш за големината, провери колку далеку седиш со водичот "
+            },
+            {
+              "text": "Колкав телевизор ти треба",
+              "href": "/edu/kolkav-televizor-za-tvojata-soba"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung U8000H е основниот 4K LED телевизор на Samsung за 2026, без квантни точки и без локално затемнување."
+              }
+            ],
+            [
+              {
+                "text": "Поддржува HDR10+, ALLM и VRR, но HDMI влезовите се ограничени на 4K 60 Hz."
+              }
+            ],
+            [
+              {
+                "text": "Samsung ветува седум години надградби на Tizen и безбедносни ажурирања до крајот на 2031."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се продава како U8072H кај Нептун и U8092H кај Сетек, од 43 до 85 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Добар е за ТВ и стриминг, а за игри и филмови подобро е да доплатиш."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Ирска — 65\" Crystal UHD U8000H (2026)",
+                "href": "https://www.samsung.com/ie/tvs/uhd-4k-tv/u8000h-65-inch-crystal-uhd-4k-smart-tv-ue65u8000hkxxu/"
+              }
+            ],
+            [
+              {
+                "text": "Samsung Австралија — технички лист U8000H 2026 (PDF)",
+                "href": "https://images.samsung.com/is/content/samsung/assets/au/tvs/product-specs/U8000H-Spec-Sheet-12082026.pdf"
+              }
+            ],
+            [
+              {
+                "text": "Samsung САД — 43\" Crystal UHD U8000H (2026)",
+                "href": "https://www.samsung.com/us/tvs/uhd-4k-tv/u8000h-43-inch-crystal-uhd-4k-smart-tv-un43u8000hfxza/"
+              }
+            ],
+            [
+              {
+                "text": "TV Reviews — Samsung U8000H Review & Specs",
+                "href": "https://tvreviews.net/samsung-u8000h/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung U8000H е најосновниот 4K телевизор во линијата на Samsung за 2026 година. Нема квантни точки, Mini LED ниту локално затемнување, но има HDR10+, Filmmaker Mode, три HDMI влеза и паметниот систем Tizen со ветени седум години надградби. Кај македонските продавачи се појавува под две ознаки: U8072H кај Нептун и U8092H кај Сетек, во големини од 43 до 85 инчи. Ова е телевизор за секојдневно гледање на ТВ и стриминг, а не за филмски вечери во темна соба.",
+        "Спецификациите се од официјалната страница на Samsung Ирска за моделот од 65 инчи и од техничкиот лист на Samsung Австралија:",
+        "Samsung во европските спецификации го наведува освежувањето како 50 Hz, а во американските како 60 Hz. Тоа е разлика во начинот на означување според регионот. Екранот не е побрз од 60 Hz.",
+        "Најголемата предност на U8000H е долгата софтверска поддршка. Samsung за моделите од 2026 ветува седум години надградби на системот Tizen, сметано од 2026, и безбедносни ажурирања најмалку до 31 декември 2031. Компанијата наведува дека надградбите не ги покриваат функциите што зависат од хардверот.",
+        "За основен телевизор тоа е важно. Евтините модели често престануваат да добиваат нови верзии на апликациите по неколку години. Што значи кога поддршката ќе престане, покажа примерот со Xbox Cloud Gaming на постарите Samsung телевизори.",
+        "Без локално затемнување и без квантни точки, HDR сликата не може да биде многу посветла ниту поконтрастна од обичната. Поддршката за HDR10+ значи дека телевизорот ја разбира HDR содржината, но не и дека ја прикажува со полн ефект. Во темна соба црната боја ќе изгледа сивкаво.",
+        "За игри U8000H е доволен за секојдневни игри на 60 слики во секунда. PS5 и Xbox Series X во режимите од 120 Hz не можат да го искористат. Ако купуваш телевизор за конзола, погледни ги моделите со 120 или 144 Hz.",
+        "Samsung во Македонија го нуди U8000H под две ознаки, секоја кај друг продавач:",
+        "Samsung не ја објаснува разликата меѓу двете ознаки. Главните спецификации во нашиот каталог се исти: Crystal Processor 4K, три HDMI влеза, 20 W звук, VRR и ALLM. Ваквите ознаки обично означуваат варијанта наменета за одреден продавач. Пред купување побарај од продавачот целосни спецификации.",
+        "Ако бираш меѓу U8000H и подобрите модели на Samsung, разликата е во екранот. Samsung M80H е вистински Mini LED со до 144 Hz, а M70H е меѓу нив, за што пишувавме во прегледот на Mini LED телевизорите 2026.",
+        "U8000H има смисла ако:",
+        "Пред да одлучиш за големината, провери колку далеку седиш со водичот Колкав телевизор ти треба."
+      ]
+    },
+    {
+      "id": "xiaomi-tv-f-e-f-pro-e-fire-tv",
+      "slug": "xiaomi-tv-f-e-f-pro-e-fire-tv",
+      "title": "Xiaomi TV F e и F Pro e: поевтини 4K телевизори со Fire TV",
+      "excerpt": "Xiaomi ги објави F e и F Pro e, основни 4K телевизори со Fire TV и 60 Hz екран. F Pro e има QLED и HDR10+, а 120 Hz работи само во 1080p.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-08",
+      "publishAt": "2027-01-08 11:00",
+      "readTime": 4,
+      "image": "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.webp",
+      "imageCaption": "Xiaomi TV F Pro e со метална рамка и тенки рабови. Фото: Xiaomi",
+      "imageCandidates": [
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.webp",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.jpg",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.jpeg",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.png",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.avif",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.svg",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.jpg.jpg",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.jpeg.jpeg",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.png.png",
+        "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Xiaomi во средината на декември 2026 на својата глобална страница ги објави две нови серии основни телевизори: "
+            },
+            {
+              "text": "Xiaomi TV F e",
+              "bold": true
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "Xiaomi TV F Pro e",
+              "bold": true
+            },
+            {
+              "text": ". Двете работат на Amazon Fire TV наместо на Google TV, имаат 4K екран од 60 Hz и метална рамка. F Pro e додава QLED екран и HDR10+. Цени и датум за Европа засега не се објавени, а кај македонските продавачи моделите сè уште ги нема. Еве што нудат и на што да внимаваш ако се појават."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Две серии, разлики во екранот"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Notebookcheck, кој прв ги забележа моделите на 15 и 16 декември 2026, F e доаѓа во 32, 43, 55, 65 и 75 инчи, а F Pro e во 32, 43, 50, 55, 65, 75 и 85 инчи. Моделите од 32 инчи имаат HD резолуција (1.366 x 768), а сите поголеми се 4K."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Клучните спецификации, според официјалните страници на Xiaomi за F 75 e и F Pro 85 e:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Екран:",
+                "bold": true
+              },
+              {
+                "text": " F Pro e има QLED екран со квантни точки и 94 % покриеност на просторот на бои DCI-P3. F e нема ознака QLED."
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " 60 Hz природно. Обработката за движење MEMC работи до 4K 60 Hz."
+              }
+            ],
+            [
+              {
+                "text": "HDR:",
+                "bold": true
+              },
+              {
+                "text": " F Pro e поддржува HDR10+, HDR10 и HLG. F e поддржува HDR10 и HLG. Двете имаат Filmmaker Mode. Dolby Vision нема."
+              }
+            ],
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " четири јадра Cortex-A55 и графика Mali-G52 MC1, што е хардвер од основната класа."
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " 2 x 10 W кај F 75 e и 2 x 15 W кај F Pro 85 e, со Dolby Audio, DTS:X и DTS Virtual:X."
+              }
+            ],
+            [
+              {
+                "text": "Врски:",
+                "bold": true
+              },
+              {
+                "text": " три HDMI влеза (HDMI 2 со eARC и ALLM), еден USB 2.0, мрежен LAN влез, оптички аудио излез, Wi-Fi на 2,4 и 5 GHz и Bluetooth 5.0."
+              }
+            ],
+            [
+              {
+                "text": "Тјунер:",
+                "bold": true
+              },
+              {
+                "text": " DVB-T2, DVB-C и DVB-S2, со CI+ слот, зависно од пазарот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Што значат кратенките HDR10+, HLG и Dolby Vision, објаснивме во водичот "
+            },
+            {
+              "text": "HDR10, HDR10+ и Dolby Vision",
+              "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv-f-e.webp",
+          "alt": "Xiaomi TV F e на ногарки, со шарена апстрактна слика на екранот",
+          "caption": "Xiaomi TV F e, поевтината од двете нови серии. Фото: Xiaomi"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "120 Hz со ѕвездичка"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Xiaomi истакнува режим Game Boost од 120 Hz за двете серии. Во фуснотата на страницата пишува дека 120 Hz работи само во резолуција 1080p, преку HDMI. Тоа значи дека конзола како PS5 може да дава поглатка слика, но не во 4K. Во 4K телевизорот останува на 60 Hz."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако купуваш телевизор главно за игри, ова е важна граница. Моделите со природни 120 или 144 Hz и HDMI 2.1 се во повисока класа. За повеќе маркетиншки бројки што изгледаат подобро на кутијата отколку во пракса, види го текстот "
+            },
+            {
+              "text": "Трикови во спецификациите на телевизорите",
+              "href": "/edu/trikovi-vo-specifikaciite-na-televizorite"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Fire TV наместо Google TV"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најголемата разлика во однос на моделите на Xiaomi што ги имаме кај нас е системот. Телевизорите како "
+            },
+            {
+              "text": "Xiaomi TV A од 55 инчи",
+              "href": "/tv/xiaomi/tv%20a"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "Xiaomi A43U",
+              "href": "/tv/xiaomi/a43u"
+            },
+            {
+              "text": ", достапни кај Анхоч, работат на Google TV. Новите серии F e и F Pro e го користат Fire TV на Amazon."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Fire TV ги има главните апликации, како Netflix, YouTube, Prime Video и Disney+, а далечинскиот има копче за гласовниот асистент Alexa. Xiaomi наведува и поддршка за Apple AirPlay и Miracast, за пренос на слика од телефон или лаптоп. Сепак, Xiaomi во фуснотите пишува дека услугите и функциите можат да се разликуваат или да не се достапни во секоја земја и на секој јазик. Пред купување провери дали апликациите што ти требаат работат на Fire TV во Македонија и дали Alexa ги разбира командите што сакаш да ги користиш. Како се споредуваат паметните системи, објаснивме во водичот "
+            },
+            {
+              "text": "Google TV, Tizen или webOS",
+              "href": "/edu/google-tv-tizen-webos-koj-sistem"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/xiaomi-tv-f-e-f-pro-e-fire-tv-daljinski.webp",
+          "alt": "Далечински управувач за Xiaomi TV F Pro e со копче за Alexa и копчиња за апликации",
+          "caption": "Bluetooth далечинскиот на F Pro e има копче за гласовна контрола. Фото: Xiaomi"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во моментот на пишување, 23 декември 2026, ниту F e ниту F Pro e не се во понудата на македонските продавачи што ги следиме. Xiaomi не објавил ни цени ни датум за европскиот пазар. Ако стигнат, ќе бидат во основната класа, како алтернатива на најевтините модели на Samsung, Hisense и TCL."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да одлучиш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "За ТВ канали и стриминг",
+                "bold": true
+              },
+              {
+                "text": " F Pro e изгледа како разумен избор, бидејќи нуди QLED и HDR10+."
+              }
+            ],
+            [
+              {
+                "text": "За игри",
+                "bold": true
+              },
+              {
+                "text": " побарај телевизор со природни 120 Hz, бидејќи овде 120 Hz важи само за 1080p."
+              }
+            ],
+            [
+              {
+                "text": "Провери го системот.",
+                "bold": true
+              },
+              {
+                "text": " Ако си навикнат на Google TV или имаш Android телефон, размисли дали Fire TV ти одговара."
+              }
+            ],
+            [
+              {
+                "text": "За поголем екран и подобар контраст",
+                "bold": true
+              },
+              {
+                "text": " погледни ги Mini LED моделите во нашиот "
+              },
+              {
+                "text": "преглед на Mini LED телевизорите 2026",
+                "href": "/novosti/mini-led-televizori-2026-pregled"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Xiaomi TV F e и F Pro e се основни 4K телевизори со Fire TV, објавени глобално во средината на декември 2026."
+              }
+            ],
+            [
+              {
+                "text": "F Pro e има QLED, HDR10+ и доаѓа во седум големини, од 32 до 85 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Екранот е 60 Hz; Game Boost од 120 Hz работи само во 1080p."
+              }
+            ],
+            [
+              {
+                "text": "Нема Dolby Vision, а процесорот е од основната класа."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас засега не се продаваат, а цени за Европа нема."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Xiaomi Global — Xiaomi TV F Pro 85 e, спецификации",
+                "href": "https://www.mi.com/global/product/xiaomi-tv-f-pro-85-e/specs/"
+              }
+            ],
+            [
+              {
+                "text": "Xiaomi Global — Xiaomi TV F 75 e, спецификации",
+                "href": "https://www.mi.com/global/product/xiaomi-tv-f-75-e/specs/"
+              }
+            ],
+            [
+              {
+                "text": "Notebookcheck — Xiaomi's new affordable TV launching worldwide with an upgraded display",
+                "href": "https://www.notebookcheck.net/Xiaomi-s-new-affordable-TV-launching-worldwide-with-an-upgraded-display.1480534.0.html"
+              }
+            ],
+            [
+              {
+                "text": "Notebookcheck — Xiaomi's new cheaper 4K TVs launching globally",
+                "href": "https://www.notebookcheck.net/Xiaomi-s-new-cheaper-4K-TVs-launching-globally.1479704.0.html"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Xiaomi во средината на декември 2026 на својата глобална страница ги објави две нови серии основни телевизори: Xiaomi TV F e и Xiaomi TV F Pro e. Двете работат на Amazon Fire TV наместо на Google TV, имаат 4K екран од 60 Hz и метална рамка. F Pro e додава QLED екран и HDR10+. Цени и датум за Европа засега не се објавени, а кај македонските продавачи моделите сè уште ги нема. Еве што нудат и на што да внимаваш ако се појават.",
+        "Според Notebookcheck, кој прв ги забележа моделите на 15 и 16 декември 2026, F e доаѓа во 32, 43, 55, 65 и 75 инчи, а F Pro e во 32, 43, 50, 55, 65, 75 и 85 инчи. Моделите од 32 инчи имаат HD резолуција (1.366 x 768), а сите поголеми се 4K.",
+        "Клучните спецификации, според официјалните страници на Xiaomi за F 75 e и F Pro 85 e:",
+        "Што значат кратенките HDR10+, HLG и Dolby Vision, објаснивме во водичот HDR10, HDR10+ и Dolby Vision.",
+        "Xiaomi истакнува режим Game Boost од 120 Hz за двете серии. Во фуснотата на страницата пишува дека 120 Hz работи само во резолуција 1080p, преку HDMI. Тоа значи дека конзола како PS5 може да дава поглатка слика, но не во 4K. Во 4K телевизорот останува на 60 Hz.",
+        "Ако купуваш телевизор главно за игри, ова е важна граница. Моделите со природни 120 или 144 Hz и HDMI 2.1 се во повисока класа. За повеќе маркетиншки бројки што изгледаат подобро на кутијата отколку во пракса, види го текстот Трикови во спецификациите на телевизорите.",
+        "Најголемата разлика во однос на моделите на Xiaomi што ги имаме кај нас е системот. Телевизорите како Xiaomi TV A од 55 инчи и Xiaomi A43U, достапни кај Анхоч, работат на Google TV. Новите серии F e и F Pro e го користат Fire TV на Amazon.",
+        "Fire TV ги има главните апликации, како Netflix, YouTube, Prime Video и Disney+, а далечинскиот има копче за гласовниот асистент Alexa. Xiaomi наведува и поддршка за Apple AirPlay и Miracast, за пренос на слика од телефон или лаптоп. Сепак, Xiaomi во фуснотите пишува дека услугите и функциите можат да се разликуваат или да не се достапни во секоја земја и на секој јазик. Пред купување провери дали апликациите што ти требаат работат на Fire TV во Македонија и дали Alexa ги разбира командите што сакаш да ги користиш. Како се споредуваат паметните системи, објаснивме во водичот Google TV, Tizen или webOS.",
+        "Во моментот на пишување, 23 декември 2026, ниту F e ниту F Pro e не се во понудата на македонските продавачи што ги следиме. Xiaomi не објавил ни цени ни датум за европскиот пазар. Ако стигнат, ќе бидат во основната класа, како алтернатива на најевтините модели на Samsung, Hisense и TCL.",
+        "Пред да одлучиш:"
+      ]
+    },
     {
       "id": "lg-display-97-oled-panel-ces-2027",
       "slug": "lg-display-97-oled-panel-ces-2027",
