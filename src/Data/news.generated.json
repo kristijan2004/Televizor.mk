@@ -1,9 +1,1638 @@
 {
-  "generatedAt": "2026-12-24T08:53:39.919Z",
+  "generatedAt": "2026-12-25T08:57:50.944Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "gta-6-samsung-televizori-xbox-cloud",
+      "slug": "gta-6-samsung-televizori-xbox-cloud",
+      "title": "GTA VI на Samsung телевизори преку Xbox Cloud, без конзола",
+      "excerpt": "GTA VI може да се игра на Samsung телевизорите од 2021 наваму преку Xbox Cloud Gaming. Македонија засега не е на листата на земји.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-10",
+      "publishAt": "2027-01-10 11:00",
+      "readTime": 4,
+      "image": "/images/novosti/gta-6-samsung-televizori-xbox-cloud.webp",
+      "imageCaption": "Играч со контролер пред Samsung телевизор со GTA VI во Xbox Cloud Gaming. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.webp",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.jpg",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.jpeg",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.png",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.avif",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.svg",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.jpg.jpg",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.jpeg.jpeg",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.png.png",
+        "/images/novosti/gta-6-samsung-televizori-xbox-cloud.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Grand Theft Auto VI може да се игра на Samsung паметните телевизори без конзола и без компјутер, преку стриминг од Xbox Cloud Gaming. Samsung и Microsoft ја објавија можноста на 8 декември 2026 во САД, а на 18 декември 2026 Samsung ја објави и глобално. Потребни се поддржан телевизор од 2021 наваму, Bluetooth контролер и брз интернет. За нас е важна една ограда: Северна Македонија не е на ниту една од листите на земји што Samsung ги објави."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Како функционира"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Играта не се инсталира на телевизорот. Работи на серверите на Microsoft, а телевизорот добива видео во живо и ги праќа притисоците на копчињата од контролерот. Затоа брзината на телевизорот е речиси небитна; поважна е интернет-врската."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Samsung, GTA VI може да се стримува на три начина:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Со Game Pass.",
+                "bold": true
+              },
+              {
+                "text": " Претплатниците што ја поседуваат играта можат да го користат месечното време за игра во облак што им е вклучено во претплатата."
+              }
+            ],
+            [
+              {
+                "text": "Со купено време за игра.",
+                "bold": true
+              },
+              {
+                "text": " Ако ја поседуваш играта, можеш посебно да купиш време за игра во облак."
+              }
+            ],
+            [
+              {
+                "text": "Бесплатно, со реклами.",
+                "bold": true
+              },
+              {
+                "text": " Samsung наведува стриминг без доплата, со реклами, во одредени земји."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Играта може да се купи директно во апликацијата Xbox на телевизорот. Напредокот е врзан за Xbox профилот, па можеш да продолжиш на конзола таму каде што си застанал на телевизорот, и обратно."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Две работи не се сосема јасни. Digital Trends пишува дека не е јасно дали GTA VI е опфатена со бесплатната верзија со реклами, иако насловот на Phandroid тоа го сугерира. Истиот сајт наведува и месечни ограничувања на времето за игра во облак: 15 часа за Game Pass Ultimate, 10 за Premium и 5 за Essential. Овие бројки ги нема во објавите на Samsung."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/gta-6-samsung-televizori-xbox-cloud-likovi.webp",
+          "alt": "Ликовите Џејсон и Лусија од GTA VI пред бензинска пумпа, официјална илустрација",
+          "caption": "Официјална илустрација за Grand Theft Auto VI. Фото: Rockstar Games"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кои телевизори се поддржани"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Апликацијата Xbox работи на одредени Samsung паметни телевизори од 2021 наваму. Според глобалната објава, кај моделите од 2022 и понови играта се отвора преку Samsung Gaming Hub, а кај одредени модели од 2021 преку посебната апликација Xbox. Целосната листа на модели е на страницата за поддршка на Xbox."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Телевизорите од 2020 повеќе не се поддржани: Microsoft ја исклучи апликацијата на тие модели на 3 ноември 2026. Детали има во текстот "
+            },
+            {
+              "text": "Xbox Cloud Gaming повеќе не работи на Samsung телевизорите од 2020",
+              "href": "/novosti/xbox-cloud-gaming-samsung-2020-televizori"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Останатите услови:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Контролер:",
+                "bold": true
+              },
+              {
+                "text": " компатибилен Bluetooth контролер. Далечинскиот не е доволен."
+              }
+            ],
+            [
+              {
+                "text": "Интернет:",
+                "bold": true
+              },
+              {
+                "text": " Samsung препорачува најмалку 20 Mbps, преку мрежен кабел или Wi-Fi на 5 GHz."
+              }
+            ],
+            [
+              {
+                "text": "Сметки:",
+                "bold": true
+              },
+              {
+                "text": " Samsung сметка за паметните функции и Xbox профил."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Резолуцијата и бројот на слики во секунда не се наведени во ниту една од објавите."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што рекоа Samsung и Microsoft"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Хун Ли (Hun Lee), извршен потпретседател во одделот за телевизори на Samsung, изјави: „Задоволни сме што ја носиме Grand Theft Auto VI на Samsung паметните телевизори.“ Крис Шнакенберг (Chris Schnakenberg), потпретседател за партнерства во Xbox, ја опиша соработката како начин GTA VI да стигне до „милиони Samsung паметни телевизори“. Samsung тврди дека е првиот бренд на телевизори што ја нуди играта преку стриминг во облак, со состојба од 11 декември 2026."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/gta-6-samsung-televizori-xbox-cloud-motor.webp",
+          "alt": "Џејсон од GTA VI вози мотор пред полициски автомобил, сцена од играта",
+          "caption": "Сцена од GTA VI. Фото: Rockstar Games"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за играчите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung објави три листи. Играта на Samsung телевизори е достапна во 11 земји: Австралија, Бразил, Канада, Франција, Германија, Италија, Кореја, Мексико, Шпанија, Велика Британија и САД. Xbox Cloud Gaming на Samsung телевизори е наведен за 27 земји, а бесплатниот стриминг со реклами за 29. Северна Македонија ја нема на ниту една, а нема ни соседна земја; најблиску се Унгарија и Словачка."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тоа значи дека купувањето Samsung телевизор кај нас засега не ти гарантира пристап до GTA VI во облак. Ако сакаш да ја играш сега, сигурниот пат е конзола: поставките за слика ги објаснивме во "
+            },
+            {
+              "text": "Xbox Series X и S на телевизор",
+              "href": "/edu/xbox-series-x-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "PS5 на телевизор",
+              "href": "/edu/ps5-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да одлучиш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Провери ја достапноста.",
+                "bold": true
+              },
+              {
+                "text": " Пред да платиш претплата, провери во апликацијата Xbox дали услугата работи за твојата сметка и земја."
+              }
+            ],
+            [
+              {
+                "text": "Поврзи го телевизорот со кабел.",
+                "bold": true
+              },
+              {
+                "text": " За стриминг на игри стабилноста е поважна од брзината; повеќе во "
+              },
+              {
+                "text": "Wi-Fi или кабел за телевизор",
+                "href": "/edu/wi-fi-ili-kabel-za-televizor"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Телевизорот е важен и за облакот.",
+                "bold": true
+              },
+              {
+                "text": " Режимот за игри и малото доцнење меѓу притисокот на копчето и реакцијата на екранот (input lag) помагаат и тука. Какви разлики носат OLED и QLED во оваа игра, објаснивме во "
+              },
+              {
+                "text": "GTA 6 на OLED наспроти QLED",
+                "href": "/edu/gta-6-oled-nasproti-qled-televizor"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Ако купуваш нов Samsung",
+                "bold": true
+              },
+              {
+                "text": ", моделите од 2026, како "
+              },
+              {
+                "text": "Samsung QE55S90HAEXXH",
+                "href": "/tv/samsung/qe55s90haexxh"
+              },
+              {
+                "text": ", ја имаат апликацијата Xbox во Gaming Hub."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "GTA VI се стримува на Samsung телевизори од 2021 наваму преку Xbox Cloud Gaming."
+              }
+            ],
+            [
+              {
+                "text": "Објавено на 8 декември 2026 во САД и на 18 декември 2026 глобално."
+              }
+            ],
+            [
+              {
+                "text": "Потребни се Bluetooth контролер и најмалку 20 Mbps."
+              }
+            ],
+            [
+              {
+                "text": "За Game Pass и купено време за игра мора да ја поседуваш играта."
+              }
+            ],
+            [
+              {
+                "text": "Северна Македонија не е на листите на Samsung за GTA VI и Xbox Cloud Gaming."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Newsroom — Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+                "href": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming"
+              }
+            ],
+            [
+              {
+                "text": "Samsung US Newsroom — Grand Theft Auto VI Now Playable on Samsung Smart TVs, No Console Required",
+                "href": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/"
+              }
+            ],
+            [
+              {
+                "text": "Digital Trends — GTA 6 on Samsung smart TVs via Xbox Cloud Gaming",
+                "href": "https://www.digitaltrends.com/home-theater/gta-6-samsung-smart-tv-xbox-cloud-gaming/"
+              }
+            ],
+            [
+              {
+                "text": "Phandroid — GTA VI launches on Samsung TVs with free ad-supported play",
+                "href": "https://phandroid.com/2026/12/09/gta-vi-launches-on-samsung-tvs-with-free-ad-supported-play/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Grand Theft Auto VI може да се игра на Samsung паметните телевизори без конзола и без компјутер, преку стриминг од Xbox Cloud Gaming. Samsung и Microsoft ја објавија можноста на 8 декември 2026 во САД, а на 18 декември 2026 Samsung ја објави и глобално. Потребни се поддржан телевизор од 2021 наваму, Bluetooth контролер и брз интернет. За нас е важна една ограда: Северна Македонија не е на ниту една од листите на земји што Samsung ги објави.",
+        "Играта не се инсталира на телевизорот. Работи на серверите на Microsoft, а телевизорот добива видео во живо и ги праќа притисоците на копчињата од контролерот. Затоа брзината на телевизорот е речиси небитна; поважна е интернет-врската.",
+        "Според Samsung, GTA VI може да се стримува на три начина:",
+        "Играта може да се купи директно во апликацијата Xbox на телевизорот. Напредокот е врзан за Xbox профилот, па можеш да продолжиш на конзола таму каде што си застанал на телевизорот, и обратно.",
+        "Две работи не се сосема јасни. Digital Trends пишува дека не е јасно дали GTA VI е опфатена со бесплатната верзија со реклами, иако насловот на Phandroid тоа го сугерира. Истиот сајт наведува и месечни ограничувања на времето за игра во облак: 15 часа за Game Pass Ultimate, 10 за Premium и 5 за Essential. Овие бројки ги нема во објавите на Samsung.",
+        "Апликацијата Xbox работи на одредени Samsung паметни телевизори од 2021 наваму. Според глобалната објава, кај моделите од 2022 и понови играта се отвора преку Samsung Gaming Hub, а кај одредени модели од 2021 преку посебната апликација Xbox. Целосната листа на модели е на страницата за поддршка на Xbox.",
+        "Телевизорите од 2020 повеќе не се поддржани: Microsoft ја исклучи апликацијата на тие модели на 3 ноември 2026. Детали има во текстот Xbox Cloud Gaming повеќе не работи на Samsung телевизорите од 2020.",
+        "Останатите услови:",
+        "Резолуцијата и бројот на слики во секунда не се наведени во ниту една од објавите.",
+        "Хун Ли (Hun Lee), извршен потпретседател во одделот за телевизори на Samsung, изјави: „Задоволни сме што ја носиме Grand Theft Auto VI на Samsung паметните телевизори.“ Крис Шнакенберг (Chris Schnakenberg), потпретседател за партнерства во Xbox, ја опиша соработката како начин GTA VI да стигне до „милиони Samsung паметни телевизори“. Samsung тврди дека е првиот бренд на телевизори што ја нуди играта преку стриминг во облак, со состојба од 11 декември 2026.",
+        "Samsung објави три листи. Играта на Samsung телевизори е достапна во 11 земји: Австралија, Бразил, Канада, Франција, Германија, Италија, Кореја, Мексико, Шпанија, Велика Британија и САД. Xbox Cloud Gaming на Samsung телевизори е наведен за 27 земји, а бесплатниот стриминг со реклами за 29. Северна Македонија ја нема на ниту една, а нема ни соседна земја; најблиску се Унгарија и Словачка.",
+        "Тоа значи дека купувањето Samsung телевизор кај нас засега не ти гарантира пристап до GTA VI во облак. Ако сакаш да ја играш сега, сигурниот пат е конзола: поставките за слика ги објаснивме во Xbox Series X и S на телевизор и PS5 на телевизор.",
+        "Пред да одлучиш:"
+      ]
+    },
+    {
+      "id": "samsung-agentski-ai-televizor-ces-2027",
+      "slug": "samsung-agentski-ai-televizor-ces-2027",
+      "title": "Samsung агентски AI телевизор: што најави пред CES 2027",
+      "excerpt": "Samsung во декември 2026 најави телевизор со агентски AI што ги разбира барањата и сам извршува задачи. Што е официјално, а што се само гласини.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-10",
+      "publishAt": "2027-01-10 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-agentski-ai-televizor-ces-2027.webp",
+      "imageCaption": "Samsung телевизор со AI гласовна контрола на звукот, промотивна фотографија. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.webp",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.jpg",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.jpeg",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.png",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.avif",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.svg",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.jpg.jpg",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.jpeg.jpeg",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.png.png",
+        "/images/novosti/samsung-agentski-ai-televizor-ces-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung пред CES 2027 најави дека следната генерација телевизори ќе има "
+            },
+            {
+              "text": "агентски AI",
+              "bold": true
+            },
+            {
+              "text": ": вештачка интелигенција што не само одговара на прашања, туку ги разбира барањата на гледачот и сама ги извршува задачите. Најавата дојде во три чекори, меѓу 21 и 23 декември 2026, а самиот производ Samsung го закажа за настанот The First Look на 4 јануари 2027 во Лас Вегас. Овој текст ги собира декемвриските најави и ги одвојува официјалните податоци од информациите што корејските медиуми ги добиле од неименувани извори во индустријата."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што објави Samsung меѓу 21 и 23 декември"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "21 декември 2026.",
+              "bold": true
+            },
+            {
+              "text": " Samsung објави кратко видео со пораката „The Next Era of TV Begins“ („Почнува нова ера на телевизијата“). Видеото минува низ четири моменти од историјата на компанијата: црно-бел телевизор со транзистори од 1973, првиот телевизор во боја од 1977, дизајнот Bordeaux од 2006 и паметниот телевизор од 75 инчи од 2011. Во истата објава Samsung ги потврди деталите за The First Look: прес-конференција на 4 јануари во 19 часот по пацифичко време, што е 5 јануари во 4 часот наутро кај нас, и изложба од 5 до 7 јануари во хотелот Wynn во Лас Вегас."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "21 и 22 декември.",
+              "bold": true
+            },
+            {
+              "text": " ТМ Ро (TM Roh), шефот на одделот Device eXperience што ги покрива телевизорите, апаратите за домаќинство и мобилните уреди, објави отворено писмо. Според Seoul Economic Daily, тој напишал дека Samsung со агентски AI функции ќе нуди „персонализирани услуги според вкусот и потребите на секој член на семејството“. Според 9to5Google, писмото ги спомнува телевизорите за следната година, но не наведува ниту еден модел."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "23 декември.",
+              "bold": true
+            },
+            {
+              "text": " Во нова објава и инфографик Samsung напиша дека AI телевизорите веќе можат да разговараат со корисникот и да му ја дадат информацијата што му треба. Според Seoul Economic Daily, Samsung на CES ќе покаже телевизор што „ги разбира барањата на корисникот и ги извршува задачите што му се потребни“."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-agentski-ai-televizor-ces-2027-tizer.webp",
+          "alt": "Темна сцена со рефлектор и натписот The next era of TV begins од најавното видео на Samsung",
+          "caption": "Кадар од најавното видео за The First Look 2027. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи „агентски“ AI"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Денешните гласовни асистенти на телевизорот реагираат на една наредба: отвори апликација, засили звук, пребарај филм. Агентскиот AI, според тоа како го опишува Samsung, треба да ја разбере намерата зад барањето и самиот да ги направи чекорите до резултатот, без корисникот да оди низ менија."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung засега не објави ниту една конкретна функција. Корејскиот весник JoongAng Daily уште на 17 ноември 2026, повикувајќи се на извори од индустријата, напиша дека новиот телевизор:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "ќе го паузира видеото кога гледачот ќе стане од каучот и ќе продолжи кога ќе седне повторно;"
+              }
+            ],
+            [
+              {
+                "text": "ќе ги следи движењата и интересите на гледачите за да ја прилагоди сликата и звукот;"
+              }
+            ],
+            [
+              {
+                "text": "ќе нуди пребарување на облеката на актерот или на ресторанот што се гледа на екранот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Весникот наведува и работно име „TV-I“. Името потсетува на барањата за заштитни знаци TVi Core, TVi Pro и TVi Ultra, за кои пишувавме во "
+            },
+            {
+              "text": "Samsung TVi Core, Pro и Ultra",
+              "href": "/novosti/samsung-tvi-core-pro-ultra-ces-2027"
+            },
+            {
+              "text": ". Ниту една од овие функции не е официјално потврдена."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-agentski-ai-televizor-ces-2027-infografik.webp",
+          "alt": "Инфографик на Samsung за историјата на паметните телевизори, со податок за 10 милиони преземени апликации до 2011",
+          "caption": "Дел од инфографикот на Samsung за развојот на паметните телевизори. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Бројките што Samsung ги наведе"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во инфографикот и во придружните текстови има неколку конкретни податоци:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung ја почнал продавницата за апликации на телевизорите во 2011 и до септември истата година имал над 1.000 апликации и над 10 милиони преземања."
+              }
+            ],
+            [
+              {
+                "text": "Системот Tizen го користи од 2015."
+              }
+            ],
+            [
+              {
+                "text": "Бесплатната услуга со канали Samsung TV Plus има околу 100 милиони корисници месечно во околу 30 земји."
+              }
+            ],
+            [
+              {
+                "text": "Во писмото на ТМ Ро, според 9to5Google, платформата SmartThings има над 480 милиони корисници до ноември 2026."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung ги потврди и спортските функции за 2027: AI Sports Mode ќе препознава осум спортови, за што пишувавме во "
+            },
+            {
+              "text": "Samsung AI Sports Mode",
+              "href": "/novosti/samsung-ai-sports-mode-8-sportovi-2027"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Приватноста е отворено прашање"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Телевизор што знае кога си станал од каучот мора да те гледа или да те слуша. ТМ Ро во писмото ја спомнува заштитата Samsung Knox, Knox Matrix и Knox Vault, како и посилна заштита на податоците што одат кон облакот и можност корисникот да избере дали обработката ќе биде на самиот уред или на серверите. Технички детали, на пример дали ќе има камера и како се исклучува, засега нема. Што собираат паметните телевизори уште сега и како да го ограничиш тоа, објаснивме во "
+            },
+            {
+              "text": "Твојот телевизор знае што гледаш",
+              "href": "/edu/televizorot-znae-sto-gledas-acr"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најавените функции се за моделите за 2027, а Samsung не кажа кога тие ќе стигнат во Европа ниту дали сите функции ќе работат надвор од САД и Кореја. Пазарувањето со еден клик преку Amazon, на пример, JoongAng Daily го опишува за американскиот пазар."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако сега купуваш Samsung, моделите од 2026 веќе ги имаат Vision AI функциите, како пребарувањето со копчето за AI на далечинскиот. Пример е "
+            },
+            {
+              "text": "Samsung QE65S90HAEXXH",
+              "href": "/tv/samsung/qe65s90haexxh"
+            },
+            {
+              "text": ", OLED моделот од 2026 што се продава кај нас. Пред купување:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Не плаќај за ветувања.",
+                "bold": true
+              },
+              {
+                "text": " Купи го телевизорот за сликата и звукот што ги има денес, не за функции што можеби ќе стигнат со ажурирање."
+              }
+            ],
+            [
+              {
+                "text": "Провери го јазикот.",
+                "bold": true
+              },
+              {
+                "text": " Гласовните функции најчесто работат на англиски; провери што од нив работи со твојот јазик и твојата сметка."
+              }
+            ],
+            [
+              {
+                "text": "Провери ги поставките за приватност.",
+                "bold": true
+              },
+              {
+                "text": " Кај секој нов телевизор помини ги дозволите за микрофон и за собирање податоци."
+              }
+            ],
+            [
+              {
+                "text": "Спореди ги системите.",
+                "bold": true
+              },
+              {
+                "text": " Како стојат Tizen, webOS и Google TV, објаснивме во "
+              },
+              {
+                "text": "Google TV, Tizen или webOS",
+                "href": "/edu/google-tv-tizen-webos-koj-sistem"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung меѓу 21 и 23 декември 2026 најави агентски AI телевизор за CES 2027."
+              }
+            ],
+            [
+              {
+                "text": "The First Look е на 4 јануари 2027 во Лас Вегас, кај нас 5 јануари во 4 часот наутро."
+              }
+            ],
+            [
+              {
+                "text": "Официјално: телевизорот ќе ги разбира барањата и ќе ги извршува задачите; конкретни функции Samsung не наведе."
+              }
+            ],
+            [
+              {
+                "text": "Паузирањето кога стануваш и името „TV-I“ се информации од неименувани извори."
+              }
+            ],
+            [
+              {
+                "text": "За европски датуми и цени засега нема податоци."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Newsroom — Samsung Unveils ‘The First Look 2027’ Teaser",
+                "href": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser"
+              }
+            ],
+            [
+              {
+                "text": "Samsung Newsroom — From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+                "href": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television"
+              }
+            ],
+            [
+              {
+                "text": "Seoul Economic Daily — Samsung to Unveil Agentic AI TV That Answers and Acts at CES",
+                "href": "https://en.sedaily.com/business/2026/12/23/samsung-to-unveil-agentic-ai-tv-that-answers-and-acts-at-ces"
+              }
+            ],
+            [
+              {
+                "text": "9to5Google — Samsung CEO TM Roh teases agentic AI for TVs and appliances",
+                "href": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/"
+              }
+            ],
+            [
+              {
+                "text": "Korea JoongAng Daily — Samsung's next AI TV pauses when viewers leave the couch",
+                "href": "https://www.koreajoongangdaily.com/business/samsungs-next-ai-tv-pauses-when-viewers-leave-the-couch/12977098"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung пред CES 2027 најави дека следната генерација телевизори ќе има агентски AI: вештачка интелигенција што не само одговара на прашања, туку ги разбира барањата на гледачот и сама ги извршува задачите. Најавата дојде во три чекори, меѓу 21 и 23 декември 2026, а самиот производ Samsung го закажа за настанот The First Look на 4 јануари 2027 во Лас Вегас. Овој текст ги собира декемвриските најави и ги одвојува официјалните податоци од информациите што корејските медиуми ги добиле од неименувани извори во индустријата.",
+        "21 декември 2026. Samsung објави кратко видео со пораката „The Next Era of TV Begins“ („Почнува нова ера на телевизијата“). Видеото минува низ четири моменти од историјата на компанијата: црно-бел телевизор со транзистори од 1973, првиот телевизор во боја од 1977, дизајнот Bordeaux од 2006 и паметниот телевизор од 75 инчи од 2011. Во истата објава Samsung ги потврди деталите за The First Look: прес-конференција на 4 јануари во 19 часот по пацифичко време, што е 5 јануари во 4 часот наутро кај нас, и изложба од 5 до 7 јануари во хотелот Wynn во Лас Вегас.",
+        "21 и 22 декември. ТМ Ро (TM Roh), шефот на одделот Device eXperience што ги покрива телевизорите, апаратите за домаќинство и мобилните уреди, објави отворено писмо. Според Seoul Economic Daily, тој напишал дека Samsung со агентски AI функции ќе нуди „персонализирани услуги според вкусот и потребите на секој член на семејството“. Според 9to5Google, писмото ги спомнува телевизорите за следната година, но не наведува ниту еден модел.",
+        "23 декември. Во нова објава и инфографик Samsung напиша дека AI телевизорите веќе можат да разговараат со корисникот и да му ја дадат информацијата што му треба. Според Seoul Economic Daily, Samsung на CES ќе покаже телевизор што „ги разбира барањата на корисникот и ги извршува задачите што му се потребни“.",
+        "Денешните гласовни асистенти на телевизорот реагираат на една наредба: отвори апликација, засили звук, пребарај филм. Агентскиот AI, според тоа како го опишува Samsung, треба да ја разбере намерата зад барањето и самиот да ги направи чекорите до резултатот, без корисникот да оди низ менија.",
+        "Samsung засега не објави ниту една конкретна функција. Корејскиот весник JoongAng Daily уште на 17 ноември 2026, повикувајќи се на извори од индустријата, напиша дека новиот телевизор:",
+        "Весникот наведува и работно име „TV-I“. Името потсетува на барањата за заштитни знаци TVi Core, TVi Pro и TVi Ultra, за кои пишувавме во Samsung TVi Core, Pro и Ultra. Ниту една од овие функции не е официјално потврдена.",
+        "Во инфографикот и во придружните текстови има неколку конкретни податоци:",
+        "Samsung ги потврди и спортските функции за 2027: AI Sports Mode ќе препознава осум спортови, за што пишувавме во Samsung AI Sports Mode.",
+        "Телевизор што знае кога си станал од каучот мора да те гледа или да те слуша. ТМ Ро во писмото ја спомнува заштитата Samsung Knox, Knox Matrix и Knox Vault, како и посилна заштита на податоците што одат кон облакот и можност корисникот да избере дали обработката ќе биде на самиот уред или на серверите. Технички детали, на пример дали ќе има камера и како се исклучува, засега нема. Што собираат паметните телевизори уште сега и како да го ограничиш тоа, објаснивме во Твојот телевизор знае што гледаш.",
+        "Најавените функции се за моделите за 2027, а Samsung не кажа кога тие ќе стигнат во Европа ниту дали сите функции ќе работат надвор од САД и Кореја. Пазарувањето со еден клик преку Amazon, на пример, JoongAng Daily го опишува за американскиот пазар.",
+        "Ако сега купуваш Samsung, моделите од 2026 веќе ги имаат Vision AI функциите, како пребарувањето со копчето за AI на далечинскиот. Пример е Samsung QE65S90HAEXXH, OLED моделот од 2026 што се продава кај нас. Пред купување:"
+      ]
+    },
+    {
+      "id": "samsung-amlogic-cipovi-televizori-2027",
+      "slug": "samsung-amlogic-cipovi-televizori-2027",
+      "title": "Samsung и Amlogic: кинески чипови во поевтините ТВ за 2027",
+      "excerpt": "Samsung наводно ќе користи процесори од кинескиот Amlogic во поевтините серии M6J и M5J за 2027. Што се знае и што значи тоа за купувачите.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-10",
+      "publishAt": "2027-01-10 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-amlogic-cipovi-televizori-2027.webp",
+      "imageCaption": "Samsung M80H, Mini LED моделот од 2026 чиј наследник наводно ќе добие чип од Amlogic. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.webp",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.jpg",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.jpeg",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.png",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.avif",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.svg",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.jpg.jpg",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.jpeg.jpeg",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.png.png",
+        "/images/novosti/samsung-amlogic-cipovi-televizori-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung наводно за првпат ќе вгради процесори од кинеска компанија во своите телевизори. Според извештаи од Јужна Кореја и Тајван, објавени меѓу 11 и 22 декември 2026, кинескиот Amlogic ќе испорачува чипови за поевтините модели за 2027, кои засега се спомнуваат како "
+            },
+            {
+              "text": "M6J",
+              "bold": true
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "M5J",
+              "bold": true
+            },
+            {
+              "text": ". Тие би биле наследници на Mini LED сериите M80H и M70H, што се продаваат и кај нас. Samsung извештаите не ги потврди и одби да коментира."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што пишуваат извештаите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Првиот извештај го објави тајванскиот DIGITIMES, кој го пренесе PC Central на 11 декември 2026. Според него, Amlogic ќе испорачува процесори од серијата Sola-F за основните модели на Samsung што излегуваат во 2027, а масовното производство почнува во четвртиот квартал од 2026."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Германскиот PRAD на 21 декември, повикувајќи се на корејскиот Asiae и на FlatpanelsHD, наведува дека самиот Amlogic го објавил договорот во својот извештај за третиот квартал од 2026. Британскиот HDTVTest на 22 декември, повикувајќи се на корејскиот SBS Biz, пишува за „милиони чипови“ и додава дека врвните модели најверојатно нема да користат Amlogic."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Сите три извори се согласуваат во главното: добавувачот е Amlogic, засегнати се поевтините серии, а првите модели се M6J и M5J."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-amlogic-cipovi-televizori-2027-modeli.webp",
+          "alt": "Samsung телевизори од 2026 во дневна соба: Mini LED, Neo QLED, OLED и Micro RGB",
+          "caption": "Samsung телевизорите од 2026, од Mini LED до Micro RGB. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто Samsung менува добавувач"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Досега Samsung користеше сопствени процесори, дизајнирани во компанијата, и чипови од тајванските MediaTek и Novatek. Според PRAD, корејските медиуми промената ја поврзуваат со поскапувањето на компонентите и несигурното снабдување со мемориски чипови. PRAD додава дека Amlogic ја пакува меморијата заедно со процесорот во едно куќиште."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За поскапувањето на меморијата и како тоа влијае на цените на телевизорите, пишувавме во "
+            },
+            {
+              "text": "Телевизори во 2027: зошто меморијата и чиповите ги креваат цените",
+              "href": "/novosti/televizori-poskapuvanje-memorija-cipovi"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Бројките на Amlogic, според PRAD, покажуваат колку компанијата расте: приходите во третиот квартал од 2026 се зголемиле за 57,62 % во однос на истиот период лани, на 2,744 милијарди јуани (околу 382 милиони евра), а за целата година очекува над 10 милијарди јуани. PRAD наведува и дека Amlogic, преку заедничкото претпријатие со TCL, наводно ќе испорачува чипови и за Sony."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пошироката слика: Samsung Display веќе не произведува LCD панели, па Samsung ги купува од кинески производители, а во 2026 Samsung се повлече од продажбата на телевизори во Кина поради конкуренцијата од TCL, Hisense и Skyworth."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кои модели се засегнати"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Засега се спомнуваат само M6J и M5J. Ако имињата се точни, тие ги наследуваат моделите од 2026:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "M80H",
+                "bold": true
+              },
+              {
+                "text": " има Mini LED позадинско осветлување, режим Motion Xcelerator 144 Hz и процесор NQ4 AI Gen2. Кај нас се продава во повеќе големини, на пример "
+              },
+              {
+                "text": "Samsung UE65M80HAUXXH",
+                "href": "/tv/samsung/ue65m80hauxxh"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "M70H",
+                "bold": true
+              },
+              {
+                "text": " е поевтината Mini LED серија, од 43 до 85 инчи, на пример "
+              },
+              {
+                "text": "Samsung UE55M70HAUXXH",
+                "href": "/tv/samsung/ue55m70hauxxh"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Двете серии лани предизвикаа дебата околу тоа колку се навистина Mini LED. Samsung ги рекламира како Mini LED, а квантните точки ги нуди само во Neo QLED моделите како "
+            },
+            {
+              "text": "Samsung QN80H",
+              "href": "/novosti/samsung-qn80h-neo-qled-makedonija"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Дали кинески чип значи полош телевизор"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Потеклото на чипот само по себе не кажува многу за квалитетот. Amlogic е долгогодишен производител на чипови за уреди за стриминг и паметни телевизори. Процесорот во телевизорот прави две работи: ја подобрува сликата, на пример при зголемување на сликата од HD во 4K, и го движи системот со апликациите. Колку тоа навистина влијае на квалитетот, објаснивме во "
+            },
+            {
+              "text": "Процесорот на телевизорот",
+              "href": "/edu/procesor-na-televizorot"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Отворено прашање е дали Samsung ќе ја задржи истата обработка на сликата и брзина на Tizen со туѓ чип. Тоа ќе го покажат дури тестовите на готовите модели."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "M6J и M5J засега немаат датум, цени ниту потврдени спецификации. Ако купуваш сега, M80H и M70H се на пазарот со познати процесори и можеш да ги видиш во продавница."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Не купувај според брендот на чипот.",
+                "bold": true
+              },
+              {
+                "text": " Важни се сликата, брзината на менијата и колку долго ќе добива ажурирања."
+              }
+            ],
+            [
+              {
+                "text": "Провери ја гаранцијата за софтвер.",
+                "bold": true
+              },
+              {
+                "text": " Samsung за M80H наведува безбедносни ажурирања најмалку 5 години, до 31 декември 2031."
+              }
+            ],
+            [
+              {
+                "text": "Чекај тестови за новите модели.",
+                "bold": true
+              },
+              {
+                "text": " Брзината на системот најлесно се проверува во продавница: отвори апликации и помини низ менијата."
+              }
+            ],
+            [
+              {
+                "text": "Следи ги цените на старите модели.",
+                "bold": true
+              },
+              {
+                "text": " Кога ќе стигнат моделите за 2027, M80H и M70H обично поевтинуваат."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung наводно ќе користи процесори од кинескиот Amlogic во поевтините телевизори за 2027."
+              }
+            ],
+            [
+              {
+                "text": "Првите модели се M6J и M5J, наследници на M80H и M70H."
+              }
+            ],
+            [
+              {
+                "text": "Причина се поскапата меморија и несигурното снабдување."
+              }
+            ],
+            [
+              {
+                "text": "Врвните модели најверојатно ќе останат на досегашните чипови."
+              }
+            ],
+            [
+              {
+                "text": "Samsung извештаите не ги потврди."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HDTVTest — Samsung to procure Chinese SoCs for some of its lower cost 2027 TVs",
+                "href": "https://www.hdtvtest.co.uk/news/samsung-to-procure-chinese-so-cs-for-some-of-its-2027-t-vs"
+              }
+            ],
+            [
+              {
+                "text": "PRAD — Samsung-TVs 2027: M6J und M5J mit Amlogic-Chip",
+                "href": "https://www.prad.de/samsung-tvs-2027-m6j-und-m5j-mit-amlogic-chip/"
+              }
+            ],
+            [
+              {
+                "text": "PC Central — Samsung reportedly taps Chinese chip firm Amlogic for its TVs",
+                "href": "https://pccentral.net/samsung-amlogic-chinese-tv-soc-2027/"
+              }
+            ],
+            [
+              {
+                "text": "Samsung Newsroom — Samsung Expands 2026 TV Lineup with Refreshed Neo QLED Series and All-New Mini LED TVs",
+                "href": "https://news.samsung.com/us/samsung-expands-2026-tv-lineup-refreshed-neo-qled-series-new-mini-led-tvs/"
+              }
+            ],
+            [
+              {
+                "text": "Samsung Ireland — Mini LED M80H 65\" (UE65M80HAUXXU)",
+                "href": "https://www.samsung.com/ie/tvs/mini-led-tv/m80h-65-inch-4k-smart-tv-ue65m80hauxxu/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung наводно за првпат ќе вгради процесори од кинеска компанија во своите телевизори. Според извештаи од Јужна Кореја и Тајван, објавени меѓу 11 и 22 декември 2026, кинескиот Amlogic ќе испорачува чипови за поевтините модели за 2027, кои засега се спомнуваат како M6J и M5J. Тие би биле наследници на Mini LED сериите M80H и M70H, што се продаваат и кај нас. Samsung извештаите не ги потврди и одби да коментира.",
+        "Првиот извештај го објави тајванскиот DIGITIMES, кој го пренесе PC Central на 11 декември 2026. Според него, Amlogic ќе испорачува процесори од серијата Sola-F за основните модели на Samsung што излегуваат во 2027, а масовното производство почнува во четвртиот квартал од 2026.",
+        "Германскиот PRAD на 21 декември, повикувајќи се на корејскиот Asiae и на FlatpanelsHD, наведува дека самиот Amlogic го објавил договорот во својот извештај за третиот квартал од 2026. Британскиот HDTVTest на 22 декември, повикувајќи се на корејскиот SBS Biz, пишува за „милиони чипови“ и додава дека врвните модели најверојатно нема да користат Amlogic.",
+        "Сите три извори се согласуваат во главното: добавувачот е Amlogic, засегнати се поевтините серии, а првите модели се M6J и M5J.",
+        "Досега Samsung користеше сопствени процесори, дизајнирани во компанијата, и чипови од тајванските MediaTek и Novatek. Според PRAD, корејските медиуми промената ја поврзуваат со поскапувањето на компонентите и несигурното снабдување со мемориски чипови. PRAD додава дека Amlogic ја пакува меморијата заедно со процесорот во едно куќиште.",
+        "За поскапувањето на меморијата и како тоа влијае на цените на телевизорите, пишувавме во Телевизори во 2027: зошто меморијата и чиповите ги креваат цените.",
+        "Бројките на Amlogic, според PRAD, покажуваат колку компанијата расте: приходите во третиот квартал од 2026 се зголемиле за 57,62 % во однос на истиот период лани, на 2,744 милијарди јуани (околу 382 милиони евра), а за целата година очекува над 10 милијарди јуани. PRAD наведува и дека Amlogic, преку заедничкото претпријатие со TCL, наводно ќе испорачува чипови и за Sony.",
+        "Пошироката слика: Samsung Display веќе не произведува LCD панели, па Samsung ги купува од кинески производители, а во 2026 Samsung се повлече од продажбата на телевизори во Кина поради конкуренцијата од TCL, Hisense и Skyworth.",
+        "Засега се спомнуваат само M6J и M5J. Ако имињата се точни, тие ги наследуваат моделите од 2026:",
+        "Двете серии лани предизвикаа дебата околу тоа колку се навистина Mini LED. Samsung ги рекламира како Mini LED, а квантните точки ги нуди само во Neo QLED моделите како Samsung QN80H.",
+        "Потеклото на чипот само по себе не кажува многу за квалитетот. Amlogic е долгогодишен производител на чипови за уреди за стриминг и паметни телевизори. Процесорот во телевизорот прави две работи: ја подобрува сликата, на пример при зголемување на сликата од HD во 4K, и го движи системот со апликациите. Колку тоа навистина влијае на квалитетот, објаснивме во Процесорот на телевизорот.",
+        "Отворено прашање е дали Samsung ќе ја задржи истата обработка на сликата и брзина на Tizen со туѓ чип. Тоа ќе го покажат дури тестовите на готовите модели.",
+        "M6J и M5J засега немаат датум, цени ниту потврдени спецификации. Ако купуваш сега, M80H и M70H се на пазарот со познати процесори и можеш да ги видиш во продавница."
+      ]
+    },
+    {
+      "id": "samsung-hdr10plus-gaming-geforce-now",
+      "slug": "samsung-hdr10plus-gaming-geforce-now",
+      "title": "HDR10+ Gaming доаѓа на GeForce NOW за Samsung телевизори",
+      "excerpt": "Samsung и Nvidia во првата половина од 2027 носат HDR10+ Gaming на GeForce NOW. Што прави технологијата и кои услови треба да ги исполни телевизорот.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-10",
+      "publishAt": "2027-01-10 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-hdr10plus-gaming-geforce-now.webp",
+      "imageCaption": "Два Samsung телевизори со игри во HDR10+ Gaming преку GeForce NOW. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.webp",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.jpg",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.jpeg",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.png",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.avif",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.svg",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.jpg.jpg",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.jpeg.jpeg",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.png.png",
+        "/images/novosti/samsung-hdr10plus-gaming-geforce-now.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung и Nvidia на 18 декември 2026 најавија дека услугата за игри во облак GeForce NOW ќе добие поддршка за "
+            },
+            {
+              "text": "HDR10+ Gaming",
+              "bold": true
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "HDR10+ Adaptive",
+              "bold": true
+            },
+            {
+              "text": ". Според Samsung, GeForce NOW ќе биде првата услуга за игри во облак со двата стандарда, а почетокот е закажан за првата половина од 2027. Засега HDR10+ Gaming работи само со компјутер поврзан на телевизор; со оваа промена ќе можеш да го добиеш без моќен компјутер, директно на поддржан Samsung телевизор."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е HDR10+ Gaming"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "HDR, односно широк динамички опсег, му овозможува на телевизорот да прикаже многу посветли светли делови и подлабоки сенки од обичната слика. Проблемот е што секој телевизор има различна највисока осветленост, па игрите често не знаат колку светлина може да прикаже екранот. Резултатот се изгорени небеса или сенки во кои ништо не се гледа."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "HDR10+ Gaming го решава ова со динамички метаподатоци: информации што ѝ кажуваат на сликата како да се прилагоди на конкретниот екран, сцена по сцена. Samsung го дава примерот на играч што од темна пештера излегува на сончев ден: деталите треба да останат видливи и во двете сцени, без рачно местење на поставките. HDTVTest наведува дека прилагодувањето оди кадар по кадар, додека стандардниот HDR10 користи една поставка за целата содржина."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Разликата меѓу HDR10, HDR10+ и Dolby Vision ја објаснивме подетално во водичот "
+            },
+            {
+              "text": "HDR10, HDR10+ и Dolby Vision: која е разликата",
+              "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што додава HDR10+ Adaptive"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Втората новина е HDR10+ Adaptive, која Samsung ја нуди како функција Adaptive Cloud Gaming во рамките на HDR10+ Advanced. Таа го користи сензорот за светлина на телевизорот и ги прилагодува осветленоста и контрастот според светлината во собата. Во темна соба сликата нема да заслепува, а во светла дневна соба темните сцени нема да изгледаат како црна површина. HDTVTest ја опишува HDR10+ Adaptive како одговор на Samsung на Dolby Vision 2."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Samsung, сликата ќе се прилагодува и според жанрот на играта, без сложени рачни поставки."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде е разликата со денешниот GeForce NOW"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Денес GeForce NOW поддржува само стандарден HDR10 за игри. Dolby Vision за игри услугата исто така не нуди, наведува HDTVTest. На компјутер HDR10+ Gaming веќе постои, но бара HDMI 2.0 или понов и графичка картичка од Nvidia или Intel. Со облакот, тешката работа ја вршат серверите на Nvidia, а телевизорот само ја прикажува сликата."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Изјави"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тејонг Сон (Taeyong Son), извршен потпретседател во одделот за телевизори на Samsung, изјави дека со развојот на игрите во облак е „императив напредниот квалитет на сликата да оди заедно со нив“. Еш Пател (Ash Patel), генерален менаџер на GeForce NOW во Nvidia, ја нагласи улогата на услугата како прва во облак што ги поддржува технологиите HDR10+."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што засега не е познато"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најавата остава доста отворени прашања:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Модели.",
+                "bold": true
+              },
+              {
+                "text": " Samsung не објави листа на телевизори. Наведува само дека уредот мора да поддржува HDR10+ Gaming, HDR10+ Advanced и GeForce NOW и дека достапноста зависи од моделот и годината на производство. HDTVTest очекува поддршка кај повеќето модели за 2027 и кај дел од постарите, но тоа е проценка."
+              }
+            ],
+            [
+              {
+                "text": "Игри.",
+                "bold": true
+              },
+              {
+                "text": " Функцијата работи само кај игрите што поддржуваат HDR10+ Gaming, а листата може да се разликува по региони. Конкретни наслови не се наведени."
+              }
+            ],
+            [
+              {
+                "text": "Претплата.",
+                "bold": true
+              },
+              {
+                "text": " Не е наведено кои нивоа на претплата за GeForce NOW ја добиваат функцијата, ниту резолуцијата и бројот на слики во секунда."
+              }
+            ],
+            [
+              {
+                "text": "Европа.",
+                "bold": true
+              },
+              {
+                "text": " Ниту Samsung ниту HDTVTest не спомнуваат Европа."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за играчите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најавата е за првата половина од 2027, па засега нема што да се вклучи. Пред да го земеш ова предвид при купување, провери дали GeForce NOW воопшто е достапен за твојата земја и сметка: тоа зависи од Nvidia и нејзините партнери, а не од телевизорот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако веќе купуваш Samsung телевизор и играш во облак:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Барај HDR10+ во спецификациите.",
+                "bold": true
+              },
+              {
+                "text": " Новите Samsung модели, како "
+              },
+              {
+                "text": "Samsung QE65S95HFTXXH",
+                "href": "/tv/samsung/qe65s95hftxxh"
+              },
+              {
+                "text": ", поддржуваат HDR10+; дали ќе ја добијат и оваа функција, Samsung ќе потврди подоцна."
+              }
+            ],
+            [
+              {
+                "text": "Поврзи го телевизорот со кабел.",
+                "bold": true
+              },
+              {
+                "text": " Игрите во облак се чувствителни на прекини; колку брзина ти треба, објаснивме во "
+              },
+              {
+                "text": "Колку брз интернет ти треба за 4K стриминг",
+                "href": "/edu/kolku-brz-internet-za-4k-striming"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Не плаќај однапред за функција што ја нема.",
+                "bold": true
+              },
+              {
+                "text": " Купи го телевизорот за она што го нуди денес."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За друга новост околу игрите во облак на Samsung телевизори прочитај во "
+            },
+            {
+              "text": "GTA VI на Samsung телевизори преку Xbox Cloud",
+              "href": "/novosti/gta-6-samsung-televizori-xbox-cloud"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung и Nvidia на 18 декември 2026 најавија HDR10+ Gaming и HDR10+ Adaptive за GeForce NOW."
+              }
+            ],
+            [
+              {
+                "text": "Почеток: првата половина од 2027."
+              }
+            ],
+            [
+              {
+                "text": "HDR10+ Gaming ја прилагодува HDR сликата кадар по кадар, а Adaptive и според светлината во собата."
+              }
+            ],
+            [
+              {
+                "text": "Листа на телевизори, игри и претплати засега нема."
+              }
+            ],
+            [
+              {
+                "text": "За Европа и Македонија нема конкретни информации."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Newsroom — Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+                "href": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+              }
+            ],
+            [
+              {
+                "text": "HDTVTest — HDR10+ Gaming is coming to Nvidia GeForce Now on Samsung's TVs",
+                "href": "https://www.hdtvtest.co.uk/news/hdr-10-gaming-is-coming-to-nvidia-ge-force-now-on-samsung-s-t-vs"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung и Nvidia на 18 декември 2026 најавија дека услугата за игри во облак GeForce NOW ќе добие поддршка за HDR10+ Gaming и HDR10+ Adaptive. Според Samsung, GeForce NOW ќе биде првата услуга за игри во облак со двата стандарда, а почетокот е закажан за првата половина од 2027. Засега HDR10+ Gaming работи само со компјутер поврзан на телевизор; со оваа промена ќе можеш да го добиеш без моќен компјутер, директно на поддржан Samsung телевизор.",
+        "HDR, односно широк динамички опсег, му овозможува на телевизорот да прикаже многу посветли светли делови и подлабоки сенки од обичната слика. Проблемот е што секој телевизор има различна највисока осветленост, па игрите често не знаат колку светлина може да прикаже екранот. Резултатот се изгорени небеса или сенки во кои ништо не се гледа.",
+        "HDR10+ Gaming го решава ова со динамички метаподатоци: информации што ѝ кажуваат на сликата како да се прилагоди на конкретниот екран, сцена по сцена. Samsung го дава примерот на играч што од темна пештера излегува на сончев ден: деталите треба да останат видливи и во двете сцени, без рачно местење на поставките. HDTVTest наведува дека прилагодувањето оди кадар по кадар, додека стандардниот HDR10 користи една поставка за целата содржина.",
+        "Разликата меѓу HDR10, HDR10+ и Dolby Vision ја објаснивме подетално во водичот HDR10, HDR10+ и Dolby Vision: која е разликата.",
+        "Втората новина е HDR10+ Adaptive, која Samsung ја нуди како функција Adaptive Cloud Gaming во рамките на HDR10+ Advanced. Таа го користи сензорот за светлина на телевизорот и ги прилагодува осветленоста и контрастот според светлината во собата. Во темна соба сликата нема да заслепува, а во светла дневна соба темните сцени нема да изгледаат како црна површина. HDTVTest ја опишува HDR10+ Adaptive како одговор на Samsung на Dolby Vision 2.",
+        "Според Samsung, сликата ќе се прилагодува и според жанрот на играта, без сложени рачни поставки.",
+        "Денес GeForce NOW поддржува само стандарден HDR10 за игри. Dolby Vision за игри услугата исто така не нуди, наведува HDTVTest. На компјутер HDR10+ Gaming веќе постои, но бара HDMI 2.0 или понов и графичка картичка од Nvidia или Intel. Со облакот, тешката работа ја вршат серверите на Nvidia, а телевизорот само ја прикажува сликата.",
+        "Тејонг Сон (Taeyong Son), извршен потпретседател во одделот за телевизори на Samsung, изјави дека со развојот на игрите во облак е „императив напредниот квалитет на сликата да оди заедно со нив“. Еш Пател (Ash Patel), генерален менаџер на GeForce NOW во Nvidia, ја нагласи улогата на услугата како прва во облак што ги поддржува технологиите HDR10+.",
+        "Најавата остава доста отворени прашања:",
+        "Најавата е за првата половина од 2027, па засега нема што да се вклучи. Пред да го земеш ова предвид при купување, провери дали GeForce NOW воопшто е достапен за твојата земја и сметка: тоа зависи од Nvidia и нејзините партнери, а не од телевизорот.",
+        "Ако веќе купуваш Samsung телевизор и играш во облак:",
+        "За друга новост околу игрите во облак на Samsung телевизори прочитај во GTA VI на Samsung телевизори преку Xbox Cloud."
+      ]
+    },
     {
       "id": "hisense-e8t-rgb-mini-led-kina",
       "slug": "hisense-e8t-rgb-mini-led-kina",
