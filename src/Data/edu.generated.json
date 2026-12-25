@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:57:50.964Z",
+  "generatedAt": "2026-12-25T11:09:00.316Z",
   "categories": [
     "Совети"
   ],
@@ -2851,416 +2851,6 @@
         "Netflix има поставка за потрошувачка на податоци за секој профил посебно. Ако некој ја ставил на „Low“ или „Medium“, нема да добиеш 4K ни со Premium. Поставката ја менуваш на netflix.com: отвори ја сметката, избери го профилот и во поставките за репродукција стави „Auto“ или „High“.",
         "Не е секој филм или серија на Netflix во 4K. Најмногу 4K наслови има меѓу продукциите на самиот Netflix. На телевизор, на страницата на насловот бара ознака „Ultra HD 4K“, а често и „HDR“ или „Dolby Vision“. Ако таа ја нема, насловот не е во 4K, што и да правиш. Во пребарувањето на Netflix можеш да напишеш „4K“ или „UHD“ за да ги видиш насловите во највисок квалитет.",
         "Ако Netflix го гледаш на компјутер поврзан со телевизор, условите се построги. Потребни се процесор и графичка што поддржуваат HEVC, 4K екран со 60 Hz, HDCP 2.2 на врската и прелистувач или апликација што поддржува 4K. Microsoft Edge и апликацијата Netflix за Windows се најсигурниот избор, а за HEVC на Windows можеби ќе ти треба дополнителниот додаток HEVC Video Extensions. Ако сакаш едноставно решение, вградената апликација на телевизорот речиси секогаш е подобра."
-      ]
-    },
-    {
-      "id": "arc-earc-povrzuvanje-soundbar",
-      "slug": "arc-earc-povrzuvanje-soundbar",
-      "title": "ARC и eARC: како да поврзеш soundbar без проблеми",
-      "excerpt": "ARC и eARC го праќаат звукот од телевизорот до soundbar-от преку HDMI. Каква е разликата, дали ти треба eARC за Dolby Atmos и како да ги поврзеш правилно.",
-      "category": "Совети",
-      "author": "",
-      "date": "2027-01-04",
-      "publishAt": "2027-01-04 20:00",
-      "readTime": 4,
-      "image": "/images/edu/arc-earc-povrzuvanje-soundbar.webp",
-      "imageCaption": "Задниот дел на телевизор со HDMI приклучоци, од кои еден е означен како ARC. Фото: What Hi-Fi",
-      "imageCandidates": [
-        "/images/edu/arc-earc-povrzuvanje-soundbar.webp",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.jpg",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.jpeg",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.png",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.avif",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.svg",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.jpg.jpg",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.jpeg.jpeg",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.png.png",
-        "/images/edu/arc-earc-povrzuvanje-soundbar.webp.webp",
-        "/images/edu/placeholder.svg"
-      ],
-      "hasImage": true,
-      "featured": false,
-      "blocks": [
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "Кога купуваш soundbar, најчеста дилема е како да го поврзеш со телевизорот. Одговорот речиси секогаш е преку HDMI приклучокот означен со ARC или eARC. Тие два приклучоци изгледаат исто како другите HDMI влезови, но само преку нив звукот може да тргне од телевизорот кон soundbar-от. Разликата меѓу ARC и eARC одлучува дали ќе слушаш само компресиран звук или целосен квалитет од Blu-ray и од поскапите формати."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": [
-            {
-              "text": "Што е ARC"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "ARC значи Audio Return Channel, канал за враќање на звукот. Воведен е во 2009 година со HDMI 1.4. Пред тоа звукот од телевизорот до засилувач или soundbar се праќаше со оптички кабел. ARC овозможува истиот HDMI кабел што го поврзува soundbar-от со телевизорот да го носи и звукот од апликациите на телевизорот, од ТВ каналите и од уредите приклучени на другите HDMI влезови."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "Според табелата на HDMI.org, ARC пренесува околу 1 мегабит во секунда. Тоа е доволно за стерео звук и за компресиран 5.1 звук, како Dolby Digital, но не и за некомпресиран звук со повеќе канали."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": [
-            {
-              "text": "Што е eARC"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "eARC (enhanced ARC) е воведен во 2017 година со HDMI 2.1. Најважната разлика е пропусноста: до 37 мегабити во секунда, околу 37 пати повеќе од ARC. Тоа е доволно за осум канали некомпресиран звук со 24 бита и 192 kHz и за форматите од Blu-ray дисковите: Dolby TrueHD, DTS-HD Master Audio, како и Dolby Atmos и DTS:X во нивната целосна верзија."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "eARC носи уште две практични подобрувања. Усогласувањето на звукот со сликата, кое кај ARC е опционално, кај eARC е задолжително. Поврзувањето меѓу уредите е посигурно, затоа што eARC има свој канал за комуникација и помалку зависи од HDMI-CEC."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/edu/arc-earc-povrzuvanje-soundbar-prikluchoci.webp",
-          "alt": "Задниот дел на soundbar со оптички влез и HDMI излез означен како TV ARC",
-          "caption": "Приклучоците на soundbar: оптички влез и HDMI излез означен како TV ARC. Фото: What Hi-Fi"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": [
-            {
-              "text": "Дали ти треба eARC за Dolby Atmos"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "Најчесто не. Netflix, Disney+, Amazon Prime Video и другите стриминг сервиси праќаат Dolby Atmos во компресираниот формат Dolby Digital Plus, кој обичниот ARC може да го пренесе. Значи ако гледаш главно стриминг, ARC е доволен и за Atmos."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "eARC ти треба ако:"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            [
-              {
-                "text": "гледаш 4K Blu-ray дискови со Dolby TrueHD или DTS-HD Master Audio;"
-              }
-            ],
-            [
-              {
-                "text": "користиш засилувач со повеќе звучници и сакаш некомпресиран звук;"
-              }
-            ],
-            [
-              {
-                "text": "имаш плеер или конзола што праќа повеќеканален PCM звук преку телевизорот."
-              }
-            ]
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "Оптичкиот кабел не може да пренесе Dolby Atmos воопшто, па за Atmos секогаш ти треба HDMI со ARC или eARC. Дали воопшто ти треба Atmos soundbar, објаснуваме во текстот "
-            },
-            {
-              "text": "Dolby Atmos дома",
-              "href": "/edu/dolby-atmos-soundbar-dali-ti-treba"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": [
-            {
-              "text": "Како правилно да го поврзеш"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": true,
-          "items": [
-            [
-              {
-                "text": "Најди го вистинскиот приклучок.",
-                "bold": true
-              },
-              {
-                "text": " На телевизорот само еден HDMI влез е ARC или eARC и обично е означен. На soundbar-от тоа е HDMI излезот, често означен како „TV ARC“ или „HDMI OUT (TV eARC)“."
-              }
-            ],
-            [
-              {
-                "text": "Користи добар кабел.",
-                "bold": true
-              },
-              {
-                "text": " За ARC е доволен секој HDMI кабел. За eARC HDMI.org препорачува High Speed HDMI кабел со Ethernet или Ultra High Speed HDMI кабел. Многу стари кабли може да прават проблеми."
-              }
-            ],
-            [
-              {
-                "text": "Вклучи го HDMI-CEC.",
-                "bold": true
-              },
-              {
-                "text": " Кај повеќето телевизори звукот по ARC и eARC зависи од CEC. Кај Samsung eARC работи само кога е вклучен Anynet+. Каде се вклучува CEC кај секој бренд, објаснуваме во текстот "
-              },
-              {
-                "text": "HDMI-CEC: Anynet+, SimpLink и BRAVIA Sync",
-                "href": "/edu/hdmi-cec-anynet-simplink-bravia-sync"
-              },
-              {
-                "text": "."
-              }
-            ],
-            [
-              {
-                "text": "Избери излез за звукот.",
-                "bold": true
-              },
-              {
-                "text": " Во поставките за звук на телевизорот избери HDMI ARC, eARC или „надворешен звучник“ наместо звучниците на телевизорот."
-              }
-            ],
-            [
-              {
-                "text": "Провери го форматот.",
-                "bold": true
-              },
-              {
-                "text": " Ако soundbar-от прикажува само PCM или стерео, во поставките за дигитален излез пробај „Auto“ или „Passthrough“."
-              }
-            ]
-          ]
-        },
-        {
-          "type": "image",
-          "src": "/images/edu/arc-earc-povrzuvanje-soundbar-sonos-arc-ultra.webp",
-          "alt": "Sonos Arc Ultra soundbar на дрвена масичка пред голем телевизор",
-          "caption": "Sonos Arc Ultra, soundbar со HDMI eARC. Фото: What Hi-Fi"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": [
-            {
-              "text": "Замката кај телевизорите со малку HDMI 2.1 приклучоци"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "Кај многу телевизори eARC приклучокот е и еден од HDMI 2.1 приклучоците за 4K на 120 Hz. What Hi-Fi наведува дека LG и Samsung кај поскапите модели имаат до четири HDMI 2.1 приклучоци, а Sony, Panasonic, Philips, Hisense и TCL кај повеќето модели само два. Ако имаш PS5 и Xbox Series X и soundbar на eARC, може да останеш без еден брз приклучок за конзолите. Тогаш или едната конзола ќе ја поврзеш на обичен HDMI приклучок, или ќе бараш soundbar со HDMI влез што пропушта 4K на 120 Hz. Провери го тоа во спецификацијата на soundbar-от пред купување."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "content": [
-            {
-              "text": "Кај нас, на пример, "
-            },
-            {
-              "text": "LG G6 од 65 инчи",
-              "href": "/tv/lg/65%20g61%20lw"
-            },
-            {
-              "text": " има четири HDMI приклучоци и на 19 декември 2026 во Нептун чинеше 119.999 денари. Пред купување провери во спецификацијата колку од нив се HDMI 2.1 и кој е eARC. Поставките за конзолата ги објаснивме во текстот "
-            },
-            {
-              "text": "Xbox Series X и S на телевизор",
-              "href": "/edu/xbox-series-x-na-televizor-najdobri-postavki"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": [
-            {
-              "text": "Ако нешто не работи"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            [
-              {
-                "text": "Нема звук:",
-                "bold": true
-              },
-              {
-                "text": " провери дали кабелот е во ARC или eARC приклучокот на двата уреди и дали CEC е вклучен."
-              }
-            ],
-            [
-              {
-                "text": "Звукот доцни:",
-                "bold": true
-              },
-              {
-                "text": " вклучи автоматско усогласување на звукот или намести го рачно. Повеќе во текстот "
-              },
-              {
-                "text": "звукот доцни зад сликата",
-                "href": "/edu/lip-sync-zvukot-docni-zad-slikata"
-              },
-              {
-                "text": "."
-              }
-            ],
-            [
-              {
-                "text": "eARC телевизор, ARC soundbar:",
-                "bold": true
-              },
-              {
-                "text": " звук ќе има, но само со ограничувањата на ARC."
-              }
-            ],
-            [
-              {
-                "text": "Звукот се прекинува:",
-                "bold": true
-              },
-              {
-                "text": " пробај друг, сертифициран HDMI кабел и рестартирај ги двата уреди."
-              }
-            ]
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": [
-            {
-              "text": "Накратко"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            [
-              {
-                "text": "ARC и eARC го праќаат звукот од телевизорот до soundbar-от по HDMI кабел."
-              }
-            ],
-            [
-              {
-                "text": "ARC пренесува околу 1 Mb/s, доволно за стерео, компресиран 5.1 и Atmos од стриминг."
-              }
-            ],
-            [
-              {
-                "text": "eARC пренесува до 37 Mb/s и носи некомпресиран звук од Blu-ray, со TrueHD и DTS-HD MA."
-              }
-            ],
-            [
-              {
-                "text": "Кај повеќето телевизори ARC и eARC бараат вклучен HDMI-CEC."
-              }
-            ],
-            [
-              {
-                "text": "Провери дали eARC приклучокот ти зафаќа HDMI 2.1 порта потребна за конзолата."
-              }
-            ]
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "content": [
-            {
-              "text": "Извори"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            [
-              {
-                "text": "What Hi-Fi — HDMI ARC and HDMI eARC: everything you need to know",
-                "href": "https://www.whathifi.com/advice/hdmi-arc-and-hdmi-earc-everything-you-need-to-know"
-              }
-            ],
-            [
-              {
-                "text": "Engadget — How to set up HDMI-CEC on your Samsung TV",
-                "href": "https://engadget.com/2252825/how-to-set-up-hdmi-cec-samsung-tv"
-              }
-            ],
-            [
-              {
-                "text": "Home Cinema Guide — What is HDMI-CEC, Anynet+ & SimpLink?",
-                "href": "https://www.the-home-cinema-guide.com/hdmi-cec-explained.html"
-              }
-            ]
-          ]
-        }
-      ],
-      "body": [
-        "Кога купуваш soundbar, најчеста дилема е како да го поврзеш со телевизорот. Одговорот речиси секогаш е преку HDMI приклучокот означен со ARC или eARC. Тие два приклучоци изгледаат исто како другите HDMI влезови, но само преку нив звукот може да тргне од телевизорот кон soundbar-от. Разликата меѓу ARC и eARC одлучува дали ќе слушаш само компресиран звук или целосен квалитет од Blu-ray и од поскапите формати.",
-        "ARC значи Audio Return Channel, канал за враќање на звукот. Воведен е во 2009 година со HDMI 1.4. Пред тоа звукот од телевизорот до засилувач или soundbar се праќаше со оптички кабел. ARC овозможува истиот HDMI кабел што го поврзува soundbar-от со телевизорот да го носи и звукот од апликациите на телевизорот, од ТВ каналите и од уредите приклучени на другите HDMI влезови.",
-        "Според табелата на HDMI.org, ARC пренесува околу 1 мегабит во секунда. Тоа е доволно за стерео звук и за компресиран 5.1 звук, како Dolby Digital, но не и за некомпресиран звук со повеќе канали.",
-        "eARC (enhanced ARC) е воведен во 2017 година со HDMI 2.1. Најважната разлика е пропусноста: до 37 мегабити во секунда, околу 37 пати повеќе од ARC. Тоа е доволно за осум канали некомпресиран звук со 24 бита и 192 kHz и за форматите од Blu-ray дисковите: Dolby TrueHD, DTS-HD Master Audio, како и Dolby Atmos и DTS:X во нивната целосна верзија.",
-        "eARC носи уште две практични подобрувања. Усогласувањето на звукот со сликата, кое кај ARC е опционално, кај eARC е задолжително. Поврзувањето меѓу уредите е посигурно, затоа што eARC има свој канал за комуникација и помалку зависи од HDMI-CEC.",
-        "Најчесто не. Netflix, Disney+, Amazon Prime Video и другите стриминг сервиси праќаат Dolby Atmos во компресираниот формат Dolby Digital Plus, кој обичниот ARC може да го пренесе. Значи ако гледаш главно стриминг, ARC е доволен и за Atmos.",
-        "eARC ти треба ако:",
-        "Оптичкиот кабел не може да пренесе Dolby Atmos воопшто, па за Atmos секогаш ти треба HDMI со ARC или eARC. Дали воопшто ти треба Atmos soundbar, објаснуваме во текстот Dolby Atmos дома.",
-        "Кај многу телевизори eARC приклучокот е и еден од HDMI 2.1 приклучоците за 4K на 120 Hz. What Hi-Fi наведува дека LG и Samsung кај поскапите модели имаат до четири HDMI 2.1 приклучоци, а Sony, Panasonic, Philips, Hisense и TCL кај повеќето модели само два. Ако имаш PS5 и Xbox Series X и soundbar на eARC, може да останеш без еден брз приклучок за конзолите. Тогаш или едната конзола ќе ја поврзеш на обичен HDMI приклучок, или ќе бараш soundbar со HDMI влез што пропушта 4K на 120 Hz. Провери го тоа во спецификацијата на soundbar-от пред купување.",
-        "Кај нас, на пример, LG G6 од 65 инчи има четири HDMI приклучоци и на 19 декември 2026 во Нептун чинеше 119.999 денари. Пред купување провери во спецификацијата колку од нив се HDMI 2.1 и кој е eARC. Поставките за конзолата ги објаснивме во текстот Xbox Series X и S на телевизор."
       ]
     },
     {
@@ -8595,6 +8185,416 @@
         "Samsung со години користеше двата типа панели во иста серија, без јасно да каже во која дијагонала кој тип е. Така беше кај S90F од 2025. За 2026 тестовите на TechRadar, T3 и Tom's Guide покажуваат дека S90H во сите дијагонали има WOLED, а QD-OLED остана кај S95H, освен можеби кај 83 инчи, за кои Samsung не потврдил кој панел го користи. Повеќе за трите серии во текстот Samsung OLED 2026: S95H, S90H и S85H.",
         "Кај нас на 18 декември 2026 Samsung S95H од 65 инчи (QD-OLED) чинеше 119.999 денари во Сетек, а Samsung S90H од 65 инчи (WOLED) 89.999 денари. За иста цена како S95H, во Нептун можеше да се земе LG G6 од 65 инчи, кој има Tandem WOLED. Цените се менуваат, па провери ги пред купување.",
         "Изгорувањето на екранот (burn-in) е слично кај двата типа и при нормална употреба не треба да е причина за изборот. За резултатите од долгорочните тестови прочитај го текстот за тестот на 100 телевизори во три години. Ако сè уште се двоумиш дали воопшто да земеш OLED, појди од водичот OLED или Mini LED."
+      ]
+    },
+    {
+      "id": "arc-earc-povrzuvanje-soundbar",
+      "slug": "arc-earc-povrzuvanje-soundbar",
+      "title": "ARC и eARC: како да го поврзеш својот soundbar без проблеми",
+      "excerpt": "ARC и eARC го праќаат звукот од телевизорот до soundbar-от преку HDMI. Каква е разликата, дали ти треба eARC за Dolby Atmos и како да ги поврзеш правилно.",
+      "category": "Совети",
+      "author": "",
+      "date": "2026-12-21",
+      "publishAt": "2026-12-21 10:00",
+      "readTime": 4,
+      "image": "/images/edu/arc-earc-povrzuvanje-soundbar.webp",
+      "imageCaption": "Задниот дел на телевизор со HDMI приклучоци, од кои еден е означен како ARC. Фото: What Hi-Fi",
+      "imageCandidates": [
+        "/images/edu/arc-earc-povrzuvanje-soundbar.webp",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.jpg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.jpeg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.png",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.avif",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.svg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.jpg.jpg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.jpeg.jpeg",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.png.png",
+        "/images/edu/arc-earc-povrzuvanje-soundbar.webp.webp",
+        "/images/edu/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кога купуваш soundbar, најчеста дилема е како да го поврзеш со телевизорот. Одговорот речиси секогаш е преку HDMI приклучокот означен со ARC или eARC. Тие два приклучоци изгледаат исто како другите HDMI влезови, но само преку нив звукот може да тргне од телевизорот кон soundbar-от. Разликата меѓу ARC и eARC одлучува дали ќе слушаш само компресиран звук или целосен квалитет од Blu-ray и од поскапите формати."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е ARC"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ARC значи Audio Return Channel, канал за враќање на звукот. Воведен е во 2009 година со HDMI 1.4. Пред тоа звукот од телевизорот до засилувач или soundbar се праќаше со оптички кабел. ARC овозможува истиот HDMI кабел што го поврзува soundbar-от со телевизорот да го носи и звукот од апликациите на телевизорот, од ТВ каналите и од уредите приклучени на другите HDMI влезови."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според табелата на HDMI.org, ARC пренесува околу 1 мегабит во секунда. Тоа е доволно за стерео звук и за компресиран 5.1 звук, како Dolby Digital, но не и за некомпресиран звук со повеќе канали."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е eARC"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "eARC (enhanced ARC) е воведен во 2017 година со HDMI 2.1. Најважната разлика е капацитетот на проток: до 37 мегабити во секунда, околу 37 пати повеќе од ARC. Тоа е доволно за осум канали некомпресиран звук со 24 бита и 192 kHz и за форматите од Blu-ray дисковите: Dolby TrueHD, DTS-HD Master Audio, како и Dolby Atmos и DTS:X во нивната целосна верзија."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "eARC носи уште две практични подобрувања. Усогласувањето на звукот со сликата, кое кај ARC е опционално, кај eARC е задолжително. Поврзувањето меѓу уредите е посигурно, затоа што eARC има свој канал за комуникација и помалку зависи од HDMI-CEC."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/arc-earc-povrzuvanje-soundbar-prikluchoci.webp",
+          "alt": "Задниот дел на soundbar со оптички влез и HDMI излез означен како TV ARC",
+          "caption": "Приклучоците на soundbar: оптички влез и HDMI излез означен како TV ARC. Фото: What Hi-Fi"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Дали ти треба eARC за Dolby Atmos"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најчесто не. Netflix, Disney+, Amazon Prime Video и другите стриминг сервиси праќаат Dolby Atmos во компресираниот формат Dolby Digital Plus, кој обичниот ARC може да го пренесе. Значи ако гледаш главно стриминг, ARC е доволен и за Atmos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "eARC ти треба ако:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "гледаш 4K Blu-ray дискови со Dolby TrueHD или DTS-HD Master Audio;"
+              }
+            ],
+            [
+              {
+                "text": "користиш засилувач со повеќе звучници и сакаш некомпресиран звук;"
+              }
+            ],
+            [
+              {
+                "text": "имаш плеер или конзола што праќа повеќеканален PCM звук преку телевизорот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Оптичкиот кабел не може да пренесе Dolby Atmos воопшто, па за Atmos секогаш ти треба HDMI со ARC или eARC. Дали воопшто ти треба Atmos soundbar, објаснуваме во текстот "
+            },
+            {
+              "text": "Dolby Atmos дома",
+              "href": "/edu/dolby-atmos-soundbar-dali-ti-treba"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Како правилно да го поврзеш"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Најди го вистинскиот приклучок.",
+                "bold": true
+              },
+              {
+                "text": " На телевизорот само еден HDMI влез е ARC или eARC и обично е означен. На soundbar-от тоа е HDMI излезот, често означен како „TV ARC“ или „HDMI OUT (TV eARC)“."
+              }
+            ],
+            [
+              {
+                "text": "Користи добар кабел.",
+                "bold": true
+              },
+              {
+                "text": " За ARC е доволен секој HDMI кабел. За eARC HDMI.org препорачува High Speed HDMI кабел со Ethernet или Ultra High Speed HDMI кабел. Многу стари кабли може да прават проблеми."
+              }
+            ],
+            [
+              {
+                "text": "Вклучи го HDMI-CEC.",
+                "bold": true
+              },
+              {
+                "text": " Кај повеќето телевизори звукот по ARC и eARC зависи од CEC. Кај Samsung eARC работи само кога е вклучен Anynet+. Каде се вклучува CEC кај секој бренд, објаснуваме во текстот "
+              },
+              {
+                "text": "HDMI-CEC: Anynet+, SimpLink и BRAVIA Sync",
+                "href": "/edu/hdmi-cec-anynet-simplink-bravia-sync"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Избери излез за звукот.",
+                "bold": true
+              },
+              {
+                "text": " Во поставките за звук на телевизорот избери HDMI ARC, eARC или „надворешен звучник“ наместо звучниците на телевизорот."
+              }
+            ],
+            [
+              {
+                "text": "Провери го форматот.",
+                "bold": true
+              },
+              {
+                "text": " Ако soundbar-от прикажува само PCM или стерео, во поставките за дигитален излез пробај „Auto“ или „Passthrough“."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/edu/arc-earc-povrzuvanje-soundbar-sonos-arc-ultra.webp",
+          "alt": "Sonos Arc Ultra soundbar на дрвена масичка пред голем телевизор",
+          "caption": "Sonos Arc Ultra, soundbar со HDMI eARC. Фото: What Hi-Fi"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Внимавај кај телевизорите со малку HDMI 2.1 приклучоци"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај многу телевизори eARC приклучокот е и еден од HDMI 2.1 приклучоците за 4K на 120 Hz. What Hi-Fi наведува дека LG и Samsung кај поскапите модели имаат до четири HDMI 2.1 приклучоци, а Sony, Panasonic, Philips, Hisense и TCL кај повеќето модели само два. Ако имаш PS5 и Xbox Series X и soundbar на eARC, може да останеш без еден брз приклучок за конзолите. Тогаш или едната конзола ќе ја поврзеш на обичен HDMI приклучок, или ќе бараш soundbar со HDMI влез што пропушта 4K сигнал на 120 Hz. Провери го тоа во спецификацијата на soundbar-от пред купување."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај нас во Македонија, на пример, "
+            },
+            {
+              "text": "LG G6 од 65 инчи",
+              "href": "/tv/lg/65%20g61%20lw"
+            },
+            {
+              "text": " е добар избор за телевизор што нуди повеќе приклучоци, има четири HDMI приклучоци. Пред купување провери во спецификацијата колку од нив се HDMI 2.1 и кој е eARC. Поставките за конзолата ги објаснивме во текстот "
+            },
+            {
+              "text": "Xbox Series X и S на телевизор",
+              "href": "/edu/xbox-series-x-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Ако нешто не работи"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Нема звук:",
+                "bold": true
+              },
+              {
+                "text": " провери дали кабелот е во ARC или eARC приклучокот на двата уреди и дали CEC опцијата на телевизорот е вклучена."
+              }
+            ],
+            [
+              {
+                "text": "Звукот доцни:",
+                "bold": true
+              },
+              {
+                "text": " вклучи го автоматското усогласување на звукот или намести го рачно. Повеќе во текстот "
+              },
+              {
+                "text": "звукот доцни зад сликата",
+                "href": "/edu/lip-sync-zvukot-docni-zad-slikata"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "eARC телевизор, ARC soundbar:",
+                "bold": true
+              },
+              {
+                "text": " звук ќе има, но ќе биде лимитиран со ограничувањата на ARC."
+              }
+            ],
+            [
+              {
+                "text": "Звукот се прекинува:",
+                "bold": true
+              },
+              {
+                "text": " пробај друг, сертифициран HDMI кабел и рестартирај ги двата уреди."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "ARC и eARC го праќаат звукот од телевизорот до soundbar-от по HDMI кабел."
+              }
+            ],
+            [
+              {
+                "text": "ARC пренесува околу 1 Mb/s, доволно за стерео, компресиран 5.1 и Atmos од стриминг."
+              }
+            ],
+            [
+              {
+                "text": "eARC пренесува до 37 Mb/s и носи некомпресиран звук од Blu-ray, со TrueHD и DTS-HD MA."
+              }
+            ],
+            [
+              {
+                "text": "Кај повеќето телевизори ARC и eARC бараат вклучен HDMI-CEC."
+              }
+            ],
+            [
+              {
+                "text": "Провери дали eARC приклучокот ти ја зафаќа HDMI 2.1 портата потребна за твојата конзола."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "What Hi-Fi — HDMI ARC and HDMI eARC: everything you need to know",
+                "href": "https://www.whathifi.com/advice/hdmi-arc-and-hdmi-earc-everything-you-need-to-know"
+              }
+            ],
+            [
+              {
+                "text": "Engadget — How to set up HDMI-CEC on your Samsung TV",
+                "href": "https://engadget.com/2252825/how-to-set-up-hdmi-cec-samsung-tv"
+              }
+            ],
+            [
+              {
+                "text": "Home Cinema Guide — What is HDMI-CEC, Anynet+ & SimpLink?",
+                "href": "https://www.the-home-cinema-guide.com/hdmi-cec-explained.html"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Кога купуваш soundbar, најчеста дилема е како да го поврзеш со телевизорот. Одговорот речиси секогаш е преку HDMI приклучокот означен со ARC или eARC. Тие два приклучоци изгледаат исто како другите HDMI влезови, но само преку нив звукот може да тргне од телевизорот кон soundbar-от. Разликата меѓу ARC и eARC одлучува дали ќе слушаш само компресиран звук или целосен квалитет од Blu-ray и од поскапите формати.",
+        "ARC значи Audio Return Channel, канал за враќање на звукот. Воведен е во 2009 година со HDMI 1.4. Пред тоа звукот од телевизорот до засилувач или soundbar се праќаше со оптички кабел. ARC овозможува истиот HDMI кабел што го поврзува soundbar-от со телевизорот да го носи и звукот од апликациите на телевизорот, од ТВ каналите и од уредите приклучени на другите HDMI влезови.",
+        "Според табелата на HDMI.org, ARC пренесува околу 1 мегабит во секунда. Тоа е доволно за стерео звук и за компресиран 5.1 звук, како Dolby Digital, но не и за некомпресиран звук со повеќе канали.",
+        "eARC (enhanced ARC) е воведен во 2017 година со HDMI 2.1. Најважната разлика е капацитетот на проток: до 37 мегабити во секунда, околу 37 пати повеќе од ARC. Тоа е доволно за осум канали некомпресиран звук со 24 бита и 192 kHz и за форматите од Blu-ray дисковите: Dolby TrueHD, DTS-HD Master Audio, како и Dolby Atmos и DTS:X во нивната целосна верзија.",
+        "eARC носи уште две практични подобрувања. Усогласувањето на звукот со сликата, кое кај ARC е опционално, кај eARC е задолжително. Поврзувањето меѓу уредите е посигурно, затоа што eARC има свој канал за комуникација и помалку зависи од HDMI-CEC.",
+        "Најчесто не. Netflix, Disney+, Amazon Prime Video и другите стриминг сервиси праќаат Dolby Atmos во компресираниот формат Dolby Digital Plus, кој обичниот ARC може да го пренесе. Значи ако гледаш главно стриминг, ARC е доволен и за Atmos.",
+        "eARC ти треба ако:",
+        "Оптичкиот кабел не може да пренесе Dolby Atmos воопшто, па за Atmos секогаш ти треба HDMI со ARC или eARC. Дали воопшто ти треба Atmos soundbar, објаснуваме во текстот Dolby Atmos дома.",
+        "Кај многу телевизори eARC приклучокот е и еден од HDMI 2.1 приклучоците за 4K на 120 Hz. What Hi-Fi наведува дека LG и Samsung кај поскапите модели имаат до четири HDMI 2.1 приклучоци, а Sony, Panasonic, Philips, Hisense и TCL кај повеќето модели само два. Ако имаш PS5 и Xbox Series X и soundbar на eARC, може да останеш без еден брз приклучок за конзолите. Тогаш или едната конзола ќе ја поврзеш на обичен HDMI приклучок, или ќе бараш soundbar со HDMI влез што пропушта 4K сигнал на 120 Hz. Провери го тоа во спецификацијата на soundbar-от пред купување.",
+        "Кај нас во Македонија, на пример, LG G6 од 65 инчи е добар избор за телевизор што нуди повеќе приклучоци, има четири HDMI приклучоци. Пред купување провери во спецификацијата колку од нив се HDMI 2.1 и кој е eARC. Поставките за конзолата ги објаснивме во текстот Xbox Series X и S на телевизор."
       ]
     },
     {
