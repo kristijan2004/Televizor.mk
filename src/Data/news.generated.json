@@ -1,9 +1,1947 @@
 {
-  "generatedAt": "2026-12-25T11:09:00.289Z",
+  "generatedAt": "2026-12-26T09:00:18.014Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "asus-rog-oled-monitori-ces-2027",
+      "slug": "asus-rog-oled-monitori-ces-2027",
+      "title": "ASUS ROG OLED монитори за CES 2027: до 1.800 нити и 750 Hz",
+      "excerpt": "ASUS најави пет ROG OLED монитори за CES 2027: tandem QD-OLED и WOLED екрани, до 1.800 нити и до 750 Hz. Цени засега нема.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-11",
+      "publishAt": "2027-01-11 11:00",
+      "readTime": 4,
+      "image": "/images/novosti/asus-rog-oled-monitori-ces-2027.webp",
+      "imageCaption": "Нови ROG OLED монитори на ASUS во гејмерска поставка. Фото: ASUS",
+      "imageCandidates": [
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.webp",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.jpg",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.jpeg",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.png",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.avif",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.svg",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.jpg.jpg",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.jpeg.jpeg",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.png.png",
+        "/images/novosti/asus-rog-oled-monitori-ces-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ASUS на 23 декември 2026 најави пет нови ROG OLED монитори за CES 2027. Четири користат tandem QD-OLED екрани од Samsung Display, а еден tandem WOLED екран од LG Display. Највисоката осветленост е 1.800 нити, а најбрзиот модел стигнува до 750 Hz во режим со намалена резолуција. Ова се монитори, не телевизори, но истите екрани и истите трикови со осветленоста ги гледаме и кај OLED телевизорите. Еве што донесува секој модел."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи „tandem\" OLED"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај tandem OLED, во секој пиксел има два или повеќе слоеви што светат еден над друг. Така екранот дава повеќе светлина со помало оптоварување на секој слој, што значи поголема осветленост и помал ризик од трајно отпечатување на сликата. Истиот пристап го користат и новите OLED телевизори. Разликата меѓу QD-OLED на Samsung и WOLED на LG ја објаснивме во "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ASUS за четири од моделите наведува "
+            },
+            {
+              "text": "RGB tandem QD-OLED",
+              "bold": true
+            },
+            {
+              "text": ", со подпиксели наредени во права линија. Според ASUS и Gizmochina, ваквиот распоред дава поостар текст без обоени рабови, што беше честа замерка кај претходните QD-OLED монитори."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Петте модели"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ROG Swift OLED PG32UCDN",
+              "bold": true
+            },
+            {
+              "text": " е најмоќниот модел:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "31,5 инчи, 4K, RGB tandem QD-OLED;"
+              }
+            ],
+            [
+              {
+                "text": "360 Hz во 4K, 520 Hz во QHD и до 680 Hz во Full HD;"
+              }
+            ],
+            [
+              {
+                "text": "до 1.800 нити, сертификат VESA DisplayHDR True Black 600;"
+              }
+            ],
+            [
+              {
+                "text": "DisplayPort 2.1, HDMI 2.1 и USB-C со полнење до 98 W;"
+              }
+            ],
+            [
+              {
+                "text": "според HWBusters и PetaPixel, во продажба во првиот квартал од 2027."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ROG Strix OLED XG32UCDMG",
+              "bold": true
+            },
+            {
+              "text": " е поевтината 4K верзија: исто 31,5 инчи и 1.800 нити, но 240 Hz во 4K, 360 Hz во QHD и до 480 Hz во Full HD."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ROG Swift OLED PG27AQWPR-W",
+              "bold": true
+            },
+            {
+              "text": " е единствениот со WOLED екран:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "26,5 инчи, tandem WOLED;"
+              }
+            ],
+            [
+              {
+                "text": "540 Hz во QHD или 720 Hz во HD;"
+              }
+            ],
+            [
+              {
+                "text": "до 1.700 нити;"
+              }
+            ],
+            [
+              {
+                "text": "премаз ROG TrueBlack Glossy 2.0 што, според ASUS, ги намалува рефлексиите за 70 % во однос на претходната генерација."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/asus-rog-oled-monitori-ces-2027-pg27aqwpr.webp",
+          "alt": "ASUS ROG Swift OLED PG27AQWPR-W во бела боја, од напред и од назад",
+          "caption": "ROG Swift OLED PG27AQWPR-W, единствениот WOLED модел во серијата. Фото: ASUS"
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ROG Strix OLED XG27AQDNG Gen2",
+              "bold": true
+            },
+            {
+              "text": " е најбрзиот модел:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "26,5 инчи, QHD, RGB tandem QD-OLED;"
+              }
+            ],
+            [
+              {
+                "text": "400 Hz во QHD, 520 Hz во Full HD и до 750 Hz во HD;"
+              }
+            ],
+            [
+              {
+                "text": "до 1.800 нити."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ROG Strix OLED XG27ACDMS Gen2",
+              "bold": true
+            },
+            {
+              "text": " е наједноставниот: 26,5 инчи, QHD, tandem QD-OLED, 320 Hz без дополнителни режими, до 1.300 нити и DisplayHDR True Black 500. Има сензор што го гаси екранот кога ќе станеш од масата."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/asus-rog-oled-monitori-ces-2027-xg27aqdng.webp",
+          "alt": "ASUS ROG Strix OLED XG27AQDNG Gen2 на црна позадина со логото на ROG на екранот",
+          "caption": "ROG Strix OLED XG27AQDNG Gen2 стига до 750 Hz во HD режим. Фото: ASUS"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Ладење и заштитен слој"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ASUS кај поголемите модели воведува "
+            },
+            {
+              "text": "ROG ThermalBridge",
+              "bold": true
+            },
+            {
+              "text": ": наместо воздух зад екранот, има термална подлога и алуминиумска плоча што ја одведува топлината. Според ASUS, тоа ја подобрува дисипацијата на топлина до 20 %. Помала температура значи и помал ризик од отпечатување."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Повеќето модели имаат и "
+            },
+            {
+              "text": "BlackShield Film",
+              "bold": true
+            },
+            {
+              "text": ", слој против отсјај што, според ASUS, е 2,5 пати поотпорен на гребење и дава до 40 % подобра црна во осветлена соба во однос на претходната QD-OLED генерација."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Бројките од кутијата"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "„1.800 нити\" е највисока осветленост на мал дел од екранот, околу 1,5 % од површината, според PetaPixel. Кога целиот екран е бел, OLED мониторите даваат многу помалку: Gizmochina за сродниот модел XG259QDPG Ace наведува 350 нити на целиот екран."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Слично е и со херците: 680 или 750 Hz се достапни само во намалена резолуција. За повеќето игри поважна е природната резолуција, а тука се 360 Hz кај најскапиот 4K модел и 400 Hz кај најбрзиот QHD модел. За ваквите трикови со бројки пишувавме во "
+            },
+            {
+              "text": "Четирите најчести трикови во спецификациите",
+              "href": "/edu/trikovi-vo-specifikaciite-na-televizorite"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "ASUS засега не објави цени за ниту еден од петте модели, а датум за продажба има само PG32UCDN. ROG мониторите кај нас ги нудат продавачите на компјутерска опрема, но кога и по која цена ќе стигнат новите модели, засега не е познато."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако избираш OLED монитор:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Гледај ја природната резолуција.",
+                "bold": true
+              },
+              {
+                "text": " Херците во намалена резолуција се корисни само за натпреварувачки игри."
+              }
+            ],
+            [
+              {
+                "text": "Сјаен или мат екран?",
+                "bold": true
+              },
+              {
+                "text": " Сјајниот дава подлабока црна, мат премазот подобро ги крие рефлексиите од прозорец."
+              }
+            ],
+            [
+              {
+                "text": "Провери ги приклучоците.",
+                "bold": true
+              },
+              {
+                "text": " За 4K на 240 Hz и повеќе ти треба DisplayPort 2.1 на графичката картичка и на мониторот."
+              }
+            ],
+            [
+              {
+                "text": "Размисли за отпечатување.",
+                "bold": true
+              },
+              {
+                "text": " Ако работиш со статични прозорци по цел ден, OLED сè уште бара внимание. Податоците од долгиот тест на RTINGS ги прочитај во "
+              },
+              {
+                "text": "Тестирале 100 телевизори три години",
+                "href": "/novosti/test-100-televizori-3-godini-oled-izgoruvanje"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Истата генерација tandem QD-OLED ја најави и MSI; споредбата прочитај ја во "
+            },
+            {
+              "text": "MSI RGB Stripe QD-OLED",
+              "href": "/novosti/msi-rgb-stripe-qd-oled-monitori-2027"
+            },
+            {
+              "text": ". За новите QD-OLED панели за телевизори пишувавме во "
+            },
+            {
+              "text": "Samsung Display: QD-OLED од 5.200 нити",
+              "href": "/novosti/samsung-display-qd-oled-5200-nita-83-inchi"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "ASUS на 23 декември 2026 најави пет ROG OLED монитори за CES 2027."
+              }
+            ],
+            [
+              {
+                "text": "Четири користат RGB tandem QD-OLED, еден tandem WOLED екран."
+              }
+            ],
+            [
+              {
+                "text": "До 1.800 нити на мал дел од екранот и до 750 Hz во HD режим."
+              }
+            ],
+            [
+              {
+                "text": "Најмоќниот PG32UCDN нуди 4K на 360 Hz и DisplayPort 2.1."
+              }
+            ],
+            [
+              {
+                "text": "Цени и датуми за Македонија засега нема."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HWBusters — ROG OLED Monitors at CES 2027: 1,800 Nits and Up to 750Hz",
+                "href": "https://hwbusters.com/news/rog-oled-gaming-monitors-ces-2027-tandem-rgb-750hz/"
+              }
+            ],
+            [
+              {
+                "text": "PetaPixel — Asus Unveils Five New Bright and Fast ROG OLED Monitors",
+                "href": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/"
+              }
+            ],
+            [
+              {
+                "text": "Gizmochina — ASUS's New 560Hz OLED Gaming Monitor",
+                "href": "https://www.gizmochina.com/2026/12/18/asus-rog-strix-oled-xg259qdpg-ace/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "ASUS на 23 декември 2026 најави пет нови ROG OLED монитори за CES 2027. Четири користат tandem QD-OLED екрани од Samsung Display, а еден tandem WOLED екран од LG Display. Највисоката осветленост е 1.800 нити, а најбрзиот модел стигнува до 750 Hz во режим со намалена резолуција. Ова се монитори, не телевизори, но истите екрани и истите трикови со осветленоста ги гледаме и кај OLED телевизорите. Еве што донесува секој модел.",
+        "Кај tandem OLED, во секој пиксел има два или повеќе слоеви што светат еден над друг. Така екранот дава повеќе светлина со помало оптоварување на секој слој, што значи поголема осветленост и помал ризик од трајно отпечатување на сликата. Истиот пристап го користат и новите OLED телевизори. Разликата меѓу QD-OLED на Samsung и WOLED на LG ја објаснивме во QD-OLED наспроти WOLED.",
+        "ASUS за четири од моделите наведува RGB tandem QD-OLED, со подпиксели наредени во права линија. Според ASUS и Gizmochina, ваквиот распоред дава поостар текст без обоени рабови, што беше честа замерка кај претходните QD-OLED монитори.",
+        "ROG Swift OLED PG32UCDN е најмоќниот модел:",
+        "ROG Strix OLED XG32UCDMG е поевтината 4K верзија: исто 31,5 инчи и 1.800 нити, но 240 Hz во 4K, 360 Hz во QHD и до 480 Hz во Full HD.",
+        "ROG Swift OLED PG27AQWPR-W е единствениот со WOLED екран:",
+        "ROG Strix OLED XG27AQDNG Gen2 е најбрзиот модел:",
+        "ROG Strix OLED XG27ACDMS Gen2 е наједноставниот: 26,5 инчи, QHD, tandem QD-OLED, 320 Hz без дополнителни режими, до 1.300 нити и DisplayHDR True Black 500. Има сензор што го гаси екранот кога ќе станеш од масата.",
+        "ASUS кај поголемите модели воведува ROG ThermalBridge: наместо воздух зад екранот, има термална подлога и алуминиумска плоча што ја одведува топлината. Според ASUS, тоа ја подобрува дисипацијата на топлина до 20 %. Помала температура значи и помал ризик од отпечатување.",
+        "Повеќето модели имаат и BlackShield Film, слој против отсјај што, според ASUS, е 2,5 пати поотпорен на гребење и дава до 40 % подобра црна во осветлена соба во однос на претходната QD-OLED генерација.",
+        "„1.800 нити\" е највисока осветленост на мал дел од екранот, околу 1,5 % од површината, според PetaPixel. Кога целиот екран е бел, OLED мониторите даваат многу помалку: Gizmochina за сродниот модел XG259QDPG Ace наведува 350 нити на целиот екран.",
+        "Слично е и со херците: 680 или 750 Hz се достапни само во намалена резолуција. За повеќето игри поважна е природната резолуција, а тука се 360 Hz кај најскапиот 4K модел и 400 Hz кај најбрзиот QHD модел. За ваквите трикови со бројки пишувавме во Четирите најчести трикови во спецификациите.",
+        "ASUS засега не објави цени за ниту еден од петте модели, а датум за продажба има само PG32UCDN. ROG мониторите кај нас ги нудат продавачите на компјутерска опрема, но кога и по која цена ќе стигнат новите модели, засега не е познато.",
+        "Ако избираш OLED монитор:",
+        "Истата генерација tandem QD-OLED ја најави и MSI; споредбата прочитај ја во MSI RGB Stripe QD-OLED. За новите QD-OLED панели за телевизори пишувавме во Samsung Display: QD-OLED од 5.200 нити."
+      ]
+    },
+    {
+      "id": "lg-ultragear-45gx950c-5k2k-oled",
+      "slug": "lg-ultragear-45gx950c-5k2k-oled",
+      "title": "LG UltraGear 45GX950C: 5K2K OLED монитор со 1.700 нити",
+      "excerpt": "LG UltraGear evo 45GX950C е 45-инчен закривен OLED монитор со 5K2K резолуција, 165 Hz и до 1.700 нити. Цена и датум за продажба засега нема.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-11",
+      "publishAt": "2027-01-11 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.webp",
+      "imageCaption": "LG UltraGear evo 45GX950C, закривен 45-инчен OLED монитор. Фото: LG",
+      "imageCandidates": [
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.webp",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.jpg",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.jpeg",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.png",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.avif",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.svg",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.jpg.jpg",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.jpeg.jpeg",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.png.png",
+        "/images/novosti/lg-ultragear-45gx950c-5k2k-oled.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG на 17 декември 2026 ја најави третата генерација на својот 45-инчен гејмерски монитор, "
+            },
+            {
+              "text": "UltraGear evo GX9",
+              "bold": true
+            },
+            {
+              "text": " со ознака 45GX950C, со премиера на CES 2027 во Лас Вегас. Има закривен tandem WOLED екран со резолуција 5K2K (5.120 × 2.160 пиксели), освежување до 165 Hz и највисока осветленост до 1.700 нити, што според LG е најмногу досега во серијата. Новина е и AI помошникот AIbyME, кој го чита она што е на екранот и, на барање, дава совети во игра. Цена и датум за продажба LG во најавата не објави."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Екран: 45 инчи, 5K2K и 800R"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "45GX950C е широк монитор со однос 21:9 и закривеност 800R, што значи дека рабовите на екранот се свиткани кон тебе. На 45 инчи, резолуцијата од 5.120 × 2.160 дава густина од 125 пиксели на инч, доволно за остар текст и при работа, не само при игра."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Клучните бројки според LG:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Екран:",
+                "bold": true
+              },
+              {
+                "text": " tandem WOLED од LG Display"
+              }
+            ],
+            [
+              {
+                "text": "Резолуција:",
+                "bold": true
+              },
+              {
+                "text": " 5.120 × 2.160 (5K2K), 21:9"
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " до 165 Hz"
+              }
+            ],
+            [
+              {
+                "text": "Одзив:",
+                "bold": true
+              },
+              {
+                "text": " 0,03 ms (GtG)"
+              }
+            ],
+            [
+              {
+                "text": "Осветленост:",
+                "bold": true
+              },
+              {
+                "text": " до 1.700 нити на мал дел од екранот"
+              }
+            ],
+            [
+              {
+                "text": "Сертификати:",
+                "bold": true
+              },
+              {
+                "text": " VESA DisplayHDR True Black 600 и Reflection Free Premium од Intertek"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Tandem WOLED значи дека секој пиксел има повеќе слоеви што светат еден над друг, па екранот дава повеќе светлина со помало оптоварување. Истата технологија LG ја користи кај своите OLED телевизори. Како се разликува од QD-OLED на Samsung, објаснивме во "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-ultragear-45gx950c-5k2k-oled-ambient.webp",
+          "alt": "LG UltraGear evo 45GX950C на работна маса во стан, со игра на закривениот екран",
+          "caption": "Закривениот 45GX950C на работна маса. Фото: LG"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Трета генерација"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG првиот 45-инчен 5K2K OLED монитор го претстави во 2025 година. Втората генерација, во 2026, беше помал модел од 39 инчи со истата резолуција. 45GX950C се враќа на 45 инчи, со посветол tandem екран."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "AIbyME: AI помошник што го гледа екранот"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најголемата новина не е во екранот, туку во софтверот. "
+            },
+            {
+              "text": "AIbyME",
+              "bold": true
+            },
+            {
+              "text": " е помошник што, кога ќе го повикаш, го анализира она што е на главниот екран и одговара на прашања, на пример како да поминеш тежок дел од играта. Има шест режими со брзи дејства."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Има неколку услови што LG ги наведува:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "AIbyME е посебна програма за "
+              },
+              {
+                "text": "Windows 11",
+                "bold": true
+              },
+              {
+                "text": " или понова верзија. За macOS нема."
+              }
+            ],
+            [
+              {
+                "text": "Бара "
+              },
+              {
+                "text": "API клуч од OpenAI или Google Gemini",
+                "bold": true
+              },
+              {
+                "text": ", што значи дека користењето може да чини дополнително, според ценовникот на тие сервиси."
+              }
+            ],
+            [
+              {
+                "text": "Не е достапен во сите земји. LG објави листа на земји каде функцијата е ограничена."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Функцијата "
+            },
+            {
+              "text": "Time Travel",
+              "bold": true
+            },
+            {
+              "text": " периодично прави снимки од екранот и од нив го вади текстот, за подоцна да можеш да најдеш нешто што си го видел. LG наведува дека е исклучена по фабрички поставки и бара твоја согласност. Ако делиш компјутер или работиш со доверливи податоци, остави ја исклучена."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "AIbyME ќе го поддржуваат и мониторите 40U990C и 44G900C."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "SideStage и KVM"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "SideStage",
+              "bold": true
+            },
+            {
+              "text": " го дели екранот на две независни работни површини: главен дел 16:9 со тесна странична површина, или две еднакви половини. Работи преку DisplayPort, USB-C или Thunderbolt, но "
+            },
+            {
+              "text": "не и преку HDMI",
+              "bold": true
+            },
+            {
+              "text": ", и бара Windows 11. Кога е вклучен, освежувањето може да биде пониско."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Вградениот "
+            },
+            {
+              "text": "KVM прекинувач",
+              "bold": true
+            },
+            {
+              "text": " овозможува со една тастатура и глувче да управуваш со два компјутери, на пример службен лаптоп и компјутер за игри."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-ultragear-45gx950c-5k2k-oled-setap.webp",
+          "alt": "LG UltraGear evo 45GX950C на маса со компјутер за игри и пејзаж од игра на екранот",
+          "caption": "45GX950C покрај компјутер за игри. Фото: LG"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG најави дека 45GX950C ќе го прикаже на настанот The Preview во Лас Вегас, од 4 до 8 јануари 2027, паралелно со CES. Во најавата од 17 декември нема цена ни датум за продажба. Дали и кога ќе се појави кај македонските продавачи, засега не е познато."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да размислуваш за ваков монитор:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Провери ја графичката картичка.",
+                "bold": true
+              },
+              {
+                "text": " 5K2K на 165 Hz во игри бара многу моќна картичка и DisplayPort приклучок."
+              }
+            ],
+            [
+              {
+                "text": "Мери ја масата.",
+                "bold": true
+              },
+              {
+                "text": " Монитор од 45 инчи со 800R закривеност бара длабока маса, за да не седиш преблиску."
+              }
+            ],
+            [
+              {
+                "text": "Прочитај ги условите за AI.",
+                "bold": true
+              },
+              {
+                "text": " Без API клуч и Windows 11, AIbyME не работи, а дополнителните трошоци ги плаќаш кај OpenAI или Google."
+              }
+            ],
+            [
+              {
+                "text": "Размисли за отпечатување.",
+                "bold": true
+              },
+              {
+                "text": " OLED и понатаму бара внимание со статични елементи. Податоците од долгиот тест на RTINGS се во "
+              },
+              {
+                "text": "Тестирале 100 телевизори три години",
+                "href": "/novosti/test-100-televizori-3-godini-oled-izgoruvanje"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Нови OLED монитори за CES 2027 најави и ASUS; споредбата прочитај ја во "
+            },
+            {
+              "text": "ASUS ROG OLED монитори за CES 2027",
+              "href": "/novosti/asus-rog-oled-monitori-ces-2027"
+            },
+            {
+              "text": ". Другите новитети на LG за CES се во текстот за "
+            },
+            {
+              "text": "LG OLED evo W7 од 97 инчи",
+              "href": "/novosti/lg-oled-evo-w7-97-inchi-ces-2027"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG UltraGear evo 45GX950C е трета генерација 45-инчен 5K2K OLED монитор."
+              }
+            ],
+            [
+              {
+                "text": "Tandem WOLED, 165 Hz, 0,03 ms и до 1.700 нити."
+              }
+            ],
+            [
+              {
+                "text": "AIbyME дава совети од содржината на екранот, но бара Windows 11 и API клуч од OpenAI или Gemini."
+              }
+            ],
+            [
+              {
+                "text": "Има SideStage за поделен екран и вграден KVM прекинувач."
+              }
+            ],
+            [
+              {
+                "text": "Цена и датум за продажба засега нема."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG Newsroom — LG Electronics to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet, With AI Sidekick, at CES 2027",
+                "href": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027/"
+              }
+            ],
+            [
+              {
+                "text": "LG US Newsroom — LG's Brightest UltraGear 5K2K OLED Gaming Monitor Yet Is Headed to CES 2027",
+                "href": "https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "WifiHifi — CES 2027: LG Will Show Next-Gen UltraGear Gaming Monitor, AIbyME AI Sidekick",
+                "href": "https://wifihifi.com/ces-2027-lg-will-show-next-gen-ultragear-gaming-monitor-aiby-me-ai-sidekick/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "LG на 17 декември 2026 ја најави третата генерација на својот 45-инчен гејмерски монитор, UltraGear evo GX9 со ознака 45GX950C, со премиера на CES 2027 во Лас Вегас. Има закривен tandem WOLED екран со резолуција 5K2K (5.120 × 2.160 пиксели), освежување до 165 Hz и највисока осветленост до 1.700 нити, што според LG е најмногу досега во серијата. Новина е и AI помошникот AIbyME, кој го чита она што е на екранот и, на барање, дава совети во игра. Цена и датум за продажба LG во најавата не објави.",
+        "45GX950C е широк монитор со однос 21:9 и закривеност 800R, што значи дека рабовите на екранот се свиткани кон тебе. На 45 инчи, резолуцијата од 5.120 × 2.160 дава густина од 125 пиксели на инч, доволно за остар текст и при работа, не само при игра.",
+        "Клучните бројки според LG:",
+        "Tandem WOLED значи дека секој пиксел има повеќе слоеви што светат еден над друг, па екранот дава повеќе светлина со помало оптоварување. Истата технологија LG ја користи кај своите OLED телевизори. Како се разликува од QD-OLED на Samsung, објаснивме во QD-OLED наспроти WOLED.",
+        "LG првиот 45-инчен 5K2K OLED монитор го претстави во 2025 година. Втората генерација, во 2026, беше помал модел од 39 инчи со истата резолуција. 45GX950C се враќа на 45 инчи, со посветол tandem екран.",
+        "Најголемата новина не е во екранот, туку во софтверот. AIbyME е помошник што, кога ќе го повикаш, го анализира она што е на главниот екран и одговара на прашања, на пример како да поминеш тежок дел од играта. Има шест режими со брзи дејства.",
+        "Има неколку услови што LG ги наведува:",
+        "Функцијата Time Travel периодично прави снимки од екранот и од нив го вади текстот, за подоцна да можеш да најдеш нешто што си го видел. LG наведува дека е исклучена по фабрички поставки и бара твоја согласност. Ако делиш компјутер или работиш со доверливи податоци, остави ја исклучена.",
+        "AIbyME ќе го поддржуваат и мониторите 40U990C и 44G900C.",
+        "SideStage го дели екранот на две независни работни површини: главен дел 16:9 со тесна странична површина, или две еднакви половини. Работи преку DisplayPort, USB-C или Thunderbolt, но не и преку HDMI, и бара Windows 11. Кога е вклучен, освежувањето може да биде пониско.",
+        "Вградениот KVM прекинувач овозможува со една тастатура и глувче да управуваш со два компјутери, на пример службен лаптоп и компјутер за игри.",
+        "LG најави дека 45GX950C ќе го прикаже на настанот The Preview во Лас Вегас, од 4 до 8 јануари 2027, паралелно со CES. Во најавата од 17 декември нема цена ни датум за продажба. Дали и кога ќе се појави кај македонските продавачи, засега не е познато.",
+        "Пред да размислуваш за ваков монитор:",
+        "Нови OLED монитори за CES 2027 најави и ASUS; споредбата прочитај ја во ASUS ROG OLED монитори за CES 2027. Другите новитети на LG за CES се во текстот за LG OLED evo W7 од 97 инчи."
+      ]
+    },
+    {
+      "id": "madvr-envy-dolby-vision-samsung",
+      "slug": "madvr-envy-dolby-vision-samsung",
+      "title": "madVR Envy 3.0 носи Dolby Vision и на Samsung телевизори",
+      "excerpt": "Видеопроцесорот madVR Envy со бесплатното ажурирање 3.0 обработува Dolby Vision и за екрани без поддршка, како Samsung. Уредите чинат од 4.995 долари.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-11",
+      "publishAt": "2027-01-11 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/madvr-envy-dolby-vision-samsung.webp",
+      "imageCaption": "Видеопроцесорот madVR Envy. Фото: madVR Labs",
+      "imageCandidates": [
+        "/images/novosti/madvr-envy-dolby-vision-samsung.webp",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.jpg",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.jpeg",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.png",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.avif",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.svg",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.jpg.jpg",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.jpeg.jpeg",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.png.png",
+        "/images/novosti/madvr-envy-dolby-vision-samsung.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung и понатаму не става Dolby Vision во своите телевизори, но од декември 2026 постои начин сликата во Dolby Vision сепак да се искористи и на нив. Американската компанија madVR Labs на 10 декември 2026 објави бесплатно ажурирање 3.0 за своите видеопроцесори Envy, со кое тие го обработуваат Dolby Vision сигналот за кој било HDR екран, без разлика дали екранот го поддржува форматот. Решението е наменето за скапи домашни кина, а најевтиниот Envy чини 4.995 долари. Еве како работи и за кого има смисла."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е madVR Envy"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Envy е посебна кутија што се поврзува меѓу изворот, на пример Blu-ray плеер или Apple TV, и телевизорот или проекторот. Таа ја презема целата обработка на сликата: зголемување на резолуцијата, намалување на шумот и, најважно, прилагодување на HDR сликата на можностите на екранот. Ова прилагодување се вика tone mapping. Колку го прави тоа самиот телевизор, објаснивме во "
+            },
+            {
+              "text": "Процесорот на телевизорот",
+              "href": "/edu/procesor-na-televizorot"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Envy е познат кај сопствениците на проектори, бидејќи проекторите даваат многу помалку светлина од телевизорите и најмногу добиваат од добар tone mapping."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/madvr-envy-dolby-vision-samsung-core.webp",
+          "alt": "madVR Envy Core видеопроцесор, поглед под агол",
+          "caption": "Envy Core е најмалиот модел во серијата. Фото: madVR Labs"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Како madVR го носи Dolby Vision"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Dolby Vision носи динамички метаподатоци: упатства од студиото, сцена по сцена, како сликата да се прилагоди на екранот. Телевизор без Dolby Vision ги игнорира и го прикажува филмот како обичен HDR10. Разликата меѓу форматите ја објаснивме во "
+            },
+            {
+              "text": "HDR10, HDR10+ и Dolby Vision",
+              "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според madVR и eCoustics, по ажурирањето Envy:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "го прима Dolby Vision сигналот заедно со метаподатоците;"
+              }
+            ],
+            [
+              {
+                "text": "целиот tone mapping го прави внатре во кутијата, користејќи ги тие метаподатоци;"
+              }
+            ],
+            [
+              {
+                "text": "на екран со Dolby Vision го праќа резултатот како Dolby Vision;"
+              }
+            ],
+            [
+              {
+                "text": "на екран без Dolby Vision, на пример Samsung телевизор или повеќето проектори, го праќа веќе обработениот сигнал, така што екранот не мора сам да го препознае форматот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Envy нуди три начини на tone mapping: според Dolby Vision, сопствениот динамички tone mapping на madVR и нов хибриден режим што ги комбинира двата. Сопствениците на OLED телевизори со Dolby Vision можат да ги користат сите три, а телевизорот да остане во HDR режим со полна осветленост."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Други новини во ажурирањето 3.0"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Корекција на конвергенцијата",
+                "bold": true
+              },
+              {
+                "text": " на подпикселите, за проектори со три чипа и за обоени рабови од леќите."
+              }
+            ],
+            [
+              {
+                "text": "MotionAI за игри во 30 слики во секунда",
+                "bold": true
+              },
+              {
+                "text": ", што ги прикажува како 4K на 60 или 120 Hz со помалку сецкање."
+              }
+            ],
+            [
+              {
+                "text": "Стабилизација на сликата",
+                "bold": true
+              },
+              {
+                "text": " за снимки направени со камера во рака."
+              }
+            ],
+            [
+              {
+                "text": "Genlock",
+                "bold": true
+              },
+              {
+                "text": ", што ги синхронизира влезниот и излезниот сигнал за подобра синхронизација на звукот и помало доцнење во режимот за игри."
+              }
+            ],
+            [
+              {
+                "text": "Envy Commander",
+                "bold": true
+              },
+              {
+                "text": ", веб-интерфејс за поставување и ажурирање."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ажурирањето е бесплатно за сите сопственици и се инсталира од менито Firmware. Прилагодување на Dolby Vision и хибридниот режим бараат Envy Core со пакетот Core Premium, Envy Pro или Envy Extreme."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/madvr-envy-dolby-vision-samsung-pro.webp",
+          "alt": "madVR Envy Pro MK3 видеопроцесор, поглед од напред",
+          "caption": "Envy Pro MK3, средниот модел во серијата. Фото: madVR Labs"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Колку чини"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според eCoustics, препорачаните цени во САД се:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Envy Core MK2:",
+                "bold": true
+              },
+              {
+                "text": " 6.995 долари, со Core Premium 8.790 долари;"
+              }
+            ],
+            [
+              {
+                "text": "Envy Pro MK3:",
+                "bold": true
+              },
+              {
+                "text": " 11.995 долари;"
+              }
+            ],
+            [
+              {
+                "text": "Envy Extreme MK3:",
+                "bold": true
+              },
+              {
+                "text": " 17.995 долари."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Постариот Envy Core MK1 чинеше 4.995 долари. Тоа е повеќе отколку што чини речиси кој било телевизор кај нас. madVR ќе го прикаже ажурирањето на саемот ISE 2027 во Барселона, од 2 до 5 февруари."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за сопствениците на Samsung во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За повеќето сопственици на Samsung телевизори ова не менува ништо. Envy е уред за специјализирани домашни кина, кај нас нема официјален продавач што го најдовме, а цената е повисока од самиот телевизор. Ако имаш, на пример, "
+            },
+            {
+              "text": "Samsung QE55S90HAEXXH",
+              "href": "/tv/samsung/qe55s90haexxh"
+            },
+            {
+              "text": ", сликата во HDR и без Dolby Vision е одлична, а Samsung го поддржува HDR10+, кој исто така носи динамички метаподатоци."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Каде ова има смисла:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Проектор во посебна соба за кино.",
+                "bold": true
+              },
+              {
+                "text": " Тука Envy најмногу добива, со или без Dolby Vision."
+              }
+            ],
+            [
+              {
+                "text": "Голем Samsung QD-OLED или Micro RGB во домашно кино.",
+                "bold": true
+              },
+              {
+                "text": " Ако домашното кино веќе чини повеќе од самиот Envy, тој ја пополнува празнината што Samsung ја има со Dolby Vision."
+              }
+            ],
+            [
+              {
+                "text": "Филмска колекција на 4K Blu-ray.",
+                "bold": true
+              },
+              {
+                "text": " Многу дискови имаат Dolby Vision, а некои немаат HDR10+."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако купуваш нов телевизор и Dolby Vision ти е важен, поевтино е да избереш модел што го има. Која серија на Samsung за 2026 што нуди, прочитај во "
+            },
+            {
+              "text": "Samsung OLED 2026",
+              "href": "/novosti/samsung-oled-2026-s95h-s90h-s85h"
+            },
+            {
+              "text": ", а за HDR10+ во игрите во "
+            },
+            {
+              "text": "HDR10+ Gaming на GeForce NOW",
+              "href": "/novosti/samsung-hdr10plus-gaming-geforce-now"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "madVR Labs на 10 декември 2026 објави бесплатно ажурирање 3.0 за видеопроцесорите Envy."
+              }
+            ],
+            [
+              {
+                "text": "Envy го обработува Dolby Vision и го праќа готовиот сигнал и на екрани без Dolby Vision, како Samsung."
+              }
+            ],
+            [
+              {
+                "text": "Ажурирањето носи и MotionAI за игри во 30 fps, стабилизација на сликата и Genlock."
+              }
+            ],
+            [
+              {
+                "text": "Envy чини од 4.995 до 17.995 долари."
+              }
+            ],
+            [
+              {
+                "text": "За обичен дом поисплатлив е телевизор што Dolby Vision веќе го има."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HomeTheaterHifi — madVR Labs Announces Dolby Vision Support and Expanded Processing",
+                "href": "https://hometheaterhifi.com/press-releases/madvr-labs-announces-dolby-vision-support-and-expanded-processing-ushers-in-a-new-era-for-high-end-home-cinema/"
+              }
+            ],
+            [
+              {
+                "text": "eCoustics — madVR Now Allows any TV or Projector to Benefit from Dolby Vision HDR",
+                "href": "https://www.ecoustics.com/news/madvr-envy-3-dolby-vision-update/"
+              }
+            ],
+            [
+              {
+                "text": "CE Pro — madVR Labs Brings Dolby Vision to High-End Home Theaters With Envy 3.0 Update",
+                "href": "https://www.cepro.com/news/madvr-labs-brings-dolby-vision-to-high-end-home-theaters-with-envy-3-0-update/630195/"
+              }
+            ],
+            [
+              {
+                "text": "Forbes — MadVR Video Processor Now Adds Dolby Vision To Any HDR Display—Even Samsung TVs",
+                "href": "https://www.forbes.com/sites/johnarcher/2026/12/14/madvr-video-processor-now-adds-dolby-vision-to-any-hdr-display-even-samsung-tvs/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung и понатаму не става Dolby Vision во своите телевизори, но од декември 2026 постои начин сликата во Dolby Vision сепак да се искористи и на нив. Американската компанија madVR Labs на 10 декември 2026 објави бесплатно ажурирање 3.0 за своите видеопроцесори Envy, со кое тие го обработуваат Dolby Vision сигналот за кој било HDR екран, без разлика дали екранот го поддржува форматот. Решението е наменето за скапи домашни кина, а најевтиниот Envy чини 4.995 долари. Еве како работи и за кого има смисла.",
+        "Envy е посебна кутија што се поврзува меѓу изворот, на пример Blu-ray плеер или Apple TV, и телевизорот или проекторот. Таа ја презема целата обработка на сликата: зголемување на резолуцијата, намалување на шумот и, најважно, прилагодување на HDR сликата на можностите на екранот. Ова прилагодување се вика tone mapping. Колку го прави тоа самиот телевизор, објаснивме во Процесорот на телевизорот.",
+        "Envy е познат кај сопствениците на проектори, бидејќи проекторите даваат многу помалку светлина од телевизорите и најмногу добиваат од добар tone mapping.",
+        "Dolby Vision носи динамички метаподатоци: упатства од студиото, сцена по сцена, како сликата да се прилагоди на екранот. Телевизор без Dolby Vision ги игнорира и го прикажува филмот како обичен HDR10. Разликата меѓу форматите ја објаснивме во HDR10, HDR10+ и Dolby Vision.",
+        "Според madVR и eCoustics, по ажурирањето Envy:",
+        "Envy нуди три начини на tone mapping: според Dolby Vision, сопствениот динамички tone mapping на madVR и нов хибриден режим што ги комбинира двата. Сопствениците на OLED телевизори со Dolby Vision можат да ги користат сите три, а телевизорот да остане во HDR режим со полна осветленост.",
+        "Ажурирањето е бесплатно за сите сопственици и се инсталира од менито Firmware. Прилагодување на Dolby Vision и хибридниот режим бараат Envy Core со пакетот Core Premium, Envy Pro или Envy Extreme.",
+        "Според eCoustics, препорачаните цени во САД се:",
+        "Постариот Envy Core MK1 чинеше 4.995 долари. Тоа е повеќе отколку што чини речиси кој било телевизор кај нас. madVR ќе го прикаже ажурирањето на саемот ISE 2027 во Барселона, од 2 до 5 февруари.",
+        "За повеќето сопственици на Samsung телевизори ова не менува ништо. Envy е уред за специјализирани домашни кина, кај нас нема официјален продавач што го најдовме, а цената е повисока од самиот телевизор. Ако имаш, на пример, Samsung QE55S90HAEXXH, сликата во HDR и без Dolby Vision е одлична, а Samsung го поддржува HDR10+, кој исто така носи динамички метаподатоци.",
+        "Каде ова има смисла:",
+        "Ако купуваш нов телевизор и Dolby Vision ти е важен, поевтино е да избереш модел што го има. Која серија на Samsung за 2026 што нуди, прочитај во Samsung OLED 2026, а за HDR10+ во игрите во HDR10+ Gaming на GeForce NOW."
+      ]
+    },
+    {
+      "id": "sony-bravia-5-mini-led-makedonija",
+      "slug": "sony-bravia-5-mini-led-makedonija",
+      "title": "Sony BRAVIA 5 во Македонија: Mini LED со XR процесор и 120 Hz",
+      "excerpt": "Sony BRAVIA 5 е најпристапниот Sony Mini LED: VA екран, XR процесор, Dolby Vision и два HDMI 2.1. Кај нас се продава во 55 и 65 инчи.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-11",
+      "publishAt": "2027-01-11 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/sony-bravia-5-mini-led-makedonija.webp",
+      "imageCaption": "Sony BRAVIA 5 на ѕид во дневна соба. Фото: Sony",
+      "imageCandidates": [
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.webp",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.jpg",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.jpeg",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.png",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.avif",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.svg",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.jpg.jpg",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.jpeg.jpeg",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.png.png",
+        "/images/novosti/sony-bravia-5-mini-led-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sony BRAVIA 5 е најевтиниот Sony телевизор со Mini LED позадинско светло и истиот XR процесор што Sony го става во поскапите модели. Доаѓа во пет големини, од 55 до 98 инчи, а кај нас во понудата се моделите од 55 и 65 инчи, со европските ознаки K55XR55B и K65XR55B. Рецензентите го фалат за контролата на светлото и за природните бои, а му забележуваат поограничени гејмерски функции и послаб агол на гледање. Еве што добиваш и каде попушта."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е BRAVIA 5"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sony ја подели својата понуда со бројки: BRAVIA 9 е врвниот Mini LED, BRAVIA 8 и BRAVIA 6 се OLED модели, а BRAVIA 5 е влезот во Mini LED. Според TechRadar, моделот е на пазарот од јули 2025. Во САД се продава под ознаката K-xxXR50, а во Европа како K-xxXR5, со продавнички ознаки како K55XR55B."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Големини: 55, 65, 75, 85 и 98 инчи. Систем: Google TV, со поддршка за Google Cast и Apple AirPlay."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако се двоумиш меѓу BRAVIA 5 и најевтиниот Sony OLED, прочитај го нашиот текст за "
+            },
+            {
+              "text": "Sony BRAVIA 6 OLED",
+              "href": "/novosti/sony-bravia-6-oled-2026-makedonija"
+            },
+            {
+              "text": ". Општите разлики меѓу двете технологии ги објаснивме во "
+            },
+            {
+              "text": "OLED или Mini LED",
+              "href": "/edu/oled-ili-mini-led-sto-da-izberes"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/sony-bravia-5-mini-led-makedonija-front.webp",
+          "alt": "Sony BRAVIA 5 од 65 инчи, поглед од напред, со виолончелистка во поле на екранот",
+          "caption": "BRAVIA 5 од 65 инчи, со тенка рамка и ногарки на краевите. Фото: Sony"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Екран и осветленост"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "BRAVIA 5 користи "
+            },
+            {
+              "text": "VA екран",
+              "bold": true
+            },
+            {
+              "text": " со Mini LED позадинско светло што Sony го нарекува XR Backlight Master Drive. Според What Hi-Fi и TechRadar, 65-инчниот модел има "
+            },
+            {
+              "text": "240 зони за затемнување",
+              "bold": true
+            },
+            {
+              "text": ". Тоа е помалку отколку кај некои Mini LED модели од TCL и Hisense, но рецензентите оценуваат дека Sony добро ги управува зоните, без многу ореоли околу светлите предмети."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TechRadar измерил:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "речиси 900 нити",
+                "bold": true
+              },
+              {
+                "text": " на 10 % од екранот во HDR;"
+              }
+            ],
+            [
+              {
+                "text": "595 нити",
+                "bold": true
+              },
+              {
+                "text": " на целиот екран, што е повеќе отколку што дава кој било OLED."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "VA екраните имаат подлабока црна од IPS, но сликата бледнее кога седиш странично. Тоа го потврдуваат и двете рецензии: What Hi-Fi пишува за „облаци\" во позадинското светло кога се гледа под агол. Зошто е така, објаснивме во "
+            },
+            {
+              "text": "VA или IPS панел",
+              "href": "/edu/va-ili-ips-panel-televizor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "HDR, звук и гејминг"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HDR:",
+                "bold": true
+              },
+              {
+                "text": " HDR10, HLG и Dolby Vision. "
+              },
+              {
+                "text": "HDR10+ нема",
+                "bold": true
+              },
+              {
+                "text": ", а нема ни Filmmaker Mode. Разликата меѓу форматите е во водичот "
+              },
+              {
+                "text": "HDR10, HDR10+ и Dolby Vision",
+                "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " 40 W, четири звучници, со декодирање на Dolby Atmos и DTS:X. TechRadar оценува дека басот е малку слаб."
+              }
+            ],
+            [
+              {
+                "text": "HDMI:",
+                "bold": true
+              },
+              {
+                "text": " четири влеза, од кои "
+              },
+              {
+                "text": "два се HDMI 2.1",
+                "bold": true
+              },
+              {
+                "text": " со 4K на 120 Hz и VRR. Според спецификацијата на Sony, VRR работи на HDMI 3 и 4, а ALLM на сите четири."
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " природни 120 Hz. Нема 144 Hz, ниту поддршка за AMD FreeSync и Nvidia G-Sync."
+              }
+            ],
+            [
+              {
+                "text": "Доцнење на влезот:",
+                "bold": true
+              },
+              {
+                "text": " 13,3 ms на 60 Hz, според двете рецензии."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "За една конзола двата HDMI 2.1 влеза се доволни. Ако имаш PS5, Xbox и soundbar на eARC, ќе мораш да планираш што каде оди. Поставките за конзола ги опишавме во "
+            },
+            {
+              "text": "PS5 на телевизор",
+              "href": "/edu/ps5-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/sony-bravia-5-mini-led-makedonija-agol.webp",
+          "alt": "Sony BRAVIA 5 од 65 инчи, поглед под агол, со тенкиот профил на телевизорот",
+          "caption": "BRAVIA 5 под агол. Фото: Sony"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што велат рецензиите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "What Hi-Fi ги издвојува одличната контрола на позадинското светло, живите но природни бои и добриот однос цена–квалитет. Како слабости ги наведува „облаците\" при гледање под агол, повремените грешки во боите и тоа што конкурентите нудат повеќе за гејминг."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TechRadar дава 4,5 од 5 за слика, карактеристики и паметен систем, а 3,5 од 5 за вредност. Неговиот заклучок е дека Sony со BRAVIA 5 конечно го донесе својот квалитет на слика во средната класа."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "BRAVIA 5 во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во каталогот на Display.mk се "
+            },
+            {
+              "text": "Sony K55XR55B од 55 инчи",
+              "href": "/tv/sony/k55xr55b.cei"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "Sony K65XR55B од 65 инчи",
+              "href": "/tv/sony/k65xr55b.cei"
+            },
+            {
+              "text": ", во моментот на пишување достапни во Setec. Поголемите верзии, од 75, 85 и 98 инчи, кај македонските продавачи засега не ги најдовме."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да купиш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Седиш ли странично?",
+                "bold": true
+              },
+              {
+                "text": " Ако каучот е под голем агол во однос на екранот, VA екранот ќе изгуби контраст. Тогаш OLED е подобар избор."
+              }
+            ],
+            [
+              {
+                "text": "Гледаш ли HDR10+ содржини?",
+                "bold": true
+              },
+              {
+                "text": " Prime Video користи HDR10+, а BRAVIA 5 ќе ги прикаже како обичен HDR10."
+              }
+            ],
+            [
+              {
+                "text": "Колку уреди со HDMI 2.1 имаш?",
+                "bold": true
+              },
+              {
+                "text": " Два влеза со 4K/120 Hz се доволни за повеќето домаќинства, но не за сите."
+              }
+            ],
+            [
+              {
+                "text": "Светла соба?",
+                "bold": true
+              },
+              {
+                "text": " Тука BRAVIA 5 е во предност пред OLED: дава повеќе светлина на целиот екран."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Една забелешка за иднината: деловната единица на Sony за телевизори минува во ново заедничко претпријатие со TCL. Што значи тоа за гаранцијата и за следните модели, објаснивме во "
+            },
+            {
+              "text": "Sony и TCL: BRAVIA Inc.",
+              "href": "/novosti/sony-tcl-bravia-inc-2027"
+            },
+            {
+              "text": ". Преглед на другите Mini LED модели кај нас има во "
+            },
+            {
+              "text": "Mini LED телевизори 2026",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "BRAVIA 5 е најпристапниот Sony Mini LED, со XR процесор и Google TV."
+              }
+            ],
+            [
+              {
+                "text": "VA екран, 240 зони кај 65-инчниот модел, речиси 900 нити во мерењето на TechRadar."
+              }
+            ],
+            [
+              {
+                "text": "Dolby Vision и Dolby Atmos, но без HDR10+ и без Filmmaker Mode."
+              }
+            ],
+            [
+              {
+                "text": "Два од четирите HDMI влеза се HDMI 2.1 со 4K/120 Hz и VRR."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се во понудата верзиите од 55 и 65 инчи."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Sony UK — BRAVIA 5",
+                "href": "https://www.sony.co.uk/bravia/products/bravia-5"
+              }
+            ],
+            [
+              {
+                "text": "Sony UK — K-55XR5 спецификации",
+                "href": "https://www.sony.co.uk/electronics/support/televisions-projectors-lcd-tvs-android-/k-55xr5/specifications"
+              }
+            ],
+            [
+              {
+                "text": "What Hi-Fi — Sony Bravia 5 (K65XR55) review",
+                "href": "https://www.whathifi.com/tv-home-cinema/televisions/sony-bravia-5"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — Sony Bravia 5 review",
+                "href": "https://techradar.com/televisions/i-tested-sonys-affordable-bravia-5-tv-and-it-offers-a-lot-of-punch-for-its-price-tag-throwing-serious-shade-on-sonys-previous-mid-range-screens"
+              }
+            ],
+            [
+              {
+                "text": "Sony US — BRAVIA 5 K-55XR50",
+                "href": "https://electronics.sony.com/tv-video/televisions/all-tvs/p/k55xr50"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Sony BRAVIA 5 е најевтиниот Sony телевизор со Mini LED позадинско светло и истиот XR процесор што Sony го става во поскапите модели. Доаѓа во пет големини, од 55 до 98 инчи, а кај нас во понудата се моделите од 55 и 65 инчи, со европските ознаки K55XR55B и K65XR55B. Рецензентите го фалат за контролата на светлото и за природните бои, а му забележуваат поограничени гејмерски функции и послаб агол на гледање. Еве што добиваш и каде попушта.",
+        "Sony ја подели својата понуда со бројки: BRAVIA 9 е врвниот Mini LED, BRAVIA 8 и BRAVIA 6 се OLED модели, а BRAVIA 5 е влезот во Mini LED. Според TechRadar, моделот е на пазарот од јули 2025. Во САД се продава под ознаката K-xxXR50, а во Европа како K-xxXR5, со продавнички ознаки како K55XR55B.",
+        "Големини: 55, 65, 75, 85 и 98 инчи. Систем: Google TV, со поддршка за Google Cast и Apple AirPlay.",
+        "Ако се двоумиш меѓу BRAVIA 5 и најевтиниот Sony OLED, прочитај го нашиот текст за Sony BRAVIA 6 OLED. Општите разлики меѓу двете технологии ги објаснивме во OLED или Mini LED.",
+        "BRAVIA 5 користи VA екран со Mini LED позадинско светло што Sony го нарекува XR Backlight Master Drive. Според What Hi-Fi и TechRadar, 65-инчниот модел има 240 зони за затемнување. Тоа е помалку отколку кај некои Mini LED модели од TCL и Hisense, но рецензентите оценуваат дека Sony добро ги управува зоните, без многу ореоли околу светлите предмети.",
+        "TechRadar измерил:",
+        "VA екраните имаат подлабока црна од IPS, но сликата бледнее кога седиш странично. Тоа го потврдуваат и двете рецензии: What Hi-Fi пишува за „облаци\" во позадинското светло кога се гледа под агол. Зошто е така, објаснивме во VA или IPS панел.",
+        "За една конзола двата HDMI 2.1 влеза се доволни. Ако имаш PS5, Xbox и soundbar на eARC, ќе мораш да планираш што каде оди. Поставките за конзола ги опишавме во PS5 на телевизор.",
+        "What Hi-Fi ги издвојува одличната контрола на позадинското светло, живите но природни бои и добриот однос цена–квалитет. Како слабости ги наведува „облаците\" при гледање под агол, повремените грешки во боите и тоа што конкурентите нудат повеќе за гејминг.",
+        "TechRadar дава 4,5 од 5 за слика, карактеристики и паметен систем, а 3,5 од 5 за вредност. Неговиот заклучок е дека Sony со BRAVIA 5 конечно го донесе својот квалитет на слика во средната класа.",
+        "Во каталогот на Display.mk се Sony K55XR55B од 55 инчи и Sony K65XR55B од 65 инчи, во моментот на пишување достапни во Setec. Поголемите верзии, од 75, 85 и 98 инчи, кај македонските продавачи засега не ги најдовме.",
+        "Пред да купиш:",
+        "Една забелешка за иднината: деловната единица на Sony за телевизори минува во ново заедничко претпријатие со TCL. Што значи тоа за гаранцијата и за следните модели, објаснивме во Sony и TCL: BRAVIA Inc.. Преглед на другите Mini LED модели кај нас има во Mini LED телевизори 2026."
+      ]
+    },
     {
       "id": "gta-6-samsung-televizori-xbox-cloud",
       "slug": "gta-6-samsung-televizori-xbox-cloud",
