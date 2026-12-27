@@ -1,9 +1,2007 @@
 {
-  "generatedAt": "2026-12-26T09:00:18.014Z",
+  "generatedAt": "2026-12-27T09:03:05.972Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "hisense-u7q-u7q-pro-makedonija",
+      "slug": "hisense-u7q-u7q-pro-makedonija",
+      "title": "Hisense U7Q и U7Q Pro во Македонија: Mini LED до 165 Hz",
+      "excerpt": "Hisense U7Q е Mini LED со VA екран, Dolby Vision и HDR10+. Кај нас се продава во 55 до 85 инчи. Што добиваш со верзијата Pro и каде се разликуваат.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-12",
+      "publishAt": "2027-01-12 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/hisense-u7q-u7q-pro-makedonija.webp",
+      "imageCaption": "Hisense U7Q Pro монтиран на ѕид во дневна соба. Фото: Hisense",
+      "imageCandidates": [
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.webp",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.jpg",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.jpeg",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.png",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.avif",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.svg",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.jpg.jpg",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.jpeg.jpeg",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.png.png",
+        "/images/novosti/hisense-u7q-u7q-pro-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Hisense U7Q е Mini LED телевизорот од средната класа на Hisense, кој кај нас се продава во четири големини: 55, 65, 75 и 85 инчи. Има VA екран, поддршка за Dolby Vision и HDR10+ и систем VIDAA. Рецензентите во Велика Британија и Германија најмногу ја тестираа верзијата "
+            },
+            {
+              "text": "U7Q Pro",
+              "bold": true
+            },
+            {
+              "text": ", која има повеќе зони за затемнување, до 165 Hz и подобар звук. Бидејќи двата модела имаат слично име, а различна опрема, вреди да знаеш точно што добиваш пред да платиш."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "U7Q и U7Q Pro: каде е разликата"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според What Hi-Fi, Expert Reviews и hifi.de, разликите меѓу двете верзии се:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Зони за затемнување:",
+                "bold": true
+              },
+              {
+                "text": " 560 кај U7Q Pro од 65 инчи, наспроти 220 кај обичниот U7Q, според What Hi-Fi."
+              }
+            ],
+            [
+              {
+                "text": "Освежување за игри:",
+                "bold": true
+              },
+              {
+                "text": " до "
+              },
+              {
+                "text": "165 Hz",
+                "bold": true
+              },
+              {
+                "text": " кај Pro, до "
+              },
+              {
+                "text": "144 Hz",
+                "bold": true
+              },
+              {
+                "text": " кај обичниот модел. Двата имаат природни 120 Hz."
+              }
+            ],
+            [
+              {
+                "text": "HDMI:",
+                "bold": true
+              },
+              {
+                "text": " Pro ги нуди сите функции за игри на сите четири HDMI 2.1 приклучоци, а обичниот U7Q на два."
+              }
+            ],
+            [
+              {
+                "text": "Екран:",
+                "bold": true
+              },
+              {
+                "text": " само Pro има слој против рефлексии."
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " Pro има посилен систем со звучници што зрачат нагоре. What Hi-Fi го наведува како 2.1.2 со 50 W и Dolby Atmos."
+              }
+            ],
+            [
+              {
+                "text": "Далечински:",
+                "bold": true
+              },
+              {
+                "text": " Pro добива далечински со соларен панел и USB-C полнење."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Повеќе зони значат попрецизно затемнување на темните делови од сликата и помалку ореоли околу светлите предмети. Зошто е тоа важно, објаснивме во прегледот "
+            },
+            {
+              "text": "Mini LED телевизори 2026",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/hisense-u7q-u7q-pro-makedonija-dnevna-soba.webp",
+          "alt": "Hisense U7Q монтиран на ѕид во светла дневна соба над soundbar",
+          "caption": "Hisense U7Q во дневна соба, промотивна фотографија. Фото: Hisense"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Слика и осветленост"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "И двете верзии имаат "
+            },
+            {
+              "text": "VA екран",
+              "bold": true
+            },
+            {
+              "text": " со квантни точки. VA дава подлабока црна од IPS, но сликата губи контраст кога седиш странично. Тоа го потврдува и hifi.de, кој како главна слабост го наведува токму аголот на гледање. Разликата меѓу двата типа екрани е објаснета во "
+            },
+            {
+              "text": "VA или IPS панел",
+              "href": "/edu/va-ili-ips-panel-televizor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Измерената осветленост на U7Q Pro од 65 инчи:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "1.669 нити",
+                "bold": true
+              },
+              {
+                "text": " на 10 % од екранот во режимот Filmmaker, во HDR10, според hifi.de;"
+              }
+            ],
+            [
+              {
+                "text": "нешто над 2.000 нити",
+                "bold": true
+              },
+              {
+                "text": " на 10 % од екранот, според T3."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тоа е многу светло за телевизор од оваа класа и доволно за соба со многу дневна светлина. Обичниот U7Q има помалку зони и пониска осветленост, но рецензентите не објавија мерења за него."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "HDR, систем и игри"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "HDR:",
+                "bold": true
+              },
+              {
+                "text": " HDR10, HLG, HDR10+ и Dolby Vision. T3 и hifi.de ги наведуваат и Dolby Vision IQ и HDR10+ Adaptive, кои ја прилагодуваат сликата на светлината во собата. Разликата меѓу форматите е во водичот "
+              },
+              {
+                "text": "HDR10, HDR10+ и Dolby Vision",
+                "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Систем:",
+                "bold": true
+              },
+              {
+                "text": " VIDAA, сопствениот систем на Hisense. Рецензентите го фалат за брзината, но изборот на апликации е помал отколку кај Google TV."
+              }
+            ],
+            [
+              {
+                "text": "Игри:",
+                "bold": true
+              },
+              {
+                "text": " VRR, ALLM и Dolby Vision во режимот за игри. Доцнењето на сликата е "
+              },
+              {
+                "text": "13,2 ms",
+                "bold": true
+              },
+              {
+                "text": " на 60 Hz, според What Hi-Fi и Expert Reviews."
+              }
+            ],
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " Hi-View AI Engine Pro кај верзијата Pro."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/hisense-u7q-u7q-pro-makedonija-prikluchoci.webp",
+          "alt": "Приклучоците на задната страна на Hisense U7Q Pro: HDMI, USB и антена",
+          "caption": "Четирите HDMI 2.1 приклучоци на U7Q Pro поддржуваат 4K на 165 Hz. Фото: hifi.de"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што велат рецензиите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "What Hi-Fi му дава по 4 ѕвезди за слика, звук и функции. Ги фали длабоката црна, добриот звук и поддршката за HDR10+ и Dolby Vision, а му забележува неконзистентна слика, повремени грешки во затемнувањето и избледени бои во темните сцени. Expert Reviews ги истакнува истите слабости, а T3 го оценува како телевизор што нуди повеќе отколку што чини и му дава награда Platinum."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во Велика Британија, според Expert Reviews, U7Q Pro се продаваше по 699 фунти за 55 инчи, 899 за 65 и 1.199 за 75 инчи. Цените варираат, па оваа бројка служи само за споредба со конкурентите."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "U7Q во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во каталогот на Display.mk се "
+            },
+            {
+              "text": "Hisense 55U7Q",
+              "href": "/tv/hisense/55u7q"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "65U7Q",
+              "href": "/tv/hisense/65u7q"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "75U7Q",
+              "href": "/tv/hisense/75u7q"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "85U7Q",
+              "href": "/tv/hisense/85u7q"
+            },
+            {
+              "text": ", во моментот на пишување достапни во Setec. Верзијата "
+            },
+            {
+              "text": "Hisense 65U7Q Pro",
+              "href": "/tv/hisense/65u7q%20pro"
+            },
+            {
+              "text": " е во каталогот, но кај македонските продавачи сега не ја најдовме на залиха."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да купиш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Провери ја точната ознака.",
+                "bold": true
+              },
+              {
+                "text": " „Pro“ на крајот значи повеќе зони, 165 Hz и подобар звук. Обичниот U7Q е поедноставен модел."
+              }
+            ],
+            [
+              {
+                "text": "Имаш две или повеќе конзоли?",
+                "bold": true
+              },
+              {
+                "text": " Кај обичниот U7Q полните функции за игри се на два HDMI приклучоци."
+              }
+            ],
+            [
+              {
+                "text": "Седиш странично?",
+                "bold": true
+              },
+              {
+                "text": " VA екранот губи контраст под агол. Тогаш размисли за OLED."
+              }
+            ],
+            [
+              {
+                "text": "Користиш многу апликации?",
+                "bold": true
+              },
+              {
+                "text": " Провери дали на VIDAA ги има сите што ти требаат. Споредба на системите има во "
+              },
+              {
+                "text": "Google TV, Tizen или webOS",
+                "href": "/edu/google-tv-tizen-webos-koj-sistem"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Споредба во иста класа:",
+                "bold": true
+              },
+              {
+                "text": " погледни го и "
+              },
+              {
+                "text": "TCL P8L",
+                "href": "/novosti/tcl-p8l-mini-led-makedonija"
+              },
+              {
+                "text": ", кој исто така нуди Mini LED со 144 Hz и Dolby Vision."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Hisense U7Q е Mini LED со VA екран, Dolby Vision, HDR10+ и систем VIDAA."
+              }
+            ],
+            [
+              {
+                "text": "U7Q Pro има 560 зони наместо 220, до 165 Hz наместо 144 Hz и посилен звук."
+              }
+            ],
+            [
+              {
+                "text": "Измерено е меѓу 1.669 и над 2.000 нити на мал дел од екранот кај Pro."
+              }
+            ],
+            [
+              {
+                "text": "Слабост на двете верзии е аголот на гледање, типичен за VA екрани."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас U7Q се продава во 55, 65, 75 и 85 инчи."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "What Hi-Fi — Hisense U7Q Pro (65U7QTUK Pro) review",
+                "href": "https://www.whathifi.com/tv-home-cinema/televisions/hisense-u7q-pro-65u7qtuk-pro"
+              }
+            ],
+            [
+              {
+                "text": "Expert Reviews — Hisense U7Q Pro review",
+                "href": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/hisense-u7q-pro-review"
+              }
+            ],
+            [
+              {
+                "text": "T3 — Hisense U7Q Pro review",
+                "href": "https://t3.com/tech/tvs/hisense-u7q-pro-review"
+              }
+            ],
+            [
+              {
+                "text": "hifi.de — Hisense U7Q Pro im Test",
+                "href": "https://hifi.de/test/hisense-u7q-pro-im-test-233466"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Hisense U7Q е Mini LED телевизорот од средната класа на Hisense, кој кај нас се продава во четири големини: 55, 65, 75 и 85 инчи. Има VA екран, поддршка за Dolby Vision и HDR10+ и систем VIDAA. Рецензентите во Велика Британија и Германија најмногу ја тестираа верзијата U7Q Pro, која има повеќе зони за затемнување, до 165 Hz и подобар звук. Бидејќи двата модела имаат слично име, а различна опрема, вреди да знаеш точно што добиваш пред да платиш.",
+        "Според What Hi-Fi, Expert Reviews и hifi.de, разликите меѓу двете верзии се:",
+        "Повеќе зони значат попрецизно затемнување на темните делови од сликата и помалку ореоли околу светлите предмети. Зошто е тоа важно, објаснивме во прегледот Mini LED телевизори 2026.",
+        "И двете верзии имаат VA екран со квантни точки. VA дава подлабока црна од IPS, но сликата губи контраст кога седиш странично. Тоа го потврдува и hifi.de, кој како главна слабост го наведува токму аголот на гледање. Разликата меѓу двата типа екрани е објаснета во VA или IPS панел.",
+        "Измерената осветленост на U7Q Pro од 65 инчи:",
+        "Тоа е многу светло за телевизор од оваа класа и доволно за соба со многу дневна светлина. Обичниот U7Q има помалку зони и пониска осветленост, но рецензентите не објавија мерења за него.",
+        "What Hi-Fi му дава по 4 ѕвезди за слика, звук и функции. Ги фали длабоката црна, добриот звук и поддршката за HDR10+ и Dolby Vision, а му забележува неконзистентна слика, повремени грешки во затемнувањето и избледени бои во темните сцени. Expert Reviews ги истакнува истите слабости, а T3 го оценува како телевизор што нуди повеќе отколку што чини и му дава награда Platinum.",
+        "Во Велика Британија, според Expert Reviews, U7Q Pro се продаваше по 699 фунти за 55 инчи, 899 за 65 и 1.199 за 75 инчи. Цените варираат, па оваа бројка служи само за споредба со конкурентите.",
+        "Во каталогот на Display.mk се Hisense 55U7Q, 65U7Q, 75U7Q и 85U7Q, во моментот на пишување достапни во Setec. Верзијата Hisense 65U7Q Pro е во каталогот, но кај македонските продавачи сега не ја најдовме на залиха.",
+        "Пред да купиш:"
+      ]
+    },
+    {
+      "id": "lg-c7-g7-oled-2027-165-175-hz",
+      "slug": "lg-c7-g7-oled-2027-165-175-hz",
+      "title": "LG C7 и G7 OLED: VESA листа открива 165 и 175 Hz за 2027",
+      "excerpt": "Во базата на VESA се појавија LG C7 од 42 и 48 инчи со 165 Hz и G7 од 48 инчи со 175 Hz. Што значи тоа за игри и за купувачите кај нас.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-12",
+      "publishAt": "2027-01-12 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.webp",
+      "imageCaption": "LG OLED evo C6 од 65 инчи, моделот што C7 треба да го замени. Фото: LG",
+      "imageCandidates": [
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.webp",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.jpg",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.jpeg",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.png",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.avif",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.svg",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.jpg.jpg",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.jpeg.jpeg",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.png.png",
+        "/images/novosti/lg-c7-g7-oled-2027-165-175-hz.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Првите конкретни податоци за LG OLED телевизорите за 2027 година не дојдоа од LG, туку од базата на здружението VESA. Во листата на уреди сертифицирани за VESA AdaptiveSync, што француската страница AVCesar ја објави на 21 декември 2026, се појавија три модели: "
+            },
+            {
+              "text": "OLED42C7",
+              "bold": true
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "OLED48C7",
+              "bold": true
+            },
+            {
+              "text": " со 165 Hz и "
+            },
+            {
+              "text": "OLED48G7",
+              "bold": true
+            },
+            {
+              "text": " со 175 Hz. Ако бројките се потврдат, G7 ќе биде LG OLED телевизорот со највисоката фреквенција на освежување што LG досега ја сертифицирал кај VESA. Еве што точно покажува листата и што од тоа е важно ако размислуваш за нов OLED."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што пишува во листата на VESA"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "VESA е здружение на производители што ги пропишува стандардите за екрани, меѓу другото и DisplayPort. Сертификатот AdaptiveSync потврдува до која фреквенција уредот ја менува брзината на освежување според бројот на слики што ги праќа компјутерот или конзолата. Тоа е функцијата VRR, која спречува кинење и сецкање на сликата во игрите."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според AVCesar и PC Central, во базата се наведени:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG OLED42C7",
+                "bold": true
+              },
+              {
+                "text": ", 42 инчи, до "
+              },
+              {
+                "text": "165 Hz",
+                "bold": true
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "LG OLED48C7",
+                "bold": true
+              },
+              {
+                "text": ", 48 инчи, до "
+              },
+              {
+                "text": "165 Hz",
+                "bold": true
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "LG OLED48G7",
+                "bold": true
+              },
+              {
+                "text": ", 48 инчи, до "
+              },
+              {
+                "text": "175 Hz",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "И трите модели се наведени со HDMI 2.1 и компресијата DSC. Тоа значи дека за овие фреквенции не е потребен новиот стандард HDMI 2.2. Дали некој LG модел за 2027 ќе има HDMI 2.2, засега не е познато."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Двата извора истакнуваат дека листата е само почеток. LG официјално не ги објавил спецификациите, а во базата се само овие три големини. Дали поголемите C7 и G7 модели, на пример 65 или 77 инчи, ќе ги добијат истите бројки, листата не кажува."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-c7-g7-oled-2027-165-175-hz-the-preview.webp",
+          "alt": "Графика на LG за настанот The Preview 2027 во Лас Вегас, од 4 до 8 јануари 2027",
+          "caption": "LG ја закажа претставата на моделите за 2027 на настанот The Preview во Лас Вегас. Фото: LG"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е ново во однос на C6 и G6"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај серијата C разликата е мала. Сегашниот LG C6 веќе поддржува до 165 Hz на сите четири HDMI приклучоци, со FreeSync и G-Sync, како што опишавме во текстот "
+            },
+            {
+              "text": "LG C6 OLED во Македонија",
+              "href": "/edu/lg-c6-oled-makedonija"
+            },
+            {
+              "text": ". Ако C7 остане на 165 Hz, во однос на игрите нема да донесе поголема фреквенција."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Новото е кај G7. Според PC Central, 175 Hz е највисоката фреквенција што LG ја сертифицирал кај VESA за OLED телевизор. Разликата меѓу 165 и 175 Hz е околу 6 %, што во пракса ќе го почувствуваат само играчите на компјутер со многу брза графичка картичка."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Конзолите не добиваат ништо од ова. PS5 и Xbox Series X праќаат слика до 120 Hz, па за нив 120 Hz е доволно и кај постарите модели. Зошто високата фреквенција сепак помага и во игри со 30 или 60 слики во секунда, објаснивме во "
+            },
+            {
+              "text": "Зошто GTA 6 изгледа поглатко на телевизор со висок Hz",
+              "href": "/edu/gta-6-visok-hz-televizor-30fps"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-c7-g7-oled-2027-165-175-hz-igri.webp",
+          "alt": "LG OLED evo C6 со игра на екранот и ознаките VRR, ALLM, G-Sync и FreeSync Premium",
+          "caption": "LG ги рекламира функциите за игри на C6: VRR, ALLM, G-Sync и FreeSync Premium. Фото: LG"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што друго се знае за LG OLED 2027"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Листата на VESA не е единствениот извор. Досега се познати:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "W7 Wallpaper од 97 инчи",
+                "bold": true
+              },
+              {
+                "text": ", со наведени 4.000 нити и 165 Hz VRR, за кој пишувавме во "
+              },
+              {
+                "text": "LG OLED evo W7",
+                "href": "/novosti/lg-oled-evo-w7-97-inchi-ces-2027"
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "B7",
+                "bold": true
+              },
+              {
+                "text": ", чија енергетска етикета покажа помала потрошувачка, опишано во "
+              },
+              {
+                "text": "LG B7 OLED 2027",
+                "href": "/novosti/lg-b7-oled-2027-pomala-potrosuvacka"
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "проѕирниот Signature OLED T6",
+                "bold": true
+              },
+              {
+                "text": " од 77 инчи, награден на CES Innovation Awards."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG ја закажа официјалната претстава на целата понуда за 2027 на сопствениот настан "
+            },
+            {
+              "text": "The Preview",
+              "bold": true
+            },
+            {
+              "text": ", од 4 до 8 јануари 2027 во хотелот Fontainebleau во Лас Вегас, паралелно со саемот CES. Во најавата од 6 декември 2026 LG не спомна ниту еден модел, туку агентски AI, OLED и Micro RGB телевизори. Конечните спецификации, цени и рокови за Европа затоа провери ги на официјалните страници на LG; податоците од VESA се од декември и може да се разликуваат од она што LG ќе го стави во продажба."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кај нас во моментот на пишување Нептун ги нуди C6 и G6 во повеќе големини, меѓу другото "
+            },
+            {
+              "text": "LG 48C61LA од 48 инчи",
+              "href": "/tv/lg/48c61la"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "LG 65C61LA од 65 инчи",
+              "href": "/tv/lg/65c61la"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "LG G6 од 55 инчи",
+              "href": "/tv/lg/55%20g61%20lw"
+            },
+            {
+              "text": ". Кога C7 и G7 ќе стигнат кај македонските продавачи, засега не е познато."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да одлучиш дали да чекаш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Играш на конзола?",
+                "bold": true
+              },
+              {
+                "text": " C6 веќе има 120 Hz, VRR и четири HDMI 2.1 приклучоци. Чекањето на C7 поради фреквенцијата нема смисла."
+              }
+            ],
+            [
+              {
+                "text": "Играш на компјутер со брза графичка картичка?",
+                "bold": true
+              },
+              {
+                "text": " G7 со 175 Hz може да биде вреден, но почекај ги официјалните спецификации и рецензиите."
+              }
+            ],
+            [
+              {
+                "text": "Сакаш мал OLED?",
+                "bold": true
+              },
+              {
+                "text": " Листата потврдува дека C7 ќе има 42 и 48 инчи, а G7 барем 48 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Цената ти е најважна?",
+                "bold": true
+              },
+              {
+                "text": " Минатогодишните модели обично поевтинуваат кога ќе стигнат новите. Целата понуда за 2026 ја објаснивме во "
+              },
+              {
+                "text": "LG OLED 2026: B6, C6, G6 и W6",
+                "href": "/novosti/lg-oled-2026-b6-c6-g6-w6"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Во базата на VESA се појавија LG OLED42C7 и OLED48C7 со 165 Hz и OLED48G7 со 175 Hz."
+              }
+            ],
+            [
+              {
+                "text": "175 Hz е највисоката фреквенција што LG ја сертифицирал кај VESA за OLED телевизор."
+              }
+            ],
+            [
+              {
+                "text": "C6 веќе има 165 Hz, па C7 според листата не носи повисока фреквенција."
+              }
+            ],
+            [
+              {
+                "text": "Конзолите се ограничени на 120 Hz; придобивката е за играчите на компјутер."
+              }
+            ],
+            [
+              {
+                "text": "LG ја закажа официјалната претстава на моделите за 2027 од 4 до 8 јануари 2027 во Лас Вегас."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "AVCesar — CES 27: TV OLED LG C7 et LG G7, 165 Hz et 175 Hz en vue selon VESA AdaptiveSync",
+                "href": "https://www.avcesar.com/ces-27-tv-oled-lg-c7-et-lg-g7-165-hz-et-175-hz-en-vue-selon-vesa-adaptivesync-49375"
+              }
+            ],
+            [
+              {
+                "text": "PC Central — LG's 2027 C7 OLED TVs certified at 165Hz, G7 pushes to 175Hz in VESA database",
+                "href": "https://pccentral.net/lg-2027-c7-g7-oled-tv-165hz-175hz-vesa-certification/"
+              }
+            ],
+            [
+              {
+                "text": "LG USA — LG Electronics to unveil what's next in home entertainment at \"The Preview\" during CES 2027",
+                "href": "https://www.lg.com/us/newsroom/media-entertainment/lg-electronics-to-unveil-whats-next-in-home-entertainment-at-the-preview-during-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "ChannelNews — CES 2027: LG bets on agentic AI as TV war with Samsung heats up",
+                "href": "https://www.channelnews.com.au/ces-2027-lg-bets-on-agentic-ai-as-tv-war-with-samsung-heats-up/"
+              }
+            ],
+            [
+              {
+                "text": "T3 — LG just quietly revealed its new OLED TVs for 2027",
+                "href": "https://www.t3.com/tech/tvs/lg-just-quietly-revealed-its-new-oled-tvs-for-2027"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Првите конкретни податоци за LG OLED телевизорите за 2027 година не дојдоа од LG, туку од базата на здружението VESA. Во листата на уреди сертифицирани за VESA AdaptiveSync, што француската страница AVCesar ја објави на 21 декември 2026, се појавија три модели: OLED42C7 и OLED48C7 со 165 Hz и OLED48G7 со 175 Hz. Ако бројките се потврдат, G7 ќе биде LG OLED телевизорот со највисоката фреквенција на освежување што LG досега ја сертифицирал кај VESA. Еве што точно покажува листата и што од тоа е важно ако размислуваш за нов OLED.",
+        "VESA е здружение на производители што ги пропишува стандардите за екрани, меѓу другото и DisplayPort. Сертификатот AdaptiveSync потврдува до која фреквенција уредот ја менува брзината на освежување според бројот на слики што ги праќа компјутерот или конзолата. Тоа е функцијата VRR, која спречува кинење и сецкање на сликата во игрите.",
+        "Според AVCesar и PC Central, во базата се наведени:",
+        "И трите модели се наведени со HDMI 2.1 и компресијата DSC. Тоа значи дека за овие фреквенции не е потребен новиот стандард HDMI 2.2. Дали некој LG модел за 2027 ќе има HDMI 2.2, засега не е познато.",
+        "Двата извора истакнуваат дека листата е само почеток. LG официјално не ги објавил спецификациите, а во базата се само овие три големини. Дали поголемите C7 и G7 модели, на пример 65 или 77 инчи, ќе ги добијат истите бројки, листата не кажува.",
+        "Кај серијата C разликата е мала. Сегашниот LG C6 веќе поддржува до 165 Hz на сите четири HDMI приклучоци, со FreeSync и G-Sync, како што опишавме во текстот LG C6 OLED во Македонија. Ако C7 остане на 165 Hz, во однос на игрите нема да донесе поголема фреквенција.",
+        "Новото е кај G7. Според PC Central, 175 Hz е највисоката фреквенција што LG ја сертифицирал кај VESA за OLED телевизор. Разликата меѓу 165 и 175 Hz е околу 6 %, што во пракса ќе го почувствуваат само играчите на компјутер со многу брза графичка картичка.",
+        "Конзолите не добиваат ништо од ова. PS5 и Xbox Series X праќаат слика до 120 Hz, па за нив 120 Hz е доволно и кај постарите модели. Зошто високата фреквенција сепак помага и во игри со 30 или 60 слики во секунда, објаснивме во Зошто GTA 6 изгледа поглатко на телевизор со висок Hz.",
+        "Листата на VESA не е единствениот извор. Досега се познати:",
+        "LG ја закажа официјалната претстава на целата понуда за 2027 на сопствениот настан The Preview, од 4 до 8 јануари 2027 во хотелот Fontainebleau во Лас Вегас, паралелно со саемот CES. Во најавата од 6 декември 2026 LG не спомна ниту еден модел, туку агентски AI, OLED и Micro RGB телевизори. Конечните спецификации, цени и рокови за Европа затоа провери ги на официјалните страници на LG; податоците од VESA се од декември и може да се разликуваат од она што LG ќе го стави во продажба.",
+        "Кај нас во моментот на пишување Нептун ги нуди C6 и G6 во повеќе големини, меѓу другото LG 48C61LA од 48 инчи, LG 65C61LA од 65 инчи и LG G6 од 55 инчи. Кога C7 и G7 ќе стигнат кај македонските продавачи, засега не е познато.",
+        "Пред да одлучиш дали да чекаш:"
+      ]
+    },
+    {
+      "id": "samsung-display-qd-oled-monitori-1100-hz",
+      "slug": "samsung-display-qd-oled-monitori-1100-hz",
+      "title": "Samsung Display: QD-OLED монитор од 1.100 Hz и 5K од 31,5 инчи",
+      "excerpt": "Samsung Display најави QD-OLED панел од 27 инчи со 1.100 Hz, 4K панел со три режими и 5K од 31,5 инчи. Мониторите со нив ќе ги прават други брендови.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-12",
+      "publishAt": "2027-01-12 11:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.webp",
+      "imageCaption": "QD-OLED монитори на Samsung Display за CES 2027, меѓу нив моделот од 27 инчи со 1.100 Hz. Фото: Samsung Display",
+      "imageCandidates": [
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.webp",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.jpg",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.jpeg",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.png",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.avif",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.svg",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.jpg.jpg",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.jpeg.jpeg",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.png.png",
+        "/images/novosti/samsung-display-qd-oled-monitori-1100-hz.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung Display, производителот на QD-OLED екрани, на 27 декември 2026 објави нова серија панели за монитори, закажани за саемот CES 2027 во Лас Вегас. Најмногу внимание привлекува панелот од 27 инчи со "
+            },
+            {
+              "text": "1.100 Hz",
+              "bold": true
+            },
+            {
+              "text": ", највисоката фреквенција на освежување кај OLED монитор досега. До него се 4K панел од 31,5 инчи со три режими на работа, прв QD-OLED панел со 5K резолуција и широк монитор од 49 инчи за канцеларија. Samsung Display не продава монитори, туку ги прави екраните, па овие панели ќе стигнат до купувачите во монитори на други брендови. Еве што донесува секој од нив и за кого има смисла."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "27 инчи и 1.100 Hz: два режима во еден екран"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Досегашниот рекорд кај OLED мониторите беше 720 Hz. Новиот панел од 27 инчи ја зголемува таа бројка за околу 53 %, но не во секој момент. Samsung Display го опишува како "
+            },
+            {
+              "text": "Dual Mode",
+              "bold": true
+            },
+            {
+              "text": ":"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "600 Hz",
+                "bold": true
+              },
+              {
+                "text": " во режимот со висока резолуција;"
+              }
+            ],
+            [
+              {
+                "text": "1.100 Hz",
+                "bold": true
+              },
+              {
+                "text": " во режимот со висока фреквенција, кога мониторот работи со помала резолуција."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung Display во соопштението не ја наведува резолуцијата на овој панел. Принципот е ист како кај другите монитори со два режима: кога бројот на пиксели се намали, екранот може почесто да ја освежува сликата. Тоа е наменето за натпреварувачки игри како Counter-Strike или Valorant, каде компјутерот лесно црта стотици слики во секунда на помала резолуција."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во серијата е и панел од "
+            },
+            {
+              "text": "24,5 инчи со 560 Hz",
+              "bold": true
+            },
+            {
+              "text": ", наменет за е-спорт. Панелите од 24,5, 27 и 31,5 инчи за игри според Samsung Display се првите самосветлечки панели за монитори со сертификатот "
+            },
+            {
+              "text": "VESA DisplayHDR True Black 600",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-display-qd-oled-monitori-1100-hz-gaming.webp",
+          "alt": "QD-OLED монитори на Samsung Display поставени на постаменти, со игри на екраните",
+          "caption": "Мониторите за игри со панелите од 27 и 31,5 инчи. Фото: Samsung Display"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "31,5 инчи: 4K со три режими и 5K"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "На 31,5 инчи Samsung Display покажа два различни панела."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "4K со Triple Mode.",
+              "bold": true
+            },
+            {
+              "text": " Според Samsung Display, ова е првата OLED технологија со три избора на резолуција и фреквенција:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "360 Hz",
+                "bold": true
+              },
+              {
+                "text": " во 4K резолуција (3840 x 2160), како стандарден режим;"
+              }
+            ],
+            [
+              {
+                "text": "520 Hz",
+                "bold": true
+              },
+              {
+                "text": " или "
+              },
+              {
+                "text": "680 Hz",
+                "bold": true
+              },
+              {
+                "text": " во режимите со висока фреквенција, со помала резолуција, според Seoul Economic Daily."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "5K за работа.",
+              "bold": true
+            },
+            {
+              "text": " Вториот панел има резолуција "
+            },
+            {
+              "text": "5120 x 2880",
+              "bold": true
+            },
+            {
+              "text": ", околу 14,75 милиони пиксели и густина од "
+            },
+            {
+              "text": "180 пиксели на инч",
+              "bold": true
+            },
+            {
+              "text": ". Тоа е 78 % повеќе пиксели од 4K на иста големина, што значи поостар текст и повеќе простор за прозорци. Ова е прв QD-OLED панел со 5K резолуција, а пазарот го очекува во "
+            },
+            {
+              "text": "втората половина на 2027",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "49 инчи за канцеларија и нов слој против рефлексии"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Широкиот панел од "
+            },
+            {
+              "text": "49 инчи",
+              "bold": true
+            },
+            {
+              "text": " има однос 32:9 и резолуција DQHD, што одговара на два монитора од 27 инчи со QHD резолуција еден до друг. Samsung Display го наменува за канцелариска работа, на пример за цртежи и табели."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung Display го додава и слојот "
+            },
+            {
+              "text": "AGLR",
+              "bold": true
+            },
+            {
+              "text": " (Anti-Glare Low Reflection) за помалку рефлексии, во комбинација со филмот QuantumBlack што Samsung Display го разви во март 2026. Колку отсјајот пречи кај OLED екраните и зошто QD-OLED и WOLED се однесуваат различно, објаснивме во "
+            },
+            {
+              "text": "QD-OLED наспроти WOLED",
+              "href": "/edu/qd-oled-nasproti-woled-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-display-qd-oled-monitori-1100-hz-49-inchi.webp",
+          "alt": "Корисник работи на широк QD-OLED монитор од 49 инчи со архитектонски цртежи",
+          "caption": "Широкиот QD-OLED монитор од 49 инчи е наменет за канцеларија. Фото: Samsung Display"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Колку брзо растат OLED мониторите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung Display ги наведе податоците на аналитичката куќа Omdia: испораките на OLED панели за монитори растат од 820.000 во 2023 на очекувани "
+            },
+            {
+              "text": "6,94 милиони во 2027",
+              "bold": true
+            },
+            {
+              "text": ", повеќе од осум пати. Samsung Display во 2026 има удел од околу "
+            },
+            {
+              "text": "72 %",
+              "bold": true
+            },
+            {
+              "text": " на тој пазар."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тоа се гледа и во досегашните најави за CES 2027. Пишувавме за "
+            },
+            {
+              "text": "MSI RGB Stripe QD-OLED мониторите",
+              "href": "/novosti/msi-rgb-stripe-qd-oled-monitori-2027"
+            },
+            {
+              "text": ", за "
+            },
+            {
+              "text": "ASUS ROG OLED мониторите",
+              "href": "/novosti/asus-rog-oled-monitori-ces-2027"
+            },
+            {
+              "text": " и за "
+            },
+            {
+              "text": "LG UltraGear 45GX950C",
+              "href": "/novosti/lg-ultragear-45gx950c-5k2k-oled"
+            },
+            {
+              "text": ". За телевизорите, истата компанија најави QD-OLED панел до 5.200 нити и прва големина од 83 инчи, опишано во "
+            },
+            {
+              "text": "Samsung Display: QD-OLED од 5.200 нити",
+              "href": "/novosti/samsung-display-qd-oled-5200-nita-83-inchi"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung Display не објави кои брендови ќе ги користат новите панели, ниту цени. Порталот SamMobile очекува монитори од Acer, Alienware, AOC, ASUS, Gigabyte, Lenovo, MSI и Samsung, но тоа не е потврдено. Кога таквите монитори ќе стигнат кај македонските продавачи, засега не е познато."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако купуваш монитор во следните месеци:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "1.100 Hz е за мал број играчи.",
+                "bold": true
+              },
+              {
+                "text": " За да ја искористиш, компјутерот мора да црта над илјада слики во секунда, што е можно само во лесни натпреварувачки игри и на помала резолуција."
+              }
+            ],
+            [
+              {
+                "text": "За повеќето игри 4K на 240 до 360 Hz е подобар избор",
+                "bold": true
+              },
+              {
+                "text": ", бидејќи ја задржува острината."
+              }
+            ],
+            [
+              {
+                "text": "5K од 31,5 инчи е интересен за работа со текст и фотографии",
+                "bold": true
+              },
+              {
+                "text": ", но доаѓа најрано во втората половина на 2027."
+              }
+            ],
+            [
+              {
+                "text": "OLED и понатаму бара внимание кон статични слики",
+                "bold": true
+              },
+              {
+                "text": ", како ленти со алатки. Провери ги гаранцијата и функциите за заштита од изгорување пред купување."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Display на 27 декември 2026 најави QD-OLED панели за монитори за CES 2027."
+              }
+            ],
+            [
+              {
+                "text": "27 инчи: 600 Hz со висока резолуција или 1.100 Hz со помала, наспроти досегашни 720 Hz."
+              }
+            ],
+            [
+              {
+                "text": "31,5 инчи: 4K на 360 Hz со режими до 680 Hz и прв QD-OLED панел со 5K резолуција."
+              }
+            ],
+            [
+              {
+                "text": "5K панелот се очекува во втората половина на 2027."
+              }
+            ],
+            [
+              {
+                "text": "Мониторите ќе ги прават други брендови; цени и достапност кај нас засега нема."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Display — Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+                "href": "https://global.samsungdisplay.com/31509"
+              }
+            ],
+            [
+              {
+                "text": "Seoul Economic Daily — Samsung Display to Unveil 1,100Hz OLED Monitor Panel at CES 2027",
+                "href": "https://en.sedaily.com/business/2026/12/27/samsung-display-to-unveil-1100hz-oled-monitor-panel-at-ces"
+              }
+            ],
+            [
+              {
+                "text": "SamMobile — Samsung Display unveils world's first QD-OLED monitor panel with 1,100Hz refresh rate",
+                "href": "https://www.sammobile.com/news/samsung-display-unveils-worlds-first-qd-oled-monitor-panel-1100hz-refresh-rate"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung Display, производителот на QD-OLED екрани, на 27 декември 2026 објави нова серија панели за монитори, закажани за саемот CES 2027 во Лас Вегас. Најмногу внимание привлекува панелот од 27 инчи со 1.100 Hz, највисоката фреквенција на освежување кај OLED монитор досега. До него се 4K панел од 31,5 инчи со три режими на работа, прв QD-OLED панел со 5K резолуција и широк монитор од 49 инчи за канцеларија. Samsung Display не продава монитори, туку ги прави екраните, па овие панели ќе стигнат до купувачите во монитори на други брендови. Еве што донесува секој од нив и за кого има смисла.",
+        "Досегашниот рекорд кај OLED мониторите беше 720 Hz. Новиот панел од 27 инчи ја зголемува таа бројка за околу 53 %, но не во секој момент. Samsung Display го опишува како Dual Mode:",
+        "Samsung Display во соопштението не ја наведува резолуцијата на овој панел. Принципот е ист како кај другите монитори со два режима: кога бројот на пиксели се намали, екранот може почесто да ја освежува сликата. Тоа е наменето за натпреварувачки игри како Counter-Strike или Valorant, каде компјутерот лесно црта стотици слики во секунда на помала резолуција.",
+        "Во серијата е и панел од 24,5 инчи со 560 Hz, наменет за е-спорт. Панелите од 24,5, 27 и 31,5 инчи за игри според Samsung Display се првите самосветлечки панели за монитори со сертификатот VESA DisplayHDR True Black 600.",
+        "На 31,5 инчи Samsung Display покажа два различни панела.",
+        "4K со Triple Mode. Според Samsung Display, ова е првата OLED технологија со три избора на резолуција и фреквенција:",
+        "5K за работа. Вториот панел има резолуција 5120 x 2880, околу 14,75 милиони пиксели и густина од 180 пиксели на инч. Тоа е 78 % повеќе пиксели од 4K на иста големина, што значи поостар текст и повеќе простор за прозорци. Ова е прв QD-OLED панел со 5K резолуција, а пазарот го очекува во втората половина на 2027.",
+        "Широкиот панел од 49 инчи има однос 32:9 и резолуција DQHD, што одговара на два монитора од 27 инчи со QHD резолуција еден до друг. Samsung Display го наменува за канцелариска работа, на пример за цртежи и табели.",
+        "Samsung Display го додава и слојот AGLR (Anti-Glare Low Reflection) за помалку рефлексии, во комбинација со филмот QuantumBlack што Samsung Display го разви во март 2026. Колку отсјајот пречи кај OLED екраните и зошто QD-OLED и WOLED се однесуваат различно, објаснивме во QD-OLED наспроти WOLED.",
+        "Samsung Display ги наведе податоците на аналитичката куќа Omdia: испораките на OLED панели за монитори растат од 820.000 во 2023 на очекувани 6,94 милиони во 2027, повеќе од осум пати. Samsung Display во 2026 има удел од околу 72 % на тој пазар.",
+        "Тоа се гледа и во досегашните најави за CES 2027. Пишувавме за MSI RGB Stripe QD-OLED мониторите, за ASUS ROG OLED мониторите и за LG UltraGear 45GX950C. За телевизорите, истата компанија најави QD-OLED панел до 5.200 нити и прва големина од 83 инчи, опишано во Samsung Display: QD-OLED од 5.200 нити.",
+        "Samsung Display не објави кои брендови ќе ги користат новите панели, ниту цени. Порталот SamMobile очекува монитори од Acer, Alienware, AOC, ASUS, Gigabyte, Lenovo, MSI и Samsung, но тоа не е потврдено. Кога таквите монитори ќе стигнат кај македонските продавачи, засега не е познато.",
+        "Ако купуваш монитор во следните месеци:"
+      ]
+    },
+    {
+      "id": "samsung-qn70h-neo-qled-makedonija",
+      "slug": "samsung-qn70h-neo-qled-makedonija",
+      "title": "Samsung QN70H во Македонија: Neo QLED на 60 Hz, без Dolby Vision",
+      "excerpt": "Samsung QN70H е најевтиниот Neo QLED за 2026: 60 Hz, три HDMI на 4K/60 и HDR10+. Кај нас е во 55, 65 и 75 инчи. Што губиш во однос на QN80H.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-12",
+      "publishAt": "2027-01-12 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/samsung-qn70h-neo-qled-makedonija.webp",
+      "imageCaption": "Samsung QN70H Neo QLED, поглед од напред. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.webp",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.jpg",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.jpeg",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.png",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.avif",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.svg",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.jpg.jpg",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.jpeg.jpeg",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.png.png",
+        "/images/novosti/samsung-qn70h-neo-qled-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung QN70H е најпристапниот модел со ознаката Neo QLED во понудата на Samsung за 2026 година. Кај нас се продава во 55, 65 и 75 инчи, во Setec и Нептун, а по цена е под поголемиот брат QN80H. Разликите не се мали: QN70H има екран од 60 Hz наместо 144 Hz, три HDMI приклучоци ограничени на 4K на 60 Hz и, како и сите Samsung телевизори, нема Dolby Vision. Еве што добиваш, што губиш и за кого е разумен избор."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е QN70H"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung го претстави QN70H на 24 март 2026 заедно со другите Neo QLED и Mini LED модели, а во Велика Британија според Which? е во продажба од мај 2026. Доаѓа во шест големини, од 43 до 85 инчи."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Samsung го рекламира со позадинско светло "
+            },
+            {
+              "text": "Quantum Mini LED",
+              "bold": true
+            },
+            {
+              "text": " и 100 % волумен на бои во DCI-P3, сертифициран од VDE. Тестерите на RTINGS, сепак, во описот на својата рецензија го наведуваат како телевизор со "
+            },
+            {
+              "text": "осветлување од рабовите",
+              "bold": true
+            },
+            {
+              "text": " (edge-lit), во пониската средна класа, под QN80H. Тоа е важна разлика: кај осветлувањето од рабовите затемнувањето е многу погрубо отколку кај Mini LED со зони зад целиот екран. Samsung не објавува број на зони за QN70H."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Клучни податоци од спецификацијата на Samsung за Ирска:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " NQ4 AI;"
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " 50/60 Hz, со режимот за игри DLG 120 Hz;"
+              }
+            ],
+            [
+              {
+                "text": "HDMI:",
+                "bold": true
+              },
+              {
+                "text": " три приклучоци, сите до 4K на 60 Hz, со eARC;"
+              }
+            ],
+            [
+              {
+                "text": "HDR:",
+                "bold": true
+              },
+              {
+                "text": " HDR10, HLG и HDR10+ Adaptive, без Dolby Vision;"
+              }
+            ],
+            [
+              {
+                "text": "Систем:",
+                "bold": true
+              },
+              {
+                "text": " Tizen, со седум години нови функции и безбедносни ажурирања најмалку до 31 декември 2031."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-qn70h-neo-qled-makedonija-meni.webp",
+          "alt": "Samsung QN70H на маса во студио за тестирање, со менито за поставки на екранот",
+          "caption": "Samsung QN70H со отворено мени за поставки на Tizen. Фото: RTINGS"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде QN70H попушта во однос на QN80H"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "QN80H, за кој пишувавме во "
+            },
+            {
+              "text": "Samsung QN80H во Македонија",
+              "href": "/novosti/samsung-qn80h-neo-qled-makedonija"
+            },
+            {
+              "text": ", има Mini LED зони зад целиот екран, до 144 Hz, четири HDMI 2.1 приклучоци, FreeSync Premium Pro и Dolby Atmos. QN70H:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Нема природни 120 Hz.",
+                "bold": true
+              },
+              {
+                "text": " Екранот работи на 50 или 60 Hz. Режимот DLG 120 Hz е функција на Samsung за игри што кај другите модели ја постигнува повисоката фреквенција со намалување на резолуцијата."
+              }
+            ],
+            [
+              {
+                "text": "Нема HDMI 2.1 со 4K на 120 Hz.",
+                "bold": true
+              },
+              {
+                "text": " PS5 и Xbox Series X ќе работат на 4K до 60 Hz."
+              }
+            ],
+            [
+              {
+                "text": "VRR е нејасен.",
+                "bold": true
+              },
+              {
+                "text": " Which? наведува VRR за 65-инчниот модел, а Samsung во својата табела не го наведува. ALLM, автоматскиот режим за игри, го има."
+              }
+            ],
+            [
+              {
+                "text": "Звук без Dolby Atmos.",
+                "bold": true
+              },
+              {
+                "text": " Samsung наведува Object Tracking Sound Lite и Q-Symphony со компатибилен soundbar."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во САД разликата во цена беше 400 долари за 65 инчи: QN70H 1.199,99 долари, а QN80H 1.599,99 долари, според ценовникот на Samsung од март 2026."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Потрошувачка"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Samsung, моделот од 75 инчи троши околу "
+            },
+            {
+              "text": "81 W",
+              "bold": true
+            },
+            {
+              "text": " во обичен режим и "
+            },
+            {
+              "text": "112 kWh годишно",
+              "bold": true
+            },
+            {
+              "text": ", а Which? за 65 инчи наведува 77 W. Тоа е слично на другите LED модели со иста големина. Колку тоа чини на сметката за струја, пресметавме во "
+            },
+            {
+              "text": "Колку струја навистина троши твојот телевизор",
+              "href": "/edu/kolku-struja-trosi-televizorot"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/samsung-qn70h-neo-qled-makedonija-zadna-strana.webp",
+          "alt": "Задната страна на Samsung QN70H со приклучоците и ногарките",
+          "caption": "Задната страна на QN70H од 65 инчи, од тестот на Which?. Фото: Which?"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "QN70H во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во каталогот на Display.mk се "
+            },
+            {
+              "text": "Samsung QE55QN70HAUXXH од 55 инчи",
+              "href": "/tv/samsung/qe55qn70hauxxh"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "QE65QN70HAUXXH од 65 инчи",
+              "href": "/tv/samsung/qe65qn70hauxxh"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "QE75QN70HAUXXH од 75 инчи",
+              "href": "/tv/samsung/qe75qn70hauxxh"
+            },
+            {
+              "text": ", во моментот на пишување достапни во Setec и Нептун. Таму се и минатогодишните QN70F модели, па внимавај на буквата пред „AUXXH“: H е модел од 2026, F од 2025."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кому му одговара QN70H:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Гледаш ТВ програма, стриминг и спорт во дневна соба",
+                "bold": true
+              },
+              {
+                "text": ", без конзола. Тука 60 Hz е доволно, а HDR10+ работи на Prime Video."
+              }
+            ],
+            [
+              {
+                "text": "Сакаш Tizen и долга поддршка.",
+                "bold": true
+              },
+              {
+                "text": " Седум години ажурирања се повеќе од просекот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Кога е подобро да доплатиш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Имаш PS5 или Xbox Series X.",
+                "bold": true
+              },
+              {
+                "text": " За 4K на 120 Hz ти треба QN80H или друг модел со HDMI 2.1. Поставките за конзола ги опишавме во "
+              },
+              {
+                "text": "PS5 на телевизор",
+                "href": "/edu/ps5-na-televizor-najdobri-postavki"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Гледаш многу филмови во темна соба.",
+                "bold": true
+              },
+              {
+                "text": " Без вистинско затемнување по зони, црната ќе биде посива. Зошто е тоа важно, прочитај во "
+              },
+              {
+                "text": "OLED или Mini LED",
+                "href": "/edu/oled-ili-mini-led-sto-da-izberes"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Ти треба Dolby Vision.",
+                "bold": true
+              },
+              {
+                "text": " Samsung не го нуди на ниту еден модел, па тогаш погледни кон LG, Sony, TCL или Hisense."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "QN70H е најевтиниот Samsung Neo QLED за 2026, под QN80H."
+              }
+            ],
+            [
+              {
+                "text": "Екранот е 50/60 Hz, а трите HDMI приклучоци се ограничени на 4K на 60 Hz."
+              }
+            ],
+            [
+              {
+                "text": "HDR10+ Adaptive го има, Dolby Vision и Dolby Atmos нема."
+              }
+            ],
+            [
+              {
+                "text": "RTINGS го опишува како телевизор со осветлување од рабовите, иако Samsung го рекламира како Quantum Mini LED."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се продава во 55, 65 и 75 инчи, во Setec и Нептун."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung Ирска — QN70H 75 инчи, спецификации",
+                "href": "https://www.samsung.com/ie/tvs/qled-tv/qn70h-75-inch-neo-qled-4k-mini-led-smart-tv-qe75qn70hauxxu/"
+              }
+            ],
+            [
+              {
+                "text": "Samsung Newsroom US — Samsung expands 2026 TV lineup with refreshed Neo QLED series and new Mini LED TVs",
+                "href": "https://news.samsung.com/us/samsung-expands-2026-tv-lineup-refreshed-neo-qled-series-new-mini-led-tvs/"
+              }
+            ],
+            [
+              {
+                "text": "RTINGS — Samsung QN70H TV Review",
+                "href": "https://www.rtings.com/tv/reviews/samsung/qn70h"
+              }
+            ],
+            [
+              {
+                "text": "Which? — Samsung QE65QN70HAUXXU",
+                "href": "https://www.which.co.uk/reviews/televisions/samsung-qe65qn70hauxxu"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Samsung QN70H е најпристапниот модел со ознаката Neo QLED во понудата на Samsung за 2026 година. Кај нас се продава во 55, 65 и 75 инчи, во Setec и Нептун, а по цена е под поголемиот брат QN80H. Разликите не се мали: QN70H има екран од 60 Hz наместо 144 Hz, три HDMI приклучоци ограничени на 4K на 60 Hz и, како и сите Samsung телевизори, нема Dolby Vision. Еве што добиваш, што губиш и за кого е разумен избор.",
+        "Samsung го претстави QN70H на 24 март 2026 заедно со другите Neo QLED и Mini LED модели, а во Велика Британија според Which? е во продажба од мај 2026. Доаѓа во шест големини, од 43 до 85 инчи.",
+        "Samsung го рекламира со позадинско светло Quantum Mini LED и 100 % волумен на бои во DCI-P3, сертифициран од VDE. Тестерите на RTINGS, сепак, во описот на својата рецензија го наведуваат како телевизор со осветлување од рабовите (edge-lit), во пониската средна класа, под QN80H. Тоа е важна разлика: кај осветлувањето од рабовите затемнувањето е многу погрубо отколку кај Mini LED со зони зад целиот екран. Samsung не објавува број на зони за QN70H.",
+        "Клучни податоци од спецификацијата на Samsung за Ирска:",
+        "QN80H, за кој пишувавме во Samsung QN80H во Македонија, има Mini LED зони зад целиот екран, до 144 Hz, четири HDMI 2.1 приклучоци, FreeSync Premium Pro и Dolby Atmos. QN70H:",
+        "Во САД разликата во цена беше 400 долари за 65 инчи: QN70H 1.199,99 долари, а QN80H 1.599,99 долари, според ценовникот на Samsung од март 2026.",
+        "Според Samsung, моделот од 75 инчи троши околу 81 W во обичен режим и 112 kWh годишно, а Which? за 65 инчи наведува 77 W. Тоа е слично на другите LED модели со иста големина. Колку тоа чини на сметката за струја, пресметавме во Колку струја навистина троши твојот телевизор.",
+        "Во каталогот на Display.mk се Samsung QE55QN70HAUXXH од 55 инчи, QE65QN70HAUXXH од 65 инчи и QE75QN70HAUXXH од 75 инчи, во моментот на пишување достапни во Setec и Нептун. Таму се и минатогодишните QN70F модели, па внимавај на буквата пред „AUXXH“: H е модел од 2026, F од 2025.",
+        "Кому му одговара QN70H:",
+        "Кога е подобро да доплатиш:"
+      ]
+    },
     {
       "id": "asus-rog-oled-monitori-ces-2027",
       "slug": "asus-rog-oled-monitori-ces-2027",
