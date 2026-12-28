@@ -1,9 +1,2129 @@
 {
-  "generatedAt": "2026-12-27T09:03:05.972Z",
+  "generatedAt": "2026-12-28T08:56:29.570Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "philips-pqs9001-100-inchi-makedonija",
+      "slug": "philips-pqs9001-100-inchi-makedonija",
+      "title": "Philips PQS9001 во Македонија: Ambilight QLED од 85 и 100 инчи",
+      "excerpt": "Најголемиот Ambilight телевизор досега, Philips PQS9001 од 100 инчи, се продава и кај нас. Што нуди, што нема и за кого е.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-13",
+      "publishAt": "2027-01-13 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/philips-pqs9001-100-inchi-makedonija.webp",
+      "imageCaption": "Philips PQS9001 „The One“ со Ambilight од три страни. Фото: Philips",
+      "imageCandidates": [
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.webp",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.jpg",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.jpeg",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.png",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.avif",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.svg",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.jpg.jpg",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.jpeg.jpeg",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.png.png",
+        "/images/novosti/philips-pqs9001-100-inchi-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Philips PQS9001, позната и како „The One“, е серијата со која TP Vision во 2026 година го направи најголемиот Ambilight телевизор досега: модел од 100 инчи. Серијата има седум големини, од 43 до 100 инчи, а во македонскиот каталог на Display.mk двете најголеми, 85 и 100 инчи, се појавуваат кај Сетек. Тоа е еден од ретките начини кај нас да дојдеш до екран од 100 инчи со Dolby Vision, но зад големината стои QLED панел без Mini LED. Еве што добиваш и на што да внимаваш."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е PQS9001"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Philips првпат го покажа моделот од 100 инчи во март 2026 на настан во Берлин, а потоа и на саемот IFA во септември. Според Notebookcheck, во продажба во дел од земјите на ЕУ влезе во септември 2026, а холандскиот ID.nl наведува дека 85 и 100 инчи пристигнуваат од октомври."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Основните карактеристики, според Notebookcheck, ID.nl и спецификациите на продавачот Coolblue:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "QLED LCD панел со директно LED осветлување",
+                "bold": true
+              },
+              {
+                "text": ", без Mini LED. Quantum dot (квантни точки) слојот ги збогатува боите, но позадинското светло нема толку ситни зони како кај Mini LED;"
+              }
+            ],
+            [
+              {
+                "text": "4K резолуција",
+                "bold": true
+              },
+              {
+                "text": " и "
+              },
+              {
+                "text": "процесор Philips P5 од седма генерација",
+                "bold": true
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "Ambilight од три страни",
+                "bold": true
+              },
+              {
+                "text": ": лево, десно и горе, без долниот раб;"
+              }
+            ],
+            [
+              {
+                "text": "Dolby Vision, Dolby Vision 2, HDR10, HDR10+ и HLG",
+                "bold": true
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "четири HDMI 2.1 влеза",
+                "bold": true
+              },
+              {
+                "text": " и до "
+              },
+              {
+                "text": "144 Hz",
+                "bold": true
+              },
+              {
+                "text": " за игри;"
+              }
+            ],
+            [
+              {
+                "text": "Titan OS",
+                "bold": true
+              },
+              {
+                "text": " како паметен систем, не Google TV;"
+              }
+            ],
+            [
+              {
+                "text": "Dolby Atmos и DTS:X",
+                "bold": true
+              },
+              {
+                "text": " звук."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако не си сигурен што носи секој HDR формат, разликите ги објаснивме во "
+            },
+            {
+              "text": "HDR10, HDR10+ и Dolby Vision",
+              "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+            },
+            {
+              "text": ". Како работат квантните точки, има во "
+            },
+            {
+              "text": "Quantum Dot објаснет",
+              "href": "/edu/kvantni-tocki-qled-objasnet"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/philips-pqs9001-100-inchi-makedonija-dnevna-soba.webp",
+          "alt": "Philips PQS9001 со вклучен Ambilight во дневна соба навечер",
+          "caption": "Ambilight ја продолжува бојата од екранот на ѕидот зад телевизорот. Фото: Philips"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Колку е голем 100 инчи во пракса"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Моделот од 100 инчи е широк "
+            },
+            {
+              "text": "222,7 cm",
+              "bold": true
+            },
+            {
+              "text": ", висок 127 cm и длабок 8,9 cm без ногарките. Со ногарките тежи околу "
+            },
+            {
+              "text": "46,7 kg",
+              "bold": true
+            },
+            {
+              "text": ". За ѕид бара носач по стандардот "
+            },
+            {
+              "text": "VESA 600 x 500 mm",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да се одлучиш, измери го ѕидот и растојанието од каучот. За ваков екран ти треба значително подалечно седење отколку за 65 инчи; пресметката по растојание ја имаш во "
+            },
+            {
+              "text": "Колкав телевизор ти треба",
+              "href": "/edu/kolkav-televizor-za-tvojata-soba"
+            },
+            {
+              "text": ". Внимавај и на вратите и ходникот: кутијата за 100 инчи е подолга од два метра, а телевизорот го носат најмалку двајца."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што нуди Ambilight и AmbiScape"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ambilight се LED светилки на задната страна што ја пренесуваат бојата од работ на сликата на ѕидот. Кај PQS9001 светлото е од три страни."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Новото во 2026 е "
+            },
+            {
+              "text": "AmbiScape",
+              "bold": true
+            },
+            {
+              "text": ": ефектот се проширува на паметни светилки во собата. Според ID.nl, телевизорот засега работи со најмногу "
+            },
+            {
+              "text": "четири светилки",
+              "bold": true
+            },
+            {
+              "text": " преку Matter преку Wi-Fi, а Notebookcheck наведува поддршка за Philips Hue, IKEA и WiZ. Поддршката за Matter преку Thread е најавена прво за моделите од 2027, а подоцна и за телевизорите од 2026."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/philips-pqs9001-100-inchi-makedonija-ambiscape.webp",
+          "alt": "Паметна LED лента околу рамка на врата, обоена во ритамот на AmbiScape",
+          "caption": "AmbiScape ги бои и паметните светилки во собата, не само ѕидот зад телевизорот. Фото: Philips"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде се слабостите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најважното ограничување е позадинското осветлување. Notebookcheck пишува дека PQS9001 користи директно LED светло наместо Mini LED, а тестерот на Coolblue наведува дека моделот "
+            },
+            {
+              "text": "нема локално затемнување",
+              "bold": true
+            },
+            {
+              "text": " и има тесен агол на гледање. Тоа значи посиви црни површини во темни сцени и послаб контраст во однос на Mini LED модели во слична класа. Зошто ова е важно, објаснивме во "
+            },
+            {
+              "text": "OLED или Mini LED",
+              "href": "/edu/oled-ili-mini-led-sto-da-izberes"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Втората работа е паметниот систем. Titan OS ги има најпознатите апликации, но е помалку распространет од Google TV, па пред купување провери дали ги има апликациите што ги користиш секој ден. Philips од 2026 го користи Titan OS во целата понуда, за што пишувавме и во текстот за "
+            },
+            {
+              "text": "Philips OLED811",
+              "href": "/novosti/philips-oled811-2026-titan-os"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Coolblue за моделот од 100 инчи наведува и енергетска класа "
+            },
+            {
+              "text": "F",
+              "bold": true
+            },
+            {
+              "text": ". Колку тоа значи на сметката за струја, пресметај според "
+            },
+            {
+              "text": "Колку струја троши телевизорот",
+              "href": "/edu/kolku-struja-trosi-televizorot"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во каталогот на Display.mk двата најголеми модели се наведени кај Сетек:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Philips 100PQS9001 од 100 инчи",
+                "href": "/tv/philips/100pqs9001"
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "Philips 85PQS9001 од 85 инчи",
+                "href": "/tv/philips/85pqs9001"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Помалите големини на PQS9001 засега ги нема во нашиот каталог. По класа, ова е голем екран по цена пониска од Mini LED и OLED модели со слична дијагонала, а не врвен модел по квалитет на слика."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред купување:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Сакаш најголем можен екран со Ambilight?",
+                "bold": true
+              },
+              {
+                "text": " PQS9001 од 100 инчи е единствената таква опција на Philips."
+              }
+            ],
+            [
+              {
+                "text": "Гледаш многу филмови во темна соба?",
+                "bold": true
+              },
+              {
+                "text": " Размисли за Mini LED модел со локално затемнување, дури и ако е помал."
+              }
+            ],
+            [
+              {
+                "text": "Играш на конзола?",
+                "bold": true
+              },
+              {
+                "text": " Четирите HDMI 2.1 влеза и 144 Hz се добра основа."
+              }
+            ],
+            [
+              {
+                "text": "Провери го просторот",
+                "bold": true
+              },
+              {
+                "text": ": ширина од 222,7 cm, носач VESA 600 x 500 mm и пристап до приклучоците."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Philips PQS9001 е Ambilight QLED серија од 43 до 100 инчи; моделот од 100 инчи е најголемиот Ambilight досега."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас 85 и 100 инчи се наведени кај Сетек."
+              }
+            ],
+            [
+              {
+                "text": "Нуди Dolby Vision 2, HDR10+, четири HDMI 2.1 влеза и до 144 Hz за игри."
+              }
+            ],
+            [
+              {
+                "text": "Нема Mini LED ни локално затемнување, па контрастот во темни сцени е послаб."
+              }
+            ],
+            [
+              {
+                "text": "Работи на Titan OS, не на Google TV."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Notebookcheck — Philips' first 100-inch Ambilight TV already sells for about half its list price",
+                "href": "https://www.notebookcheck.net/Philips-first-100-inch-Ambilight-TV-already-sells-for-about-half-its-list-price.1450484.0.html"
+              }
+            ],
+            [
+              {
+                "text": "ID.nl — Philips komt met gigantische 100-inch tv en breidt Ambilight verder uit",
+                "href": "https://id.nl/huis-en-entertainment/beeld-en-geluid/tv/philips-komt-met-gigantische-100inch-tv-en-breidt-ambilight-verder-uit"
+              }
+            ],
+            [
+              {
+                "text": "Coolblue — Philips Ambilight 100\" PQS9001 (2026)",
+                "href": "https://www.coolblue.nl/en/product/981665/philips-ambilight-100-pqs9001-2026.html"
+              }
+            ],
+            [
+              {
+                "text": "Digitec — Philips 100PQS9001/12",
+                "href": "https://www.digitec.ch/en/s1/product/philips-100pqs900112-100-qled-4k-2026-tv-72049081"
+              }
+            ],
+            [
+              {
+                "text": "Choose.tv — Philips Ambilight will expand to more lamps",
+                "href": "https://www.choose.tv/us/news/philips-ambilight-will-expand-to-more-lamps-ambi-scape-will-get-matter-over-thread_DNJ"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Philips PQS9001, позната и како „The One“, е серијата со која TP Vision во 2026 година го направи најголемиот Ambilight телевизор досега: модел од 100 инчи. Серијата има седум големини, од 43 до 100 инчи, а во македонскиот каталог на Display.mk двете најголеми, 85 и 100 инчи, се појавуваат кај Сетек. Тоа е еден од ретките начини кај нас да дојдеш до екран од 100 инчи со Dolby Vision, но зад големината стои QLED панел без Mini LED. Еве што добиваш и на што да внимаваш.",
+        "Philips првпат го покажа моделот од 100 инчи во март 2026 на настан во Берлин, а потоа и на саемот IFA во септември. Според Notebookcheck, во продажба во дел од земјите на ЕУ влезе во септември 2026, а холандскиот ID.nl наведува дека 85 и 100 инчи пристигнуваат од октомври.",
+        "Основните карактеристики, според Notebookcheck, ID.nl и спецификациите на продавачот Coolblue:",
+        "Ако не си сигурен што носи секој HDR формат, разликите ги објаснивме во HDR10, HDR10+ и Dolby Vision. Како работат квантните точки, има во Quantum Dot објаснет.",
+        "Моделот од 100 инчи е широк 222,7 cm, висок 127 cm и длабок 8,9 cm без ногарките. Со ногарките тежи околу 46,7 kg. За ѕид бара носач по стандардот VESA 600 x 500 mm.",
+        "Пред да се одлучиш, измери го ѕидот и растојанието од каучот. За ваков екран ти треба значително подалечно седење отколку за 65 инчи; пресметката по растојание ја имаш во Колкав телевизор ти треба. Внимавај и на вратите и ходникот: кутијата за 100 инчи е подолга од два метра, а телевизорот го носат најмалку двајца.",
+        "Ambilight се LED светилки на задната страна што ја пренесуваат бојата од работ на сликата на ѕидот. Кај PQS9001 светлото е од три страни.",
+        "Новото во 2026 е AmbiScape: ефектот се проширува на паметни светилки во собата. Според ID.nl, телевизорот засега работи со најмногу четири светилки преку Matter преку Wi-Fi, а Notebookcheck наведува поддршка за Philips Hue, IKEA и WiZ. Поддршката за Matter преку Thread е најавена прво за моделите од 2027, а подоцна и за телевизорите од 2026.",
+        "Најважното ограничување е позадинското осветлување. Notebookcheck пишува дека PQS9001 користи директно LED светло наместо Mini LED, а тестерот на Coolblue наведува дека моделот нема локално затемнување и има тесен агол на гледање. Тоа значи посиви црни површини во темни сцени и послаб контраст во однос на Mini LED модели во слична класа. Зошто ова е важно, објаснивме во OLED или Mini LED.",
+        "Втората работа е паметниот систем. Titan OS ги има најпознатите апликации, но е помалку распространет од Google TV, па пред купување провери дали ги има апликациите што ги користиш секој ден. Philips од 2026 го користи Titan OS во целата понуда, за што пишувавме и во текстот за Philips OLED811.",
+        "Coolblue за моделот од 100 инчи наведува и енергетска класа F. Колку тоа значи на сметката за струја, пресметај според Колку струја троши телевизорот.",
+        "Во каталогот на Display.mk двата најголеми модели се наведени кај Сетек:",
+        "Помалите големини на PQS9001 засега ги нема во нашиот каталог. По класа, ова е голем екран по цена пониска од Mini LED и OLED модели со слична дијагонала, а не врвен модел по квалитет на слика.",
+        "Пред купување:"
+      ]
+    },
+    {
+      "id": "proektori-ces-2027-hisense-xgimi-aurzen",
+      "slug": "proektori-ces-2027-hisense-xgimi-aurzen",
+      "title": "Проектори пред CES 2027: Hisense, XGIMI и Aurzen",
+      "excerpt": "Пред CES 2027 Hisense најави нови ласерски проектори, XGIMI отвори нарачки за AURA 3, а Aurzen носи џебен проектор што се преклопува.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-13",
+      "publishAt": "2027-01-13 11:00",
+      "readTime": 5,
+      "image": "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.webp",
+      "imageCaption": "XGIMI AURA 3, ласерски проектор со ултра краток фрлач. Фото: XGIMI",
+      "imageCandidates": [
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.webp",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.jpg",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.jpeg",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.png",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.avif",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.svg",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.jpg.jpg",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.jpeg.jpeg",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.png.png",
+        "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Големите телевизори добиваат најмногу простор пред саемот CES 2027, но и производителите на проектори ги покажаа првите карти. Hisense во декември 2026 најави нова генерација ласерски проектори за Лас Вегас, XGIMI во САД отвори нарачки за проекторите AURA 3, а Aurzen ќе го прикаже џебниот ZIP Pro, награден уште пред саемот. CES 2027 се одржува од 6 до 9 јануари 2027. Еве што е потврдено и што од тоа е важно ако размислуваш за проектор наместо телевизор."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Hisense: нова генерација ласерски проектори"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Hisense во соопштение од 10 декември 2026 наведе дека на CES 2027 ќе ја претстави следната генерација на своите ласерски проектори. Модели, спецификации и цени не се објавени."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во истото соопштение Hisense се повикува на податоци од аналитичката куќа Omdia: во 2025 година компанијата е прва во светот по испорачани ласерски телевизори седма година по ред, со удел од "
+            },
+            {
+              "text": "70,3 %",
+              "bold": true
+            },
+            {
+              "text": ". Ласерски телевизор е проектор со ултра краток фрлач (UST), што стои на неколку сантиметри од ѕидот или од специјално платно и дава многу голема слика без телевизор на ѕидот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Сегашните модели C3 Ultra Max и PX4 Pro користат три ласери, црвен, зелен и син (RGB), и според Hisense покриваат "
+            },
+            {
+              "text": "118 % од просторот на бои BT.2020",
+              "bold": true
+            },
+            {
+              "text": ". PX4 Pro, кој во САД се продава од јули 2026, е проектор со ултра краток фрлач од "
+            },
+            {
+              "text": "3.500 ANSI лумени",
+              "bold": true
+            },
+            {
+              "text": ", однос на фрлање 0,2:1 и слика од 80 до 200 инчи, според Projector1."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Projector1 на 22 декември 2026, повикувајќи се на кинеската страница PjTime, пренесе дека Hisense во јануари ќе објави нови проектори со три ласери. Hisense тоа сè уште официјално не го потврдил."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen-c3-ultra-max.webp",
+          "alt": "Рекламна графика на Hisense за проекторот C3 Ultra Max со наградите од 2026",
+          "caption": "Hisense C3 Ultra Max, еден од сегашните ласерски проектори на Hisense. Фото: Hisense"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "XGIMI AURA 3: нарачки во САД, испорака кон крајот на март"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "XGIMI ги стави двата нови проектори со ултра краток фрлач, "
+            },
+            {
+              "text": "AURA 3 Pro",
+              "bold": true
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "AURA 3 Max",
+              "bold": true
+            },
+            {
+              "text": ", во својата американска онлајн-продавница. Според Projector1, листингот стана јавен на 14 декември 2026, а испораките се очекуваат "
+            },
+            {
+              "text": "кон крајот на март 2027",
+              "bold": true
+            },
+            {
+              "text": ". Засега станува збор само за САД."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Податоците што XGIMI ги наведува:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "три ласери (RGB)",
+                "bold": true
+              },
+              {
+                "text": " и 4K слика со поместување на пикселите на DLP чип од 0,47 инчи;"
+              }
+            ],
+            [
+              {
+                "text": "5.700 ISO лумени",
+                "bold": true
+              },
+              {
+                "text": " кај Max и "
+              },
+              {
+                "text": "4.100 ISO лумени",
+                "bold": true
+              },
+              {
+                "text": " кај Pro. ISO и ANSI лумените не се споредуваат директно, па овие бројки не ги ставај рамо до рамо со бројките на Hisense;"
+              }
+            ],
+            [
+              {
+                "text": "однос на фрлање "
+              },
+              {
+                "text": "0,163:1",
+                "bold": true
+              },
+              {
+                "text": ": слика од 120 инчи од околу 20 cm оддалеченост од ѕидот;"
+              }
+            ],
+            [
+              {
+                "text": "110 % од BT.2020",
+                "bold": true
+              },
+              {
+                "text": ", Dolby Vision, HDR10+ и Google TV."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "XGIMI на CES ќе покаже и нешто сосема различно: ласерски гравер MakeZen со вграден проектор што ја покажува позицијата на цртежот, според Tom's Hardware. Тоа не е уред за гледање филмови."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/proektori-ces-2027-hisense-xgimi-aurzen-zip-pro.webp",
+          "alt": "Aurzen ZIP Pro, преклопен џебен проектор на бела позадина",
+          "caption": "Aurzen ZIP Pro, џебен Full HD проектор што се преклопува на три дела. Фото: Aurzen"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Aurzen ZIP Pro: награда пред саемот"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Aurzen во соопштение од 23 декември 2026 го најави својот штанд на CES 2027. Главниот производ е "
+            },
+            {
+              "text": "ZIP Pro",
+              "bold": true
+            },
+            {
+              "text": ", кој Aurzen го опишува како прв џебен Full HD проектор што се преклопува на три дела. Моделот е добитник на признанието CES Innovation Awards 2027."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според Projector1, ZIP Pro има DLP чип со природна Full HD резолуција, батерија од "
+            },
+            {
+              "text": "38 Wh",
+              "bold": true
+            },
+            {
+              "text": ", до "
+            },
+            {
+              "text": "2,5 часа",
+              "bold": true
+            },
+            {
+              "text": " работа и автоматски фокус. Кинеската PjTime наведува "
+            },
+            {
+              "text": "200 ANSI лумени",
+              "bold": true
+            },
+            {
+              "text": ". Тоа е доволно за затемнета соба, но не и за дневна светлина."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Aurzen на саемот ќе ги покаже и проекторите со вграден Roku TV, меѓу кои EAZZE E1R и D1R. Моделот D1R е наведен и на Amazon во Германија."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Една европска новост: LG CineBeam AI HU925V"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Додека моделите од CES засега се за американскиот пазар, LG во декември 2026 го стави во продажба во Шпанија проекторот со ултра краток фрлач "
+            },
+            {
+              "text": "CineBeam AI HU925V",
+              "bold": true
+            },
+            {
+              "text": ". Според Projector1, нуди "
+            },
+            {
+              "text": "3.000 ANSI лумени",
+              "bold": true
+            },
+            {
+              "text": ", слика од 90 до 120 инчи и webOS 26, но поддржува само HDR10 и HLG, без Dolby Vision. Моделот е наведен и на германската страница на LG."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Каталогот на Display.mk ги следи телевизорите, не проекторите, па за моделите од овој текст немаме податоци од македонските продавачи. Во моментот на пишување, 28 декември 2026, ниту еден од нив не е потврден кај нас."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да избереш проектор наместо голем телевизор:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Светлото во собата е пресудно.",
+                "bold": true
+              },
+              {
+                "text": " Проекторот бара затемнување многу повеќе од телевизорот. Ако гледаш преку ден, види што е важно во "
+              },
+              {
+                "text": "Телевизор за светла соба",
+                "href": "/edu/televizor-za-svetla-soba"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Спореди со големите телевизори.",
+                "bold": true
+              },
+              {
+                "text": " Екраните од 100 и повеќе инчи веќе не се реткост: "
+              },
+              {
+                "text": "Philips PQS9001 од 100 инчи",
+                "href": "/novosti/philips-pqs9001-100-inchi-makedonija"
+              },
+              {
+                "text": " се продава кај нас, а TCL на CES носи "
+              },
+              {
+                "text": "SQD-Mini LED од 115 инчи",
+                "href": "/novosti/tcl-115-sqd-mini-led-ces-2027"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Внимавај на лумените.",
+                "bold": true
+              },
+              {
+                "text": " ANSI и ISO лумени се различни мерки; спореди само бројки во иста мерка."
+              }
+            ],
+            [
+              {
+                "text": "Почекај ги европските цени.",
+                "bold": true
+              },
+              {
+                "text": " Податоците од CES ќе бидат појасни по 9 јануари 2027."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "CES 2027 се одржува од 6 до 9 јануари 2027 во Лас Вегас."
+              }
+            ],
+            [
+              {
+                "text": "Hisense најави нова генерација ласерски проектори, без објавени модели."
+              }
+            ],
+            [
+              {
+                "text": "XGIMI AURA 3 Pro и Max се во нарачка во САД, со испорака кон крајот на март 2027."
+              }
+            ],
+            [
+              {
+                "text": "Aurzen ZIP Pro е џебен Full HD проектор со батерија и награда CES Innovation Awards 2027."
+              }
+            ],
+            [
+              {
+                "text": "Ниту еден од овие модели засега не е потврден кај македонските продавачи."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "PR Newswire — Hisense Strengthens Leadership in Laser Projection with Broad Industry Recognition",
+                "href": "https://www.prnewswire.com/news-releases/hisense-strengthens-leadership-in-laser-projection-with-broad-industry-recognition-302961719.html"
+              }
+            ],
+            [
+              {
+                "text": "Projector1 — CES 2027 Projector Preview: What Hisense, XGIMI, Aurzen and Magcubic Have Shown Before Las Vegas",
+                "href": "https://www.projector1.com/ces-2027-projector-preview/"
+              }
+            ],
+            [
+              {
+                "text": "Projector1 — XGIMI AURA 3 pre-orders",
+                "href": "https://www.projector1.com/xgimi-aura-3-pre-orders-2499-2999-late-march/"
+              }
+            ],
+            [
+              {
+                "text": "Projector1 — Hisense PX4 Pro goes on sale",
+                "href": "https://www.projector1.com/hisense-px4-pro-goes-on-sale-at-3999-with-3500-lumens-and-no-google-tv/"
+              }
+            ],
+            [
+              {
+                "text": "Projector1 — LG CineBeam AI HU925V in Spain",
+                "href": "https://www.projector1.com/lg-cinebeam-ai-hu925v-spain-price-ust-projector/"
+              }
+            ],
+            [
+              {
+                "text": "PR Newswire — Aurzen to \"Unfold What's Next\" at CES 2027",
+                "href": "https://www.prnewswire.com/news-releases/aurzen-to-unfold-whats-next-at-ces-2027-302973272.html"
+              }
+            ],
+            [
+              {
+                "text": "Tom's Hardware — XGIMI built a laser engraver with a projector inside",
+                "href": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Големите телевизори добиваат најмногу простор пред саемот CES 2027, но и производителите на проектори ги покажаа првите карти. Hisense во декември 2026 најави нова генерација ласерски проектори за Лас Вегас, XGIMI во САД отвори нарачки за проекторите AURA 3, а Aurzen ќе го прикаже џебниот ZIP Pro, награден уште пред саемот. CES 2027 се одржува од 6 до 9 јануари 2027. Еве што е потврдено и што од тоа е важно ако размислуваш за проектор наместо телевизор.",
+        "Hisense во соопштение од 10 декември 2026 наведе дека на CES 2027 ќе ја претстави следната генерација на своите ласерски проектори. Модели, спецификации и цени не се објавени.",
+        "Во истото соопштение Hisense се повикува на податоци од аналитичката куќа Omdia: во 2025 година компанијата е прва во светот по испорачани ласерски телевизори седма година по ред, со удел од 70,3 %. Ласерски телевизор е проектор со ултра краток фрлач (UST), што стои на неколку сантиметри од ѕидот или од специјално платно и дава многу голема слика без телевизор на ѕидот.",
+        "Сегашните модели C3 Ultra Max и PX4 Pro користат три ласери, црвен, зелен и син (RGB), и според Hisense покриваат 118 % од просторот на бои BT.2020. PX4 Pro, кој во САД се продава од јули 2026, е проектор со ултра краток фрлач од 3.500 ANSI лумени, однос на фрлање 0,2:1 и слика од 80 до 200 инчи, според Projector1.",
+        "Projector1 на 22 декември 2026, повикувајќи се на кинеската страница PjTime, пренесе дека Hisense во јануари ќе објави нови проектори со три ласери. Hisense тоа сè уште официјално не го потврдил.",
+        "XGIMI ги стави двата нови проектори со ултра краток фрлач, AURA 3 Pro и AURA 3 Max, во својата американска онлајн-продавница. Според Projector1, листингот стана јавен на 14 декември 2026, а испораките се очекуваат кон крајот на март 2027. Засега станува збор само за САД.",
+        "Податоците што XGIMI ги наведува:",
+        "XGIMI на CES ќе покаже и нешто сосема различно: ласерски гравер MakeZen со вграден проектор што ја покажува позицијата на цртежот, според Tom's Hardware. Тоа не е уред за гледање филмови.",
+        "Aurzen во соопштение од 23 декември 2026 го најави својот штанд на CES 2027. Главниот производ е ZIP Pro, кој Aurzen го опишува како прв џебен Full HD проектор што се преклопува на три дела. Моделот е добитник на признанието CES Innovation Awards 2027.",
+        "Според Projector1, ZIP Pro има DLP чип со природна Full HD резолуција, батерија од 38 Wh, до 2,5 часа работа и автоматски фокус. Кинеската PjTime наведува 200 ANSI лумени. Тоа е доволно за затемнета соба, но не и за дневна светлина.",
+        "Aurzen на саемот ќе ги покаже и проекторите со вграден Roku TV, меѓу кои EAZZE E1R и D1R. Моделот D1R е наведен и на Amazon во Германија.",
+        "Додека моделите од CES засега се за американскиот пазар, LG во декември 2026 го стави во продажба во Шпанија проекторот со ултра краток фрлач CineBeam AI HU925V. Според Projector1, нуди 3.000 ANSI лумени, слика од 90 до 120 инчи и webOS 26, но поддржува само HDR10 и HLG, без Dolby Vision. Моделот е наведен и на германската страница на LG.",
+        "Каталогот на Display.mk ги следи телевизорите, не проекторите, па за моделите од овој текст немаме податоци од македонските продавачи. Во моментот на пишување, 28 декември 2026, ниту еден од нив не е потврден кај нас.",
+        "Пред да избереш проектор наместо голем телевизор:"
+      ]
+    },
+    {
+      "id": "sylvox-ces-2027-nadvoreshni-televizori",
+      "slug": "sylvox-ces-2027-nadvoreshni-televizori",
+      "title": "Sylvox на CES 2027: телевизори за двор и ТВ за итни случаи",
+      "excerpt": "Sylvox, бренд за надворешни телевизори, на CES 2027 носи преносен ТВ без интернет за итни случаи, екран од 15,6 инчи и светло за двор.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-13",
+      "publishAt": "2027-01-13 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.webp",
+      "imageCaption": "Најава на Sylvox за штандот на CES 2027 со макета на двор со надворешни телевизори. Фото: Sylvox",
+      "imageCandidates": [
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.webp",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.jpg",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.jpeg",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.png",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.avif",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.svg",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.jpg.jpg",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.jpeg.jpeg",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.png.png",
+        "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Американскиот бренд Sylvox, познат по телевизори наменети за двор, тераса и базен, на 22 декември 2026 ја објави својата понуда за саемот CES 2027. Наместо уште еден поголем екран, главната новост е "
+            },
+            {
+              "text": "ReadyBox",
+              "bold": true
+            },
+            {
+              "text": ", преносен телевизор што прима земен сигнал без интернет и служи како резервна батерија за телефон во итни случаи. Покрај него, Sylvox носи преносен екран од 15,6 инчи, светло што се усогласува со сликата и апликации за управување. Еве што е најавено и што од тоа е важно за некој што размислува за телевизор надвор."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што Sylvox носи на CES 2027"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sylvox ќе биде на штандот "
+            },
+            {
+              "text": "51923",
+              "bold": true
+            },
+            {
+              "text": " во Venetian Expo во Лас Вегас, од "
+            },
+            {
+              "text": "6 до 9 јануари 2027",
+              "bold": true
+            },
+            {
+              "text": ". Според соопштението и Residential Systems, најавени се:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "ReadyBox",
+                "bold": true
+              },
+              {
+                "text": ", преносен телевизор за итни случаи. Прима дигитален земен ТВ сигнал и радио без интернет, за да можеш да ги следиш локалните вести кога нема струја или мрежа, а може да полни и телефон. Почетокот на продажбата е закажан за "
+              },
+              {
+                "text": "25 јануари 2027",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Livo",
+                "bold": true
+              },
+              {
+                "text": ", преносен паметен екран од "
+              },
+              {
+                "text": "15,6 инчи",
+                "bold": true
+              },
+              {
+                "text": " со Full HD резолуција, вградена батерија и екран на допир. Има заштита "
+              },
+              {
+                "text": "IP65",
+                "bold": true
+              },
+              {
+                "text": " од прашина и вода и може да стои на маса или на ѕид."
+              }
+            ],
+            [
+              {
+                "text": "PlayGlow",
+                "bold": true
+              },
+              {
+                "text": ", светло за двор што ги следи боите на екранот за помалку од "
+              },
+              {
+                "text": "100 милисекунди",
+                "bold": true
+              },
+              {
+                "text": " и реагира на звукот. Заштитата е "
+              },
+              {
+                "text": "IP66",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "SylvoxMate",
+                "bold": true
+              },
+              {
+                "text": ", апликација за телефон за управување со надворешните телевизори Sylvox и со PlayGlow."
+              }
+            ],
+            [
+              {
+                "text": "Hublish",
+                "bold": true
+              },
+              {
+                "text": ", апликација за Google TV што надворешните телевизори ги претвора во дигитални табли за менија и реклами во угостителски објекти."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "На штандот Sylvox ќе има и игри на надворешен телевизор од "
+            },
+            {
+              "text": "110 инчи",
+              "bold": true
+            },
+            {
+              "text": " и демонстрација со вода што тече преку екран што работи."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori-dvor.webp",
+          "alt": "Жена си игра со куче во двор, а зад неа надворешен телевизор Sylvox на подвижен држач",
+          "caption": "Надворешен телевизор Sylvox на подвижен држач во двор. Фото: Sylvox"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е посебно кај надворешните телевизори"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Обичниот телевизор не е направен за надвор. Влагата, прашината, сонцето и температурните разлики го скратуваат неговиот век, а под дневна светлина сликата едвај се гледа. Надворешните модели затоа имаат две карактеристики што кај домашните ретко се наведуваат:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Ознака IP за заштита.",
+                "bold": true
+              },
+              {
+                "text": " Првата цифра е заштитата од прашина, а втората од вода. IP65 значи целосна заштита од прашина и заштита од млаз вода. Моделите на Sylvox од претходната година имаа куќиште со IP56, според Tom's Guide."
+              }
+            ],
+            [
+              {
+                "text": "Многу висока осветленост.",
+                "bold": true
+              },
+              {
+                "text": " Надворешната серија Frameless што Sylvox ја покажа на CES 2026 има од "
+              },
+              {
+                "text": "1.000 до 2.000 нити",
+                "bold": true
+              },
+              {
+                "text": " и антирефлексен екран, според Tom's Guide. Тоа е повеќе од просекот кај домашните телевизори, бидејќи сликата треба да се гледа и на сонце."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Истата серија имаше 60 Hz, HDR10 и Dolby Atmos, но не и Dolby Vision ни HDR10+. Надворешните модели обично заостануваат зад домашните по квалитет на сликата во темна соба, бидејќи се градени за светлина, а не за филмски вечери. Зошто осветленоста е толку важна при силна светлина, објаснивме во "
+            },
+            {
+              "text": "Телевизор за светла соба",
+              "href": "/edu/televizor-za-svetla-soba"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/sylvox-ces-2027-nadvoreshni-televizori-ekran.webp",
+          "alt": "Надворешен телевизор Sylvox со пејзаж од кањон на екранот",
+          "caption": "Надворешните телевизори на Sylvox се рекламираат со осветленост до 2.000 нити. Фото: Sylvox"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Дали ReadyBox би работел кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тоа засега не е јасно. Ниту соопштението ниту Residential Systems не наведуваат кој стандард за земен сигнал го користи ReadyBox. Во САД се користи стандардот ATSC, а кај нас и во остатокот од Европа земната телевизија користи стандарди од семејството DVB-T. Уред направен само за американскиот пазар тука не би фатил ниту еден канал. Пред евентуално купување од странство, провери дали во спецификациите стои DVB-T2."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Исто важи и за другите производи: Sylvox ги продава главно во САД, преку Amazon, Best Buy, Target и сопствената продавница. Во каталогот на Display.mk Sylvox нема модели, а во моментот на пишување, 28 декември 2026, не најдовме македонски продавач што ги нуди."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за купувачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако размислуваш за телевизор на тераса, двор или во угостителски објект, имај ги на ум овие работи:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Обичен телевизор надвор не е добро решение.",
+                "bold": true
+              },
+              {
+                "text": " Влагата и сонцето го скратуваат векот, а пред тоа провери дали гаранцијата воопшто покрива употреба надвор."
+              }
+            ],
+            [
+              {
+                "text": "Барај ознака IP",
+                "bold": true
+              },
+              {
+                "text": " и податок за работна температура, особено ако телевизорот ќе остане надвор и во зима."
+              }
+            ],
+            [
+              {
+                "text": "Осветленоста е пресудна.",
+                "bold": true
+              },
+              {
+                "text": " Под отворено небо ти треба многу посветол екран отколку во дневна соба."
+              }
+            ],
+            [
+              {
+                "text": "Заштити го од пренапон.",
+                "bold": true
+              },
+              {
+                "text": " Надворешните инсталации се поизложени на грмотевици; совети има во "
+              },
+              {
+                "text": "Пренапонска заштита",
+                "href": "/edu/prenaponska-zastita-televizor"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Планирај го монтирањето.",
+                "bold": true
+              },
+              {
+                "text": " Носачот, каблите и штекерот треба да бидат за надвор; основните правила ги објаснивме во "
+              },
+              {
+                "text": "Како да го монтираш телевизорот на ѕид",
+                "href": "/edu/montiranje-televizor-na-zid"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Sylvox на CES 2027, од 6 до 9 јануари, носи преносен телевизор за итни случаи ReadyBox."
+              }
+            ],
+            [
+              {
+                "text": "ReadyBox прима земен ТВ сигнал и радио без интернет и полни телефон; продажбата е закажана за 25 јануари 2027."
+              }
+            ],
+            [
+              {
+                "text": "Livo е преносен екран од 15,6 инчи со батерија и заштита IP65."
+              }
+            ],
+            [
+              {
+                "text": "Надворешните телевизори на Sylvox нудат од 1.000 до 2.000 нити и заштита од вода и прашина."
+              }
+            ],
+            [
+              {
+                "text": "Не е потврдено дали ReadyBox работи со европскиот стандард DVB-T2; Sylvox не се продава кај нас."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "PR Newswire — Sylvox Expands the Role of Television at CES 2027",
+                "href": "https://www.prnewswire.com/news-releases/sylvox-expands-the-role-of-television-at-ces-2027-from-backyard-entertainment-to-emergency-preparedness-302973616.html"
+              }
+            ],
+            [
+              {
+                "text": "Residential Systems — Sylvox offers backyard entertainment and emergency preparedness products at CES 2027",
+                "href": "https://www.residentialsystems.com/technology/video/sylvox-offers-backyard-entertainment-and-emergency-preparedness-products-at-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "AndroidGuys — Sylvox expands the role of television at CES 2027",
+                "href": "https://androidguys.com/news/sylvox-expands-the-role-of-television-at-ces-2027-from-backyard-entertainment-to-emergency-preparedness/"
+              }
+            ],
+            [
+              {
+                "text": "Tom's Guide — Sylvox launches new frameless outdoor TV at CES 2026",
+                "href": "https://www.tomsguide.com/tvs/sylvox-launches-new-frameless-outdoor-tv-with-screen-first-look-at-ces-2026"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Американскиот бренд Sylvox, познат по телевизори наменети за двор, тераса и базен, на 22 декември 2026 ја објави својата понуда за саемот CES 2027. Наместо уште еден поголем екран, главната новост е ReadyBox, преносен телевизор што прима земен сигнал без интернет и служи како резервна батерија за телефон во итни случаи. Покрај него, Sylvox носи преносен екран од 15,6 инчи, светло што се усогласува со сликата и апликации за управување. Еве што е најавено и што од тоа е важно за некој што размислува за телевизор надвор.",
+        "Sylvox ќе биде на штандот 51923 во Venetian Expo во Лас Вегас, од 6 до 9 јануари 2027. Според соопштението и Residential Systems, најавени се:",
+        "На штандот Sylvox ќе има и игри на надворешен телевизор од 110 инчи и демонстрација со вода што тече преку екран што работи.",
+        "Обичниот телевизор не е направен за надвор. Влагата, прашината, сонцето и температурните разлики го скратуваат неговиот век, а под дневна светлина сликата едвај се гледа. Надворешните модели затоа имаат две карактеристики што кај домашните ретко се наведуваат:",
+        "Истата серија имаше 60 Hz, HDR10 и Dolby Atmos, но не и Dolby Vision ни HDR10+. Надворешните модели обично заостануваат зад домашните по квалитет на сликата во темна соба, бидејќи се градени за светлина, а не за филмски вечери. Зошто осветленоста е толку важна при силна светлина, објаснивме во Телевизор за светла соба.",
+        "Тоа засега не е јасно. Ниту соопштението ниту Residential Systems не наведуваат кој стандард за земен сигнал го користи ReadyBox. Во САД се користи стандардот ATSC, а кај нас и во остатокот од Европа земната телевизија користи стандарди од семејството DVB-T. Уред направен само за американскиот пазар тука не би фатил ниту еден канал. Пред евентуално купување од странство, провери дали во спецификациите стои DVB-T2.",
+        "Исто важи и за другите производи: Sylvox ги продава главно во САД, преку Amazon, Best Buy, Target и сопствената продавница. Во каталогот на Display.mk Sylvox нема модели, а во моментот на пишување, 28 декември 2026, не најдовме македонски продавач што ги нуди.",
+        "Ако размислуваш за телевизор на тераса, двор или во угостителски објект, имај ги на ум овие работи:"
+      ]
+    },
+    {
+      "id": "tcl-c7l-sqd-mini-led-makedonija",
+      "slug": "tcl-c7l-sqd-mini-led-makedonija",
+      "title": "TCL C7L во Македонија: SQD-Mini LED со 144 Hz и Bang & Olufsen",
+      "excerpt": "TCL C7L е SQD-Mini LED телевизор со 144 Hz, Dolby Vision и звук од Bang & Olufsen. Кај нас се продава како C79L и C7L, од 55 до 98 инчи.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-13",
+      "publishAt": "2027-01-13 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.webp",
+      "imageCaption": "TCL C7L, SQD-Mini LED телевизор од линијата за 2026 година. Фото: TCL",
+      "imageCandidates": [
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.webp",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.jpg",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.jpeg",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.png",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.avif",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.svg",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.jpg.jpg",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.jpeg.jpeg",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.png.png",
+        "/images/novosti/tcl-c7l-sqd-mini-led-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TCL C7L е средниот модел од SQD-Mini LED линијата на TCL за 2026 година, под C8L и врвниот X11L. Нуди екран од 144 Hz, Dolby Vision, HDR10+, Google TV и звук подесен од Bang & Olufsen, а рецензентите го опишуваат како еден од телевизорите со најдобар однос цена–квалитет во 2026 година. Кај македонските продавачи се појавува под ознаките C79L и C7L, во големини од 55 до 98 инчи. Еве што нуди, каде се слабостите и на што да внимаваш пред купување."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што е C7L"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TCL го најави C7L на 31 март 2026, а продажбата во Европа почна кон крајот на април, според Notebookcheck. Големини: "
+            },
+            {
+              "text": "55, 65, 75, 85 и 98 инчи",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Главните карактеристики, според TCL, Notebookcheck, Gizmochina и рецензиите на TechRadar и What Hi-Fi:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "SQD-Mini LED",
+                "bold": true
+              },
+              {
+                "text": " осветлување: илјадници мали LED диоди зад панелот, со слој од „супер“ квантни точки (Super Quantum Dot) за посилни бои;"
+              }
+            ],
+            [
+              {
+                "text": "HVA панел",
+                "bold": true
+              },
+              {
+                "text": ", тип на VA панел со висок контраст;"
+              }
+            ],
+            [
+              {
+                "text": "до "
+              },
+              {
+                "text": "3.000 нити",
+                "bold": true
+              },
+              {
+                "text": " врвна осветленост, според TCL;"
+              }
+            ],
+            [
+              {
+                "text": "природни "
+              },
+              {
+                "text": "144 Hz",
+                "bold": true
+              },
+              {
+                "text": ", а со компјутер до "
+              },
+              {
+                "text": "288 Hz",
+                "bold": true
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "Dolby Vision, HDR10+, HDR10 и HLG",
+                "bold": true
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "Google TV",
+                "bold": true
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "2.2 звук подесен од Bang & Olufsen",
+                "bold": true
+              },
+              {
+                "text": ", со Dolby Atmos;"
+              }
+            ],
+            [
+              {
+                "text": "четири HDMI влеза, од кои два HDMI 2.1",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Бројот на зони за затемнување зависи од големината. TCL наведува до околу 800 зони кај помалите модели и до "
+            },
+            {
+              "text": "2.176",
+              "bold": true
+            },
+            {
+              "text": " кај најголемите. What Hi-Fi за моделот од 65 инчи наведува "
+            },
+            {
+              "text": "1.152 зони",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако технологијата ти е нова, SQD-Mini LED накратко ја објаснивме во текстот за "
+            },
+            {
+              "text": "TCL C12M",
+              "href": "/novosti/tcl-c12m-sqd-mini-led-kina"
+            },
+            {
+              "text": ", а пошироката слика е во "
+            },
+            {
+              "text": "прегледот на Mini LED телевизорите 2026",
+              "href": "/novosti/mini-led-televizori-2026-pregled"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/tcl-c7l-sqd-mini-led-makedonija-bang-olufsen.webp",
+          "alt": "Рекламна графика на TCL C7L со ознаката Bang & Olufsen",
+          "caption": "TCL го претставува C7L како најпристапниот премиум SQD-Mini LED модел, со звук од Bang & Olufsen. Фото: TCL"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што покажаа мерењата"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "TechRadar го тестираше моделот од 55 инчи и измери:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "околу "
+              },
+              {
+                "text": "2.083 нити",
+                "bold": true
+              },
+              {
+                "text": " на 10 % од екранот, во режимот Filmmaker;"
+              }
+            ],
+            [
+              {
+                "text": "околу "
+              },
+              {
+                "text": "692 нити",
+                "bold": true
+              },
+              {
+                "text": " на цел екран;"
+              }
+            ],
+            [
+              {
+                "text": "до "
+              },
+              {
+                "text": "3.514 нити",
+                "bold": true
+              },
+              {
+                "text": " на 10 % од екранот со засилена осветленост во режимот Movie;"
+              }
+            ],
+            [
+              {
+                "text": "97,3 %",
+                "bold": true
+              },
+              {
+                "text": " од просторот на бои DCI-P3 и "
+              },
+              {
+                "text": "90,1 %",
+                "bold": true
+              },
+              {
+                "text": " од BT.2020;"
+              }
+            ],
+            [
+              {
+                "text": "доцнење на сликата од "
+              },
+              {
+                "text": "9,8 ms",
+                "bold": true
+              },
+              {
+                "text": " при 4K и 60 Hz."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "What Hi-Fi го оцени моделот од 65 инчи и заклучи дека C7L, иако напредува помалку од C8L во однос на претходникот, сепак е исклучително добар однос на цена и квалитет. За конзоли и компјутер тестовите го потврдуваат VRR со AMD FreeSync Premium Pro, ALLM (автоматски режим за игри) и Dolby Vision за игри."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде се слабостите"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "И двете рецензии ги посочуваат истите ограничувања:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Само два полни HDMI 2.1 влеза.",
+                "bold": true
+              },
+              {
+                "text": " Ако сакаш да приклучиш PS5, Xbox и компјутер на 120 Hz или повеќе, еден уред ќе мора да оди на обичен HDMI влез или ќе менуваш кабли."
+              }
+            ],
+            [
+              {
+                "text": "Blooming кога гледаш странично.",
+                "bold": true
+              },
+              {
+                "text": " Ореолот околу светлите предмети на темна позадина е поизразен кога не седиш пред екранот. Тоа е типично за VA панелите, за што пишувавме во "
+              },
+              {
+                "text": "VA или IPS панел",
+                "href": "/edu/va-ili-ips-panel-televizor"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Просечен вграден звук.",
+                "bold": true
+              },
+              {
+                "text": " TechRadar му дава 3,5 од 5 за звук, па за филмови размисли за soundbar."
+              }
+            ],
+            [
+              {
+                "text": "Сјаен екран.",
+                "bold": true
+              },
+              {
+                "text": " Според What Hi-Fi, екранот ги рефлектира директните извори на светлина, што е важно ако имаш прозорец наспроти телевизорот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/tcl-c7l-sqd-mini-led-makedonija-dnevna-soba.webp",
+          "alt": "TCL C7L на ѕид во дневна соба со сцена од брод на плажа",
+          "caption": "TCL C7L во големините од 55 до 98 инчи. Фото: TCL"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Каде да го најдеш кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во каталогот на Display.mk C7L се појавува под две ознаки:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TCL 65C79L",
+                "href": "/tv/tcl/65c79l"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "TCL 75C79L",
+                "href": "/tv/tcl/75c79l"
+              },
+              {
+                "text": " и "
+              },
+              {
+                "text": "TCL 85C79L",
+                "href": "/tv/tcl/85c79l"
+              },
+              {
+                "text": ", кај Сетек;"
+              }
+            ],
+            [
+              {
+                "text": "TCL 55C79L",
+                "href": "/tv/tcl/55c79l"
+              },
+              {
+                "text": ", кај Сетек;"
+              }
+            ],
+            [
+              {
+                "text": "TCL 98 C7L",
+                "href": "/tv/tcl/98%20c7l"
+              },
+              {
+                "text": ", кај Нептун."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ознаката C79L не се појавува во изворите од TCL и рецензиите. Како и кај "
+            },
+            {
+              "text": "TCL P8L",
+              "href": "/novosti/tcl-p8l-mini-led-makedonija"
+            },
+            {
+              "text": ", најверојатно станува збор за регионална варијанта. Спецификациите на 65C79L во нашиот каталог се совпаѓаат со C7L: Mini LED, 144 Hz, 3.000 нити, Dolby Vision и HDR10+. За 55C79L и 98 C7L нашиот каталог засега има непотполни податоци, па пред купување провери ги спецификациите кај продавачот."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "По класа, C7L е телевизор од горната средна класа: под C8L и X11L, но над P8L."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Пред купување"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Играш на повеќе конзоли?",
+                "bold": true
+              },
+              {
+                "text": " Два HDMI 2.1 влеза можат да бидат малку; провери дали ти се доволни."
+              }
+            ],
+            [
+              {
+                "text": "Гледаш со семејство од повеќе страни?",
+                "bold": true
+              },
+              {
+                "text": " VA панелот губи контраст и покажува повеќе ореол од страна."
+              }
+            ],
+            [
+              {
+                "text": "Сакаш врвен контраст во темна соба?",
+                "bold": true
+              },
+              {
+                "text": " C8L има повеќе зони, но е поскап."
+              }
+            ],
+            [
+              {
+                "text": "Се двоумиш меѓу C7L и минатогодишен модел?",
+                "bold": true
+              },
+              {
+                "text": " Спореди ги со "
+              },
+              {
+                "text": "TCL C6K Pro",
+                "href": "/edu/tcl-c6k-pro"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "TCL C7L е SQD-Mini LED телевизор од 2026, во големини од 55 до 98 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Нуди 144 Hz, Dolby Vision, HDR10+, Google TV и звук од Bang & Olufsen."
+              }
+            ],
+            [
+              {
+                "text": "TechRadar измери околу 2.083 нити на 10 % од екранот и 692 нити на цел екран."
+              }
+            ],
+            [
+              {
+                "text": "Слабости: само два HDMI 2.1 влеза, ореол од страна и просечен звук."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се продава како C79L кај Сетек и како 98 C7L кај Нептун."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Notebookcheck — TCL C7L launches with up to 3,000 nits",
+                "href": "https://www.notebookcheck.net/TCL-C7L-launches-with-up-to-3-000-nits-as-a-more-accessible-Mini-LED-option.1262891.0.html"
+              }
+            ],
+            [
+              {
+                "text": "Notebookcheck — TCL C7L SQD-Mini LED TVs now available in more countries",
+                "href": "https://www.notebookcheck.net/TCL-C7L-SQD-Mini-LED-TVs-with-up-to-288Hz-now-available-in-more-countries.1285929.0.html"
+              }
+            ],
+            [
+              {
+                "text": "TechRadar — TCL C7L review",
+                "href": "https://www.techradar.com/televisions/tcl-c7l-review"
+              }
+            ],
+            [
+              {
+                "text": "What Hi-Fi — TCL C7L (65C7L) review",
+                "href": "https://www.whathifi.com/tv-home-cinema/televisions/tcl-c7l-65c7l"
+              }
+            ],
+            [
+              {
+                "text": "Gizmochina — TCL C7L Mini LED TV specs",
+                "href": "https://www.gizmochina.com/2026/03/31/tcl-c7l-mini-led-tv-4k-144hz-specs/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "TCL C7L е средниот модел од SQD-Mini LED линијата на TCL за 2026 година, под C8L и врвниот X11L. Нуди екран од 144 Hz, Dolby Vision, HDR10+, Google TV и звук подесен од Bang & Olufsen, а рецензентите го опишуваат како еден од телевизорите со најдобар однос цена–квалитет во 2026 година. Кај македонските продавачи се појавува под ознаките C79L и C7L, во големини од 55 до 98 инчи. Еве што нуди, каде се слабостите и на што да внимаваш пред купување.",
+        "TCL го најави C7L на 31 март 2026, а продажбата во Европа почна кон крајот на април, според Notebookcheck. Големини: 55, 65, 75, 85 и 98 инчи.",
+        "Главните карактеристики, според TCL, Notebookcheck, Gizmochina и рецензиите на TechRadar и What Hi-Fi:",
+        "Бројот на зони за затемнување зависи од големината. TCL наведува до околу 800 зони кај помалите модели и до 2.176 кај најголемите. What Hi-Fi за моделот од 65 инчи наведува 1.152 зони.",
+        "Ако технологијата ти е нова, SQD-Mini LED накратко ја објаснивме во текстот за TCL C12M, а пошироката слика е во прегледот на Mini LED телевизорите 2026.",
+        "TechRadar го тестираше моделот од 55 инчи и измери:",
+        "What Hi-Fi го оцени моделот од 65 инчи и заклучи дека C7L, иако напредува помалку од C8L во однос на претходникот, сепак е исклучително добар однос на цена и квалитет. За конзоли и компјутер тестовите го потврдуваат VRR со AMD FreeSync Premium Pro, ALLM (автоматски режим за игри) и Dolby Vision за игри.",
+        "И двете рецензии ги посочуваат истите ограничувања:",
+        "Во каталогот на Display.mk C7L се појавува под две ознаки:",
+        "Ознаката C79L не се појавува во изворите од TCL и рецензиите. Како и кај TCL P8L, најверојатно станува збор за регионална варијанта. Спецификациите на 65C79L во нашиот каталог се совпаѓаат со C7L: Mini LED, 144 Hz, 3.000 нити, Dolby Vision и HDR10+. За 55C79L и 98 C7L нашиот каталог засега има непотполни податоци, па пред купување провери ги спецификациите кај продавачот.",
+        "По класа, C7L е телевизор од горната средна класа: под C8L и X11L, но над P8L."
+      ]
+    },
     {
       "id": "hisense-u7q-u7q-pro-makedonija",
       "slug": "hisense-u7q-u7q-pro-makedonija",
