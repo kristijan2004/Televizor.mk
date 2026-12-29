@@ -1,9 +1,1851 @@
 {
-  "generatedAt": "2026-12-28T08:56:29.570Z",
+  "generatedAt": "2026-12-29T09:01:52.953Z",
   "categories": [
     "Новости"
   ],
   "articles": [
+    {
+      "id": "lg-nu80-nu85-makedonija",
+      "slug": "lg-nu80-nu85-makedonija",
+      "title": "LG NU80 и NU85 во Македонија: основните LG 4K модели за 2026",
+      "excerpt": "LG NU80 и NU85 се најевтините 4K телевизори на LG за 2026, со webOS 26 и 60 Hz. Што добиваш, што недостига и дали NU85 вреди повеќе.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-14",
+      "publishAt": "2027-01-14 17:00",
+      "readTime": 4,
+      "image": "/images/novosti/lg-nu80-nu85-makedonija.webp",
+      "imageCaption": "LG NANO 4K UHD NU80 од 2026 година, фронтален изглед. Фото: LG",
+      "imageCandidates": [
+        "/images/novosti/lg-nu80-nu85-makedonija.webp",
+        "/images/novosti/lg-nu80-nu85-makedonija.jpg",
+        "/images/novosti/lg-nu80-nu85-makedonija.jpeg",
+        "/images/novosti/lg-nu80-nu85-makedonija.png",
+        "/images/novosti/lg-nu80-nu85-makedonija.avif",
+        "/images/novosti/lg-nu80-nu85-makedonija.svg",
+        "/images/novosti/lg-nu80-nu85-makedonija.jpg.jpg",
+        "/images/novosti/lg-nu80-nu85-makedonija.jpeg.jpeg",
+        "/images/novosti/lg-nu80-nu85-makedonija.png.png",
+        "/images/novosti/lg-nu80-nu85-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG NU80 и NU85 се најпристапните 4K телевизори на LG за 2026 година и кај нас се продаваат во големини од 43 до 85 инчи. Двете серии носат ознака „NANO 4K UHD“, имаат систем webOS 26 и процесор α7 од деветта генерација. На хартија се многу слични, а во продавниците честопати стојат еден до друг со различна цена. Еве што навистина нудат, каде се нивните граници и на што да внимаваш за да не платиш повеќе за разлика што можеби не постои."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи „Nano“"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Името лесно заведува. Кај постарите LG модели „NanoCell“ означуваше посебен слој за подобри бои. Кај NU80 и NU85 LG не го спомнува тој слој. На официјалната страница за NU80 „Nano“ се однесува на "
+            },
+            {
+              "text": "Nano Detail Enhancer",
+              "bold": true
+            },
+            {
+              "text": ", функција на процесорот што, според LG, ја анализира секоја слика и ги засилува контрастот, деталите и осветленоста."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Екранот е обичен 4K LED со директно позадинско осветлување (Direct LED), без Mini LED и без квантни точки. Кај некои продавачи двете серии се водат како NanoCell, но тоа не се совпаѓа со податоците на LG. Што носат квантните точки и зошто се важни, објаснивме во "
+            },
+            {
+              "text": "Quantum Dot објаснет",
+              "href": "/edu/kvantni-tocki-qled-objasnet"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "NU80: спецификации"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според официјалната страница на LG UK за 55NU800B6LA и литванската страница за 55NU800B3LA, моделот што се продава и кај нас:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " α7 AI Processor 4K Gen9, со 4K Super Upscaling;"
+              }
+            ],
+            [
+              {
+                "text": "Освежување:",
+                "bold": true
+              },
+              {
+                "text": " 60 Hz;"
+              }
+            ],
+            [
+              {
+                "text": "HDR:",
+                "bold": true
+              },
+              {
+                "text": " HDR10 и HLG. LG рекламира и „HDR10 Pro“, но во фуснотата појаснува дека тоа не е формат, туку динамично мапирање на тонови за HDR10 содржини. Dolby Vision и HDR10+ не се наведени;"
+              }
+            ],
+            [
+              {
+                "text": "HDMI:",
+                "bold": true
+              },
+              {
+                "text": " три влеза, со eARC и ALLM. VRR работи до 60 Hz, а има и режим HGiG;"
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " 20 W, 2.0 канали, звучници насочени надолу;"
+              }
+            ],
+            [
+              {
+                "text": "Систем:",
+                "bold": true
+              },
+              {
+                "text": " webOS 26, со Google Cast и Apple AirPlay;"
+              }
+            ],
+            [
+              {
+                "text": "Мрежа:",
+                "bold": true
+              },
+              {
+                "text": " Wi-Fi 5 и Bluetooth 5.3;"
+              }
+            ],
+            [
+              {
+                "text": "Големини:",
+                "bold": true
+              },
+              {
+                "text": " 43, 50, 55, 65, 75 и 85 инчи."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG UK наведува дека безбедносните ажурирања се поддржани до 31 декември 2030. Програмата webOS Re:New, со надградби на системот до пет години, LG ја опишува како достапна „само на одбрани модели“, без да наведе дали NU80 е меѓу нив."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-nu80-nu85-makedonija-nu85.webp",
+          "alt": "LG NU85 од 55 инчи со шарена слика на екранот и натпис NANO 4K UHD 2026",
+          "caption": "LG NU85, моделот што на хартија е речиси ист со NU80. Фото: Currys"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "NU85: каде е разликата"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според спецификациите на Currys за 55NU850B6LA и на LG Канада за 85NU850BPUA, NU85 ги има истите клучни податоци: α7 Gen9 процесор, 60 Hz, HDR10 и HLG, три HDMI влеза со eARC и ALLM, VRR до 60 Hz, 20 W звук и webOS 26. LG Канада наведува дека верзијата од 98 инчи има посилен процесор α8 Gen3."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "LG не објави споредбена табела меѓу NU80 и NU85, а ниту една страница што ја прегледавме не наведува HDR10+ или Dolby Vision за NU85. Кај нашите продавачи податоците за NU85 се разликуваат од модел до модел, па некаде стои HDR10+, а некаде не. Затоа, пред да платиш повеќе за NU85, побарај од продавачот да ти покаже конкретна разлика."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/lg-nu80-nu85-makedonija-55nu800.webp",
+          "alt": "LG 55NU800B3LA, европската верзија на NU80 од 55 инчи",
+          "caption": "LG 55NU800B3LA, ознаката под која NU80 се продава во Европа. Фото: Komputronik"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што добиваш, а што не"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Предности:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "webOS 26 е брз систем со сите главни апликации. За новостите во него пишувавме во "
+              },
+              {
+                "text": "webOS 26 на LG телевизори",
+                "href": "/novosti/webos-26-lg-televizori-azuriranje"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "eARC овозможува звук без загуби кон soundbar. Како да го поврзеш, објаснивме во "
+              },
+              {
+                "text": "ARC и eARC",
+                "href": "/edu/arc-earc-povrzuvanje-soundbar"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Filmmaker Mode, AirPlay и Google Cast се вклучени."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ограничувања:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "60 Hz.",
+                "bold": true
+              },
+              {
+                "text": " За PS5 и Xbox Series X тоа значи најмногу 60 слики во секунда. Ако играш многу, погледни го водичот "
+              },
+              {
+                "text": "PS5 на телевизор",
+                "href": "/edu/ps5-na-televizor-najdobri-postavki"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Без локално затемнување во спецификациите.",
+                "bold": true
+              },
+              {
+                "text": " LG не го наведува, па црната боја во темна соба ќе биде посива отколку кај Mini LED или OLED. Што е важно за такви услови, објаснивме во "
+              },
+              {
+                "text": "Телевизор за темна соба",
+                "href": "/edu/televizor-za-temna-soba"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Без Dolby Vision.",
+                "bold": true
+              },
+              {
+                "text": " Netflix и Disney+ ќе пуштаат HDR10 верзија на филмовите. Разликата меѓу форматите е во "
+              },
+              {
+                "text": "HDR10, HDR10+ и Dolby Vision",
+                "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Енергетска класа F во SDR и G во HDR,",
+                "bold": true
+              },
+              {
+                "text": " според полскиот продавач Komputronik за моделот од 55 инчи."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во каталогот на Display.mk се, меѓу другото, "
+            },
+            {
+              "text": "LG 43 NU800 B3LC",
+              "href": "/tv/lg/43%20nu800%20b3lc"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "LG 55 NU800 B3LA",
+              "href": "/tv/lg/55%20nu800%20b3la"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "LG 65 NU850 B3LA",
+              "href": "/tv/lg/65%20nu850%20b3la"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "LG 85 NU850 B3LA",
+              "href": "/tv/lg/85%20nu850%20b3la"
+            },
+            {
+              "text": ", во моментот на пишување на залиха во Нептун. За екран од 98 инчи LG нуди посебен модел, "
+            },
+            {
+              "text": "LG 98 NU900",
+              "href": "/tv/lg/98%20nu900%20b6lb"
+            },
+            {
+              "text": ", со 120 Hz."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да купиш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Споредувај по цена, не по име.",
+                "bold": true
+              },
+              {
+                "text": " Ако NU80 и NU85 со иста големина имаат различна цена, а продавачот не може да покаже разлика, земи го поевтиниот."
+              }
+            ],
+            [
+              {
+                "text": "Размисли за чекор нагоре.",
+                "bold": true
+              },
+              {
+                "text": " Ако сакаш подобри бои или 120 Hz, погледни ја серијата QNED, опишана во "
+              },
+              {
+                "text": "LG QNED 2026 во Македонија",
+                "href": "/novosti/lg-qned-2026-makedonija"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Спореди со конкуренцијата.",
+                "bold": true
+              },
+              {
+                "text": " Samsung U8000H е директниот ривал, со Tizen наместо webOS: "
+              },
+              {
+                "text": "Samsung U8000H во Македонија",
+                "href": "/novosti/samsung-u8000h-crystal-uhd-makedonija"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "NU80 и NU85 се основни 4K LED телевизори на LG за 2026, од 43 до 85 инчи."
+              }
+            ],
+            [
+              {
+                "text": "„Nano“ е име на функција на процесорот, а не посебен слој за бои."
+              }
+            ],
+            [
+              {
+                "text": "Двете серии имаат 60 Hz, HDR10 и HLG, три HDMI влеза и webOS 26."
+              }
+            ],
+            [
+              {
+                "text": "LG не објави јасна разлика меѓу NU80 и NU85."
+              }
+            ],
+            [
+              {
+                "text": "Немаат Dolby Vision, локално затемнување ниту 120 Hz."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "LG UK — LG NANO 4K UHD NU80 55NU800B6LA",
+                "href": "https://www.lg.com/uk/tvs-soundbars/nano-4k-uhd/55nu800b6la/"
+              }
+            ],
+            [
+              {
+                "text": "LG Lietuva — LG 55NU800B3LA",
+                "href": "https://www.lg.com/lt/televizoriai/lg-55nu800b3la"
+              }
+            ],
+            [
+              {
+                "text": "LG Canada — LG NANO 4K UHD AI NU85 85NU850BPUA",
+                "href": "https://www.lg.com/ca_en/tv-soundbars/nano-4k-uhd/85nu850bpua/"
+              }
+            ],
+            [
+              {
+                "text": "Currys — LG NU85 55\" LED 4K HDR Smart TV 2026 55NU850B6LA",
+                "href": "https://www.currys.co.uk/products/lg-nu85-55-led-4k-hdr-smart-tv-2026-55nu850b6la-10301887.html"
+              }
+            ],
+            [
+              {
+                "text": "Komputronik — LG 55NU800B3LA 55'' 4K 60Hz webOS 2026",
+                "href": "https://www.komputronik.pl/product/1025815/telewizor-lg-55nu800b3la-55-4k-60hz-webos-2026.html"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "LG NU80 и NU85 се најпристапните 4K телевизори на LG за 2026 година и кај нас се продаваат во големини од 43 до 85 инчи. Двете серии носат ознака „NANO 4K UHD“, имаат систем webOS 26 и процесор α7 од деветта генерација. На хартија се многу слични, а во продавниците честопати стојат еден до друг со различна цена. Еве што навистина нудат, каде се нивните граници и на што да внимаваш за да не платиш повеќе за разлика што можеби не постои.",
+        "Името лесно заведува. Кај постарите LG модели „NanoCell“ означуваше посебен слој за подобри бои. Кај NU80 и NU85 LG не го спомнува тој слој. На официјалната страница за NU80 „Nano“ се однесува на Nano Detail Enhancer, функција на процесорот што, според LG, ја анализира секоја слика и ги засилува контрастот, деталите и осветленоста.",
+        "Екранот е обичен 4K LED со директно позадинско осветлување (Direct LED), без Mini LED и без квантни точки. Кај некои продавачи двете серии се водат како NanoCell, но тоа не се совпаѓа со податоците на LG. Што носат квантните точки и зошто се важни, објаснивме во Quantum Dot објаснет.",
+        "Според официјалната страница на LG UK за 55NU800B6LA и литванската страница за 55NU800B3LA, моделот што се продава и кај нас:",
+        "LG UK наведува дека безбедносните ажурирања се поддржани до 31 декември 2030. Програмата webOS Re:New, со надградби на системот до пет години, LG ја опишува како достапна „само на одбрани модели“, без да наведе дали NU80 е меѓу нив.",
+        "Според спецификациите на Currys за 55NU850B6LA и на LG Канада за 85NU850BPUA, NU85 ги има истите клучни податоци: α7 Gen9 процесор, 60 Hz, HDR10 и HLG, три HDMI влеза со eARC и ALLM, VRR до 60 Hz, 20 W звук и webOS 26. LG Канада наведува дека верзијата од 98 инчи има посилен процесор α8 Gen3.",
+        "LG не објави споредбена табела меѓу NU80 и NU85, а ниту една страница што ја прегледавме не наведува HDR10+ или Dolby Vision за NU85. Кај нашите продавачи податоците за NU85 се разликуваат од модел до модел, па некаде стои HDR10+, а некаде не. Затоа, пред да платиш повеќе за NU85, побарај од продавачот да ти покаже конкретна разлика.",
+        "Предности:",
+        "Ограничувања:",
+        "Во каталогот на Display.mk се, меѓу другото, LG 43 NU800 B3LC, LG 55 NU800 B3LA, LG 65 NU850 B3LA и LG 85 NU850 B3LA, во моментот на пишување на залиха во Нептун. За екран од 98 инчи LG нуди посебен модел, LG 98 NU900, со 120 Hz.",
+        "Пред да купиш:"
+      ]
+    },
+    {
+      "id": "ogromni-televizori-98-130-inchi-ces-2027",
+      "slug": "ogromni-televizori-98-130-inchi-ces-2027",
+      "title": "Телевизори од 98 до 130 инчи: зошто брендовите одат во големина",
+      "excerpt": "Samsung, LG и TCL за CES 2027 најавија екрани од 115 до 130 инчи, а 98-инчните поевтинуваат. Што значи тоа за купувачите кај нас.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-14",
+      "publishAt": "2027-01-14 08:00",
+      "readTime": 4,
+      "image": "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.webp",
+      "imageCaption": "Samsung Micro RGB од 130 инчи со дизајнот Timeless Frame, претставен на CES 2026. Фото: Samsung",
+      "imageCandidates": [
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.webp",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.jpg",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.jpeg",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.png",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.avif",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.svg",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.jpg.jpg",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.jpeg.jpeg",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.png.png",
+        "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": true,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најголемите производители на телевизори влегоа во 2027 година со иста порака: поголем екран. Пред саемот CES 2027 во Лас Вегас Samsung, LG и TCL најавија модели од 115, 116 и 130 инчи, а LG Display нов OLED панел од 97 инчи. Корејскиот портал BigGo Finance на 26 декември 2026 ја опиша оваа трка како одговор на пазар што стагнира: телевизорите се продаваат помалку, но екраните над 98 инчи растат. За купувачите кај нас ова е важно од друга причина. Големите дијагонали поевтинуваат, а модели од 98 и 100 инчи веќе има на залиха во македонските продавници."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Кој што најави"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според BigGo Finance и официјалните објави на брендовите:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung, 130 инчи.",
+                "bold": true
+              },
+              {
+                "text": " Првиот Micro RGB телевизор од 130 инчи Samsung го претстави на CES 2026, на 5 јануари 2026. Има дизајн наречен Timeless Frame, со звучници вградени во рамката, и според Samsung покрива 100 % од просторот на бои BT.2020. Цена и датум на продажба Samsung тогаш не објави. Во извештајот за третиот квартал Samsung најави дека ќе ја прошири понудата од 98, 100 и 115 инчи."
+              }
+            ],
+            [
+              {
+                "text": "LG, 116 инчи.",
+                "bold": true
+              },
+              {
+                "text": " Micro RGB телевизор со четири бои во позадинското светло: на црвената, зелената и сината LG додава цијан. Според BigGo, поединечните LED диоди се 33 % помали од досегашните, а LG наведува до 130 % од BT.2020. Повеќе за технологијата пишувавме во "
+              },
+              {
+                "text": "LG Quad Color Micro RGB",
+                "href": "/novosti/lg-quad-color-micro-rgb-116-ces-2027"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "TCL, 115 инчи.",
+                "bold": true
+              },
+              {
+                "text": " SQD-Mini LED телевизор, најавен на 15 декември 2026, опишан во текстот "
+              },
+              {
+                "text": "TCL на CES 2027",
+                "href": "/novosti/tcl-115-sqd-mini-led-ces-2027"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "LG Display, 97 инчи OLED.",
+                "bold": true
+              },
+              {
+                "text": " Ново издание на најголемиот OLED панел за телевизори, според компанијата 140 % посветло од претходното. LG Display најави дека на CES 2027 ќе покаже два такви панели еден до друг, како домашно кино, и дека планира и поголеми."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027-samsung-130.webp",
+          "alt": "Samsung Micro RGB телевизор од 130 инчи на ѕид во празна бетонска просторија",
+          "caption": "Samsung Micro RGB од 130 инчи, во промотивна фотографија од CES 2026. Фото: Samsung"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Зошто баш големина"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Причината е во бројките. TrendForce, според BigGo, очекува во 2026 во светот да се испорачаат 193,48 милиони телевизори, 1,4 % помалку од 2025. Тоа е втора година по ред со пад."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Големите екрани одат во спротивна насока. Истражувачката куќа RUNTO пресметала дека во првата половина од 2026 се испорачани околу 1,2 милиони LCD панели од 98 инчи и повеќе, 39,6 % повеќе од година претходно. Hisense, повикувајќи се на Omdia, објави дека во истиот период имал 55,1 % од светските испораки на телевизори од 100 инчи и повеќе. Hisense не ја објави бројката на продадени уреди зад тој процент."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Неименуван претставник на корејската индустрија за BigGo го сумира проблемот: кога сликата е веќе добра кај сите, тешко е да се издвоиш со квалитет, па големината станува главно оружје. Поскапата меморија дополнително ги притиска маржите на помалите модели, за што пишувавме во "
+            },
+            {
+              "text": "Телевизори во 2027",
+              "href": "/novosti/televizori-poskapuvanje-memorija-cipovi"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Цените паѓаат"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Најголемата промена за купувачите е цената. Според BigGo, Samsung во 2024 го пушти својот 98-инчен 4K Mini LED во Кореја по 14,9 милиони вони, околу 11.000 долари. На 24 декември 2026 најевтиниот 98-инчен LCD на Samsung чинел 4,29 милиони вони (околу 3.200 долари), а на LG 4,99 милиони вони (околу 3.700 долари)."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/ogromni-televizori-98-130-inchi-ces-2027-lg-display-97.webp",
+          "alt": "Два OLED панели од 97 инчи на LG Display поставени еден до друг на штанд",
+          "caption": "LG Display го покажува новиот 97-инчен OLED панел во поставка со два екрани. Фото: LG Display"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што има кај нас"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Моделите од 115 и 130 инчи засега не се во понудата на македонските продавачи и не е познато дали ќе стигнат. Но во моментот на пишување на залиха има неколку модели од 98 и 100 инчи:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung UE98U9072H",
+                "href": "/tv/samsung/ue98u9072huxxh"
+              },
+              {
+                "text": ", 98 инчи, основната 4K серија на Samsung за 2026;"
+              }
+            ],
+            [
+              {
+                "text": "LG 98NU900",
+                "href": "/tv/lg/98%20nu900%20b6lb"
+              },
+              {
+                "text": ", 98 инчи со 120 Hz;"
+              }
+            ],
+            [
+              {
+                "text": "LG 100QNED87B3",
+                "href": "/tv/lg/100qned87b3"
+              },
+              {
+                "text": ", Mini LED од 100 инчи;"
+              }
+            ],
+            [
+              {
+                "text": "Hisense 100E7S Pro",
+                "href": "/tv/hisense/100e7s%20pro"
+              },
+              {
+                "text": ", 100 инчи со 144 Hz;"
+              }
+            ],
+            [
+              {
+                "text": "TCL 98C6K",
+                "href": "/tv/tcl/98c6k"
+              },
+              {
+                "text": ", Mini LED од 98 инчи;"
+              }
+            ],
+            [
+              {
+                "text": "Philips 100PQS9001",
+                "href": "/tv/philips/100pqs9001"
+              },
+              {
+                "text": ", со Ambilight, опишан во "
+              },
+              {
+                "text": "Philips PQS9001 во Македонија",
+                "href": "/novosti/philips-pqs9001-100-inchi-makedonija"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Важно е да знаеш дека најевтините од нив се обични LED модели без Mini LED позадинско светло. На толкав екран слабостите во контрастот и рамномерноста се гледаат повеќе отколку на 55 инчи."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Пред да купиш екран од 98 инчи"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Измери го растојанието.",
+                "bold": true
+              },
+              {
+                "text": " 98 инчи е околу 2,5 метри по дијагонала. Колку далеку треба да седиш, објаснивме во "
+              },
+              {
+                "text": "Колкав телевизор за твојата соба",
+                "href": "/edu/kolkav-televizor-za-tvojata-soba"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Провери ги вратите и скалите.",
+                "bold": true
+              },
+              {
+                "text": " Самиот екран од 98 инчи е широк околу 2,17 метри, а кутијата е уште поголема. Прашај ги продавачите дали доставата вклучува внесување и монтажа."
+              }
+            ],
+            [
+              {
+                "text": "Провери го ѕидот.",
+                "bold": true
+              },
+              {
+                "text": " Тежината на конкретниот модел е во спецификациите. Носачот и ѕидот мора да ја издржат, а совети има во "
+              },
+              {
+                "text": "Како да го монтираш телевизорот на ѕид",
+                "href": "/edu/montiranje-televizor-na-zid"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Гледај го позадинското светло.",
+                "bold": true
+              },
+              {
+                "text": " Mini LED со локално затемнување дава подобра црна боја од обичен LED."
+              }
+            ],
+            [
+              {
+                "text": "Не плаќај за 120 Hz ако не играш.",
+                "bold": true
+              },
+              {
+                "text": " За телевизија и стриминг доволни се и 60 Hz."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Samsung, LG и TCL најавија екрани од 130, 116 и 115 инчи, а LG Display OLED панел од 97 инчи."
+              }
+            ],
+            [
+              {
+                "text": "Испораките на LCD панели од 98 инчи и повеќе пораснаа 39,6 % во првата половина од 2026."
+              }
+            ],
+            [
+              {
+                "text": "Во Кореја најевтиниот 98-инчен Samsung чини околу 3.200 долари, наспроти 11.000 за неговиот 98-инчен Mini LED од 2024."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас има модели од 98 и 100 инчи на Samsung, LG, Hisense, TCL и Philips."
+              }
+            ],
+            [
+              {
+                "text": "Пред купување провери растојание, достава и носивост на ѕидот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "BigGo Finance — Beyond 100 Inches to 130 Inches: Samsung, LG and TCL Set for Ultra-Large TV Showdown at CES 2027",
+                "href": "https://finance.biggo.com/news/9ebfdb87-0851-4713-b137-ccce9b52ba77"
+              }
+            ],
+            [
+              {
+                "text": "Samsung Newsroom — Samsung Unveils World's First 130-Inch Micro RGB TV",
+                "href": "https://news.samsung.com/sg/samsung-unveils-worlds-first-130-inch-micro-rgb-tv-featuring-next-generation-colour-and-bold-new-design"
+              }
+            ],
+            [
+              {
+                "text": "Residential Systems — LG Display to unveil world's largest 97-inch OLED TV panel at CES 2027",
+                "href": "https://www.residentialsystems.com/technology/video/lg-display-to-unveil-worlds-largest-97-inch-oled-tv-panel-at-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "OLED-Info — LG Display to unveil a brighter, lower-cost 97-inch OLED TV panel at CES 2027",
+                "href": "https://www.oled-info.com/lg-display-unveil-brighter-lower-cost-97-inch-oled-tv-panel-ces-2027"
+              }
+            ],
+            [
+              {
+                "text": "PR Newswire — Omdia H1 2026: Hisense Ranks No. 1 Globally in 100-Inch-and-Above TV Shipments",
+                "href": "https://www.prnewswire.com/il/news-releases/omdia-h1-2026-hisense-ranks-no-1-globally-in-100-inch-and-above-tv-shipments-302858246.html"
+              }
+            ],
+            [
+              {
+                "text": "Tech-ish — Hisense shipped more than half the world's 100-inch TVs in H1 2026, Omdia says",
+                "href": "https://tech-ish.com/2026/08/25/hisense-shipped-more-than-half-the-worlds-100-inch-tvs-in-h1-2026-omdia-says/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Најголемите производители на телевизори влегоа во 2027 година со иста порака: поголем екран. Пред саемот CES 2027 во Лас Вегас Samsung, LG и TCL најавија модели од 115, 116 и 130 инчи, а LG Display нов OLED панел од 97 инчи. Корејскиот портал BigGo Finance на 26 декември 2026 ја опиша оваа трка како одговор на пазар што стагнира: телевизорите се продаваат помалку, но екраните над 98 инчи растат. За купувачите кај нас ова е важно од друга причина. Големите дијагонали поевтинуваат, а модели од 98 и 100 инчи веќе има на залиха во македонските продавници.",
+        "Според BigGo Finance и официјалните објави на брендовите:",
+        "Причината е во бројките. TrendForce, според BigGo, очекува во 2026 во светот да се испорачаат 193,48 милиони телевизори, 1,4 % помалку од 2025. Тоа е втора година по ред со пад.",
+        "Големите екрани одат во спротивна насока. Истражувачката куќа RUNTO пресметала дека во првата половина од 2026 се испорачани околу 1,2 милиони LCD панели од 98 инчи и повеќе, 39,6 % повеќе од година претходно. Hisense, повикувајќи се на Omdia, објави дека во истиот период имал 55,1 % од светските испораки на телевизори од 100 инчи и повеќе. Hisense не ја објави бројката на продадени уреди зад тој процент.",
+        "Неименуван претставник на корејската индустрија за BigGo го сумира проблемот: кога сликата е веќе добра кај сите, тешко е да се издвоиш со квалитет, па големината станува главно оружје. Поскапата меморија дополнително ги притиска маржите на помалите модели, за што пишувавме во Телевизори во 2027.",
+        "Најголемата промена за купувачите е цената. Според BigGo, Samsung во 2024 го пушти својот 98-инчен 4K Mini LED во Кореја по 14,9 милиони вони, околу 11.000 долари. На 24 декември 2026 најевтиниот 98-инчен LCD на Samsung чинел 4,29 милиони вони (околу 3.200 долари), а на LG 4,99 милиони вони (околу 3.700 долари).",
+        "Моделите од 115 и 130 инчи засега не се во понудата на македонските продавачи и не е познато дали ќе стигнат. Но во моментот на пишување на залиха има неколку модели од 98 и 100 инчи:",
+        "Важно е да знаеш дека најевтините од нив се обични LED модели без Mini LED позадинско светло. На толкав екран слабостите во контрастот и рамномерноста се гледаат повеќе отколку на 55 инчи."
+      ]
+    },
+    {
+      "id": "sony-bravia-2-ii-makedonija",
+      "slug": "sony-bravia-2-ii-makedonija",
+      "title": "Sony BRAVIA 2 II во Македонија: најевтиниот Sony со Google TV",
+      "excerpt": "Sony BRAVIA 2 II е влезниот 4K модел на Sony, со процесор X1, Google TV и Dolby Atmos. Кај нас е во 55, 65 и 75 инчи. Што добиваш и што недостига.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-14",
+      "publishAt": "2027-01-14 20:00",
+      "readTime": 4,
+      "image": "/images/novosti/sony-bravia-2-ii-makedonija.webp",
+      "imageCaption": "Sony BRAVIA 2 II, влезниот 4K LED модел на Sony. Фото: Sony",
+      "imageCandidates": [
+        "/images/novosti/sony-bravia-2-ii-makedonija.webp",
+        "/images/novosti/sony-bravia-2-ii-makedonija.jpg",
+        "/images/novosti/sony-bravia-2-ii-makedonija.jpeg",
+        "/images/novosti/sony-bravia-2-ii-makedonija.png",
+        "/images/novosti/sony-bravia-2-ii-makedonija.avif",
+        "/images/novosti/sony-bravia-2-ii-makedonija.svg",
+        "/images/novosti/sony-bravia-2-ii-makedonija.jpg.jpg",
+        "/images/novosti/sony-bravia-2-ii-makedonija.jpeg.jpeg",
+        "/images/novosti/sony-bravia-2-ii-makedonija.png.png",
+        "/images/novosti/sony-bravia-2-ii-makedonija.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sony BRAVIA 2 II е најпристапниот 4K телевизор на Sony и кај нас се продава во три големини: 55, 65 и 75 инчи. Sony го претстави на 2 април 2025 како нов влезен модел, а во Велика Британија и во 2026 се продава како актуелен модел. Нуди Google TV, процесор X1 и поддршка за Dolby Atmos, но нема Dolby Vision и работи на 60 Hz. Ако сакаш Sony, а не сакаш да платиш за Mini LED или OLED, еве што добиваш со него и каде се неговите граници."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што нуди BRAVIA 2 II"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според објавата на Sony Electronics и описите од индиското лансирање на Smartprix и Croma:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Процесор:",
+                "bold": true
+              },
+              {
+                "text": " 4K X1, со X-Reality PRO за подобрување на сликата од понизок квалитет и Motionflow XR за движење;"
+              }
+            ],
+            [
+              {
+                "text": "Систем:",
+                "bold": true
+              },
+              {
+                "text": " Google TV, со Google Cast, а според Smartprix и Apple AirPlay и HomeKit;"
+              }
+            ],
+            [
+              {
+                "text": "Звук:",
+                "bold": true
+              },
+              {
+                "text": " звучници од 20 W насочени надолу, без задна кутија (Sony ги нарекува open baffle), со поддршка за Dolby Atmos и DTS:X;"
+              }
+            ],
+            [
+              {
+                "text": "Игри:",
+                "bold": true
+              },
+              {
+                "text": " ALLM, автоматски режим со мало доцнење кога ќе се поврзе конзола, и Auto HDR Tone Mapping за PS5;"
+              }
+            ],
+            [
+              {
+                "text": "Содржини:",
+                "bold": true
+              },
+              {
+                "text": " Sony Pictures Core, сервис на Sony за филмови со стриминг до 80 Mbps, според Smartprix и Croma;"
+              }
+            ],
+            [
+              {
+                "text": "Големини:",
+                "bold": true
+              },
+              {
+                "text": " од 43 до 75 инчи, во зависност од пазарот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Британската организација за заштита на потрошувачите Which? за моделот K55S25M2PB, верзијата што се продава и кај нас, наведува "
+            },
+            {
+              "text": "60 Hz",
+              "bold": true
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "четири HDMI влеза",
+              "bold": true
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "без VRR",
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/sony-bravia-2-ii-makedonija-kino.webp",
+          "alt": "Дневна соба претворена во домашно кино со Sony телевизор и сцена со стрелец на екранот",
+          "caption": "Sony ја рекламира BRAVIA 2 II со пораката за филмско доживување дома. Фото: Sony"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што недостига"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Dolby Vision.",
+              "bold": true
+            },
+            {
+              "text": " Во објавата од април 2025 Sony пишува дека BRAVIA поддржува Dolby Vision, но во фуснотата појаснува дека тоа важи само за BRAVIA 8 II и BRAVIA 5 од 2025. BRAVIA 2 II не е меѓу нив. Филмовите на Netflix и Disney+ што се снимени во Dolby Vision ќе ги гледаш во HDR10 верзија. Разликата ја објаснивме во "
+            },
+            {
+              "text": "HDR10, HDR10+ и Dolby Vision",
+              "href": "/edu/hdr10-hdr10plus-dolby-vision-razlika"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "120 Hz и VRR.",
+              "bold": true
+            },
+            {
+              "text": " Со 60 Hz и без VRR, PS5 и Xbox Series X нема да можат да пуштаат игри со 120 слики во секунда. Ако играш многу, ова е главната причина да погледнеш друг модел. Совети за поставките има во "
+            },
+            {
+              "text": "PS5 на телевизор",
+              "href": "/edu/ps5-na-televizor-najdobri-postavki"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Локално затемнување.",
+              "bold": true
+            },
+            {
+              "text": " Ниту Sony, ниту продавачите не наведуваат локално затемнување за BRAVIA 2 II, па во темни сцени не очекувај длабока црна како кај Mini LED."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/sony-bravia-2-ii-makedonija-prikluchoci.webp",
+          "alt": "Задната страна на Sony BRAVIA 2 II со приклучоците и ногарките",
+          "caption": "Задната страна на BRAVIA 2 II од 55 инчи. Фото: Which?"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Цена во Европа"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Which? на крајот на декември 2026 ја наведуваше британската цена на моделот од 55 инчи меѓу 559 и 570 фунти кај повеќе продавачи. Таа бројка служи само за споредба, бидејќи цените кај нас се различни."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "BRAVIA 2 II или BRAVIA 5"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Чекор нагоре во понудата на Sony кај нас е "
+            },
+            {
+              "text": "BRAVIA 5",
+              "href": "/novosti/sony-bravia-5-mini-led-makedonija"
+            },
+            {
+              "text": ", Mini LED со XR процесор, 120 Hz и Dolby Vision. Разликата во сликата е голема, особено во темни сцени и HDR. BRAVIA 2 II има смисла ако телевизорот го користиш најмногу за ТВ програма, YouTube и стриминг во светла соба и ако засега не планираш посебен soundbar."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред одлука, знај и дека Sony го префрла телевизорскиот бизнис во заедничка компанија со TCL, за што пишувавме во "
+            },
+            {
+              "text": "Sony и TCL: BRAVIA Inc.",
+              "href": "/novosti/sony-tcl-bravia-inc-2027"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Во каталогот на Display.mk се "
+            },
+            {
+              "text": "Sony K55S25M2 од 55 инчи",
+              "href": "/tv/sony/k55s25m2pb.cei"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "K65S25M2 од 65 инчи",
+              "href": "/tv/sony/k65s25m2pb.cei"
+            },
+            {
+              "text": " и "
+            },
+            {
+              "text": "K75S25M2 од 75 инчи",
+              "href": "/tv/sony/k75s25m2pb.cei"
+            },
+            {
+              "text": ", во моментот на пишување на залиха во Setec. Ознаката S25M2 се користи во Европа и Индија, а во САД и дел од Азија серијата се води како S20M2."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Пред да купиш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Играш на конзола?",
+                "bold": true
+              },
+              {
+                "text": " Погледни модел со 120 Hz и VRR."
+              }
+            ],
+            [
+              {
+                "text": "Гледаш филмови навечер?",
+                "bold": true
+              },
+              {
+                "text": " Без Dolby Vision и локално затемнување, BRAVIA 2 II не е најдобар избор за темна соба."
+              }
+            ],
+            [
+              {
+                "text": "Сакаш едноставен систем?",
+                "bold": true
+              },
+              {
+                "text": " Google TV има најголем избор апликации. Споредба има во "
+              },
+              {
+                "text": "Google TV, Tizen или webOS",
+                "href": "/edu/google-tv-tizen-webos-koj-sistem"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Спореди со конкуренцијата:",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "LG NU80 и NU85",
+                "href": "/novosti/lg-nu80-nu85-makedonija"
+              },
+              {
+                "text": " и "
+              },
+              {
+                "text": "Samsung U8000H",
+                "href": "/novosti/samsung-u8000h-crystal-uhd-makedonija"
+              },
+              {
+                "text": " се во истата класа."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "BRAVIA 2 II е влезниот 4K модел на Sony, претставен во април 2025."
+              }
+            ],
+            [
+              {
+                "text": "Има процесор X1, Google TV и звук од 20 W со Dolby Atmos и DTS:X."
+              }
+            ],
+            [
+              {
+                "text": "Работи на 60 Hz, без VRR и без Dolby Vision."
+              }
+            ],
+            [
+              {
+                "text": "Кај нас се продава во 55, 65 и 75 инчи."
+              }
+            ],
+            [
+              {
+                "text": "За игри и филмови во темно подобар избор е BRAVIA 5."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Sony Electronics — Cinema is Coming Home: Sony Electronics Expands its BRAVIA TV Line-Up",
+                "href": "https://sony.mediaroom.com/2025-04-02-Cinema-is-Coming-Home-Sony-Electronics-Expands-its-BRAVIA-R-TV-Line-Up-for-the-Most-Authentic-Cinematic-Home-Experience"
+              }
+            ],
+            [
+              {
+                "text": "Sony Asia — BRAVIA 2 II",
+                "href": "https://www.sony-asia.com/bravia/products/bravia-2m2"
+              }
+            ],
+            [
+              {
+                "text": "Which? — Sony K55S25M2PB",
+                "href": "https://www.which.co.uk/reviews/televisions/sony-k55s25m2pb"
+              }
+            ],
+            [
+              {
+                "text": "Smartprix — Sony Bravia 2 II 4K televisions launched in India",
+                "href": "https://www.smartprix.com/bytes/sony-bravia-2-ii-4k-televisions-with-x1-picture-processor-20w-dolby-atmos-speakers-and-google-tv-launched-in-india"
+              }
+            ],
+            [
+              {
+                "text": "Croma — Sony Bravia 2 II series launched in India",
+                "href": "https://www.croma.com/unboxed/sony-bravia-2-ii-series-launched-india"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "Sony BRAVIA 2 II е најпристапниот 4K телевизор на Sony и кај нас се продава во три големини: 55, 65 и 75 инчи. Sony го претстави на 2 април 2025 како нов влезен модел, а во Велика Британија и во 2026 се продава како актуелен модел. Нуди Google TV, процесор X1 и поддршка за Dolby Atmos, но нема Dolby Vision и работи на 60 Hz. Ако сакаш Sony, а не сакаш да платиш за Mini LED или OLED, еве што добиваш со него и каде се неговите граници.",
+        "Според објавата на Sony Electronics и описите од индиското лансирање на Smartprix и Croma:",
+        "Британската организација за заштита на потрошувачите Which? за моделот K55S25M2PB, верзијата што се продава и кај нас, наведува 60 Hz, четири HDMI влеза и без VRR.",
+        "Dolby Vision. Во објавата од април 2025 Sony пишува дека BRAVIA поддржува Dolby Vision, но во фуснотата појаснува дека тоа важи само за BRAVIA 8 II и BRAVIA 5 од 2025. BRAVIA 2 II не е меѓу нив. Филмовите на Netflix и Disney+ што се снимени во Dolby Vision ќе ги гледаш во HDR10 верзија. Разликата ја објаснивме во HDR10, HDR10+ и Dolby Vision.",
+        "120 Hz и VRR. Со 60 Hz и без VRR, PS5 и Xbox Series X нема да можат да пуштаат игри со 120 слики во секунда. Ако играш многу, ова е главната причина да погледнеш друг модел. Совети за поставките има во PS5 на телевизор.",
+        "Локално затемнување. Ниту Sony, ниту продавачите не наведуваат локално затемнување за BRAVIA 2 II, па во темни сцени не очекувај длабока црна како кај Mini LED.",
+        "Which? на крајот на декември 2026 ја наведуваше британската цена на моделот од 55 инчи меѓу 559 и 570 фунти кај повеќе продавачи. Таа бројка служи само за споредба, бидејќи цените кај нас се различни.",
+        "Чекор нагоре во понудата на Sony кај нас е BRAVIA 5, Mini LED со XR процесор, 120 Hz и Dolby Vision. Разликата во сликата е голема, особено во темни сцени и HDR. BRAVIA 2 II има смисла ако телевизорот го користиш најмногу за ТВ програма, YouTube и стриминг во светла соба и ако засега не планираш посебен soundbar.",
+        "Пред одлука, знај и дека Sony го префрла телевизорскиот бизнис во заедничка компанија со TCL, за што пишувавме во Sony и TCL: BRAVIA Inc..",
+        "Во каталогот на Display.mk се Sony K55S25M2 од 55 инчи, K65S25M2 од 65 инчи и K75S25M2 од 75 инчи, во моментот на пишување на залиха во Setec. Ознаката S25M2 се користи во Европа и Индија, а во САД и дел од Азија серијата се води како S20M2.",
+        "Пред да купиш:"
+      ]
+    },
+    {
+      "id": "youtube-redica-televizor-premium",
+      "slug": "youtube-redica-televizor-premium",
+      "title": "YouTube на телевизор доби редица за видеа, но само за Premium",
+      "excerpt": "Апликацијата YouTube на телевизорите доби редица за видеа што сам ги избираш. Функцијата е само за претплатниците на YouTube Premium.",
+      "category": "Новости",
+      "author": "",
+      "date": "2027-01-14",
+      "publishAt": "2027-01-14 11:00",
+      "readTime": 4,
+      "image": "/images/novosti/youtube-redica-televizor-premium.webp",
+      "imageCaption": "Иконата на апликацијата YouTube на екран со Android TV. Фото: 9to5Google",
+      "imageCandidates": [
+        "/images/novosti/youtube-redica-televizor-premium.webp",
+        "/images/novosti/youtube-redica-televizor-premium.jpg",
+        "/images/novosti/youtube-redica-televizor-premium.jpeg",
+        "/images/novosti/youtube-redica-televizor-premium.png",
+        "/images/novosti/youtube-redica-televizor-premium.avif",
+        "/images/novosti/youtube-redica-televizor-premium.svg",
+        "/images/novosti/youtube-redica-televizor-premium.jpg.jpg",
+        "/images/novosti/youtube-redica-televizor-premium.jpeg.jpeg",
+        "/images/novosti/youtube-redica-televizor-premium.png.png",
+        "/images/novosti/youtube-redica-televizor-premium.webp.webp",
+        "/images/novosti/placeholder.svg"
+      ],
+      "hasImage": true,
+      "featured": false,
+      "blocks": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "YouTube на 16 декември 2026 ја додаде во апликацијата за телевизори долго бараната редица за видеа. Со неа однапред бираш што ќе гледаш, наместо да се потпираш на автоматското пуштање следно видео. Има една голема пречка: редицата работи само ако плаќаш YouTube Premium. На компјутер истата можност е бесплатна со години, па промената наиде на критики во технолошките медиуми. Еве како работи, кој ја добива и што значи за тебе ако YouTube најчесто го гледаш на телевизорот."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што се менува"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "YouTube ја објави новоста на својата страница за заедницата, заедно со неколку други придобивки за претплатниците. Според 9to5Google и Android Authority, во апликацијата на телевизор сега можеш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "на почетниот екран да задржиш копче за избор (средното копче на далечинскиот) врз видео и да го додадеш во "
+              },
+              {
+                "text": "Premium редицата",
+                "bold": true
+              },
+              {
+                "text": ";"
+              }
+            ],
+            [
+              {
+                "text": "во списокот со предлози под видеото што го гледаш, со долго притискање да избереш "
+              },
+              {
+                "text": "„Play next“",
+                "bold": true
+              },
+              {
+                "text": " (пушти следно) или "
+              },
+              {
+                "text": "„Play last in Premium queue“",
+                "bold": true
+              },
+              {
+                "text": " (стави на крајот од редицата);"
+              }
+            ],
+            [
+              {
+                "text": "додека гледаш, да се спуштиш надолу и да ја видиш или исчистиш редицата."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Според ChannelNews, за време на гледањето може да го менуваш редоследот и да отстрануваш видеа без да го прекинеш тековното. Android Authority ја проба функцијата на Google TV и пишува дека работи точно како што е опишана."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/novosti/youtube-redica-televizor-premium-aplikacija.webp",
+          "alt": "Апликацијата YouTube на телефон со логото Premium во горниот агол",
+          "caption": "Редицата на телефон и сега е придобивка на YouTube Premium. Фото: Joe Maring / Android Authority"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Само за Premium"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Редицата е достапна само за претплатниците на целосниот YouTube Premium. Според ChannelNews, и на Android и iOS редењето видеа е ограничено на Premium, а корисниците на поевтиниот пакет Premium Lite не ја добиваат. На компјутер, преку прелистувач, редицата и понатаму работи без претплата."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Тоа е дел од пошироката стратегија на YouTube: нови функции прво или само за оние што плаќаат. Во истата објава YouTube најави и прилагодливи икони на апликацијата за Premium претплатниците, како и функцијата Ask Music во YouTube Music. Ниту YouTube, ниту изворите не наведуваат дали редицата некогаш ќе стане бесплатна."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Авторот на 9to5Google ограничувањето го нарекува штета, бидејќи многу други сервиси нудат ваква можност без претплата. YouTube официјално не ја коментираше одлуката."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "На кои телевизори работи"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "YouTube не објави список на модели. Функцијата е дел од апликацијата YouTube за телевизори, која ја користат Google TV, Android TV, Samsung (Tizen), LG (webOS) и повеќето паметни телевизори. Новите функции на YouTube обично стигнуваат постепено, па можно е на твојот телевизор да се појави подоцна или по ажурирање на апликацијата."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако не ја гледаш:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            [
+              {
+                "text": "Провери дали си најавен со профилот што има Premium."
+              }
+            ],
+            [
+              {
+                "text": "Ажурирај ја апликацијата YouTube од продавницата за апликации на телевизорот."
+              }
+            ],
+            [
+              {
+                "text": "Ажурирај го и системот на телевизорот. Како, по брендови, објаснивме во "
+              },
+              {
+                "text": "Ажурирање софтвер на телевизор",
+                "href": "/edu/azuriranje-softver-na-televizor"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Што значи ова за гледачите во Македонија"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Изворите не наведуваат регионални ограничувања за самата функција. Дали и по која цена YouTube Premium е достапен за твојот профил, провери во апликацијата, во делот за претплата, бидејќи понудата се разликува по земја."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ако YouTube го гледаш секој ден на голем екран и веќе плаќаш Premium, редицата е корисна за плејлисти, рецепти или серии видеа за учење. Ако не плаќаш, ништо не губиш од она што го имаше досега: автоматското пуштање следно видео и плејлистите работат како и порано."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Неколку совети за подобро искуство со YouTube на телевизор:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Апликацијата сецка или споро се вчитува?",
+                "bold": true
+              },
+              {
+                "text": " Причината често е старата меморија на телевизорот, а решенија има во "
+              },
+              {
+                "text": "Телевизорот е бавен? 7 начини да го забрзаш",
+                "href": "/edu/televizorot-e-baven-kako-da-go-zabrzas"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Сликата паѓа на понизок квалитет?",
+                "bold": true
+              },
+              {
+                "text": " Провери ја брзината на интернетот според упатствата во "
+              },
+              {
+                "text": "Колку брз интернет ти треба за 4K стриминг",
+                "href": "/edu/kolku-brz-internet-za-4k-striming"
+              },
+              {
+                "text": "."
+              }
+            ],
+            [
+              {
+                "text": "Купуваш нов телевизор?",
+                "bold": true
+              },
+              {
+                "text": " Сите големи системи имаат YouTube, но разликите во брзината и менијата се големи. Споредба има во "
+              },
+              {
+                "text": "Google TV, Tizen или webOS",
+                "href": "/edu/google-tv-tizen-webos-koj-sistem"
+              },
+              {
+                "text": "."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Накратко"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "Од 16 декември 2026 YouTube на телевизор има редица за видеа."
+              }
+            ],
+            [
+              {
+                "text": "Видео додаваш со долго притискање на копчето за избор на далечинскиот."
+              }
+            ],
+            [
+              {
+                "text": "Функцијата е само за целосниот YouTube Premium, без Premium Lite."
+              }
+            ],
+            [
+              {
+                "text": "На компјутер редицата и понатаму е бесплатна."
+              }
+            ],
+            [
+              {
+                "text": "Ако ја немаш, ажурирај ја апликацијата и системот на телевизорот."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "content": [
+            {
+              "text": "Извори"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            [
+              {
+                "text": "9to5Google — YouTube brings video queues to TV but only for Premium users",
+                "href": "https://9to5google.com/2026/12/16/youtube-brings-video-queues-to-tv-but-only-for-premium-users/"
+              }
+            ],
+            [
+              {
+                "text": "Android Authority — YouTube Premium subscribers can now add videos to the queue from their TVs",
+                "href": "https://www.androidauthority.com/youtube-premium-perks-queue-tv-app-3747309/"
+              }
+            ],
+            [
+              {
+                "text": "ChannelNews — YouTube locks new smart TV feature behind Premium subscription",
+                "href": "https://www.channelnews.com.au/youtube-locks-new-smart-tv-feature-behind-premium-subscription/"
+              }
+            ]
+          ]
+        }
+      ],
+      "body": [
+        "YouTube на 16 декември 2026 ја додаде во апликацијата за телевизори долго бараната редица за видеа. Со неа однапред бираш што ќе гледаш, наместо да се потпираш на автоматското пуштање следно видео. Има една голема пречка: редицата работи само ако плаќаш YouTube Premium. На компјутер истата можност е бесплатна со години, па промената наиде на критики во технолошките медиуми. Еве како работи, кој ја добива и што значи за тебе ако YouTube најчесто го гледаш на телевизорот.",
+        "YouTube ја објави новоста на својата страница за заедницата, заедно со неколку други придобивки за претплатниците. Според 9to5Google и Android Authority, во апликацијата на телевизор сега можеш:",
+        "Според ChannelNews, за време на гледањето може да го менуваш редоследот и да отстрануваш видеа без да го прекинеш тековното. Android Authority ја проба функцијата на Google TV и пишува дека работи точно како што е опишана.",
+        "Редицата е достапна само за претплатниците на целосниот YouTube Premium. Според ChannelNews, и на Android и iOS редењето видеа е ограничено на Premium, а корисниците на поевтиниот пакет Premium Lite не ја добиваат. На компјутер, преку прелистувач, редицата и понатаму работи без претплата.",
+        "Тоа е дел од пошироката стратегија на YouTube: нови функции прво или само за оние што плаќаат. Во истата објава YouTube најави и прилагодливи икони на апликацијата за Premium претплатниците, како и функцијата Ask Music во YouTube Music. Ниту YouTube, ниту изворите не наведуваат дали редицата некогаш ќе стане бесплатна.",
+        "Авторот на 9to5Google ограничувањето го нарекува штета, бидејќи многу други сервиси нудат ваква можност без претплата. YouTube официјално не ја коментираше одлуката.",
+        "YouTube не објави список на модели. Функцијата е дел од апликацијата YouTube за телевизори, која ја користат Google TV, Android TV, Samsung (Tizen), LG (webOS) и повеќето паметни телевизори. Новите функции на YouTube обично стигнуваат постепено, па можно е на твојот телевизор да се појави подоцна или по ажурирање на апликацијата.",
+        "Ако не ја гледаш:",
+        "Изворите не наведуваат регионални ограничувања за самата функција. Дали и по која цена YouTube Premium е достапен за твојот профил, провери во апликацијата, во делот за претплата, бидејќи понудата се разликува по земја.",
+        "Ако YouTube го гледаш секој ден на голем екран и веќе плаќаш Premium, редицата е корисна за плејлисти, рецепти или серии видеа за учење. Ако не плаќаш, ништо не губиш од она што го имаше досега: автоматското пуштање следно видео и плејлистите работат како и порано.",
+        "Неколку совети за подобро искуство со YouTube на телевизор:"
+      ]
+    },
     {
       "id": "philips-pqs9001-100-inchi-makedonija",
       "slug": "philips-pqs9001-100-inchi-makedonija",
